@@ -42,7 +42,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "3";
+    private static final String PATCH_VERSION = "4";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -67,7 +67,21 @@ public final class ShaderPackPatcher {
             "\t#define fog1Far far",
             "#endif",
             "",
+            "// Babylon Mod: strength of the haze that builds up out to the LOD horizon. 0 turns it off.",
+            "#define DH_HAZE 3.0 //[0.0 0.5 1.0 1.5 2.0 2.5 3.0 3.5 4.0 5.0 6.0 8.0 10.0]",
+            "",
             "");
+
+    /** Follows the pack's own border fog curve, so the haze uses the same sky-matched fog colour. */
+    private static final String FOG_CURVE = "fog = 1.0 - exp(-6.0 * fog);";
+    private static final String HAZE = String.join("\n",
+            FOG_CURVE,
+            "",
+            "\t\t#ifdef DISTANT_HORIZONS",
+            "\t\t\tfloat dhHaze = lViewPos / fog1Far;",
+            "\t\t\tdhHaze = 1.0 - exp(-DH_HAZE * dhHaze * sqrt(dhHaze));",
+            "\t\t\tfog = 1.0 - (1.0 - fog) * (1.0 - dhHaze);",
+            "\t\t#endif");
 
     /** Packs built during this launch, announced in chat the first time the player joins a world. */
     private static final List<String> builtPacks = new ArrayList<>();
@@ -155,6 +169,7 @@ public final class ShaderPackPatcher {
         }
 
         patchFog(target.resolve(FOG_FILE));
+        addHazeOption(target.resolve("shaders"));
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
 
         // Carry the player's shader options over to the copy.
@@ -187,7 +202,35 @@ public final class ShaderPackPatcher {
             return;
         }
 
+        // Only the first match: that is the Overworld branch of Fog1.
+        int curve = patched.indexOf(FOG_CURVE);
+        if (curve >= 0) {
+            patched = patched.substring(0, curve) + HAZE + patched.substring(curve + FOG_CURVE.length());
+        } else {
+            BabylonMod.LOGGER.warn("Unexpected fog curve in {}, distance haze not added", FOG_FILE);
+        }
+
         Files.writeString(fogFile, FOG_HEADER + patched + fog.substring(fog2), StandardCharsets.UTF_8);
+    }
+
+    /** Puts the haze strength slider in the pack's Fog Settings screen. */
+    private static void addHazeOption(Path shaders) throws IOException {
+        Path properties = shaders.resolve("shaders.properties");
+        if (Files.isRegularFile(properties)) {
+            String text = Files.readString(properties, StandardCharsets.UTF_8);
+            text = text.replaceFirst("(?m)^([ \\t]*screen\\.FOG[ \\t]*=.*?)[ \\t]*$", "$1 DH_HAZE");
+            text = text.replaceFirst("(?m)^([ \\t]*sliders[ \\t]*=.*?)[ \\t]*$", "$1 DH_HAZE");
+            Files.writeString(properties, text, StandardCharsets.UTF_8);
+        }
+
+        Path lang = shaders.resolve("lang/en_US.lang");
+        if (Files.isRegularFile(lang)) {
+            Files.writeString(lang, Files.readString(lang, StandardCharsets.UTF_8)
+                    + "\noption.DH_HAZE=Distant Horizons Haze"
+                    + "\noption.DH_HAZE.comment=Babylon Mod: strength of the haze that builds up out to the"
+                    + " Distant Horizons render distance. 0 turns it off.\n",
+                    StandardCharsets.UTF_8);
+        }
     }
 
     /**

@@ -23,6 +23,7 @@ Your shader settings are copied to the new pack the first time it is built. The 
 
 - Adds `dh_terrain` and `dh_water` programs so DH's distant terrain and water are lit and fogged like the rest of the pack.
 - Moves the pack's border fog from the vanilla render distance out to the DH render distance, so there is no wall of fog in front of the distant terrain.
+- Adds a distance haze that keeps building out to the DH horizon. Strength is the *Distant Horizons Haze* slider in the shader settings under *World > Fog Settings* (0 turns it off; it also needs the pack's *Border Fog* option on).
 - Turns off vanilla block clouds and DH's own clouds, which both render incorrectly over distant terrain. The pack's own shader clouds (the *Clouds* option in the shader settings) still work.
 
 Babylon Mod does not contain any part of Complementary Shaders. It only ships its own additions and applies them to the copy on your machine.
