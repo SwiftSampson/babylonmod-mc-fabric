@@ -1,6 +1,7 @@
 package com.palana.babylonmod;
 
 import com.palana.babylonmod.block.ModBlocks;
+import com.palana.babylonmod.client.ShaderPackPatcher;
 
 import dev.felnull.specialmodelloader.api.event.SpecialModelLoaderEvents;
 import net.fabricmc.api.ClientModInitializer;
@@ -14,6 +15,9 @@ public class BabylonModClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        // Runs before Iris loads its shaderpack, so a freshly built copy is selectable straight away.
+        ShaderPackPatcher.run();
+
         SpecialModelLoaderEvents.LOAD_SCOPE.register(location -> BabylonMod.MOD_ID.equals(location.getNamespace()));
 
         BlockRenderLayerMap.INSTANCE.putBlock(Blocks.OAK_LOG, RenderLayer.getCutout());

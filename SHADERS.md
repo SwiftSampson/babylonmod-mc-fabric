@@ -1,35 +1,41 @@
 # Shader Setup — Babylon Mod
 
-This mod is designed around **ComplementaryShaders v4.7.2**. A patch is included to make it work with **Distant Horizons** (DH) so LOD chunks at the horizon are shaded rather than invisible when shaders are active.
+This mod is designed around **Complementary Shaders v4.7.x**. That pack predates **Distant Horizons** (DH) and normally cannot draw DH's distant terrain. Babylon Mod fixes this automatically: on launch it builds a DH-compatible copy of the pack you have installed.
 
-## Required mods (Minecraft 1.20.1)
+## Setup (Minecraft 1.20.1)
 
-| Mod | Version | Notes |
-|-----|---------|-------|
-| [Iris Shaders](https://modrinth.com/mod/iris) | 1.7.6+mc1.20.1 | 1.7.5 has a DH_TERRAIN bug that breaks this |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 2.2.1-a | |
-| [Sodium](https://modrinth.com/mod/sodium) | 0.5.11+mc1.20.1 | |
-| [Indium](https://modrinth.com/mod/indium) | 1.0.36+mc1.20.1 | Required by DH when Sodium is present |
+1. Install these mods alongside Babylon Mod:
 
-## Applying the patch
+   | Mod | Tested version |
+   |-----|----------------|
+   | [Iris Shaders](https://modrinth.com/mod/iris) | 1.7.6+mc1.20.1 |
+   | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.3.3 |
+   | [Sodium](https://modrinth.com/mod/sodium) | 0.5.13+mc1.20.1 |
+   | [Indium](https://modrinth.com/mod/indium) | 1.0.36+mc1.20.1 |
 
-1. Download **ComplementaryShaders_v4.7.2** from [shaderlabs.org](https://shaderlabs.org) or the official Complementary page.
-2. Place it in your shaderpacks folder (`.minecraft/shaderpacks/` or `run/shaderpacks/` in dev).
-3. Open the `ComplementaryV4.7.2-DH-patch/` folder in this repo root.
-4. Copy the 4 files from `ComplementaryV4.7.2-DH-patch/shaders/` into `ComplementaryShaders_v4.7.2/shaders/` — merging, not replacing.
-   - If the shaderpack is still zipped, unzip it first, then drop the files into the `shaders/` folder inside.
-5. The patch adds four files:
-   - `dh_terrain.vsh` / `dh_terrain.fsh` — LOD terrain
-   - `dh_water.vsh` / `dh_water.fsh` — LOD water
+2. Download **ComplementaryShaders_v4.7.2** from the official Complementary page and put it in your `shaderpacks` folder. Zipped or unzipped both work, but keep the original file name (`ComplementaryShaders_v4...`).
+3. Start the game once. Babylon Mod creates `ComplementaryShaders_v4.7.2-BabylonDH` next to the original and tells you in chat when you join a world.
+4. Select the `-BabylonDH` pack in *Options > Video Settings > Shader Packs*.
 
-## Why a patch is needed
+Your shader settings are copied to the new pack the first time it is built. The original pack is never modified.
 
-Complementary v4.7.2 predates Distant Horizons' Iris shader API. Without `dh_terrain` programs in the shaderpack, Iris marks the pack as DH-incompatible and DH chunks become invisible when shaders are on.
+## What the copy changes
 
-The patch shaders use Complementary's own lighting and color libraries so DH LODs match the look of nearby shaded chunks. A custom fog curve is used instead of Complementary's standard fog — vanilla fog uses the render distance as its scale, which would make DH chunks (always beyond that distance) fully opaque.
+- Adds `dh_terrain` and `dh_water` programs so DH's distant terrain and water are lit and fogged like the rest of the pack.
+- Moves the pack's border fog from the vanilla render distance out to the DH render distance, so there is no wall of fog in front of the distant terrain.
+- Turns off vanilla block clouds and DH's own clouds, which both render incorrectly over distant terrain. The pack's own shader clouds (the *Clouds* option in the shader settings) still work.
+
+Babylon Mod does not contain any part of Complementary Shaders. It only ships its own additions and applies them to the copy on your machine.
 
 ## Known limitations
 
-- DH chunks won't receive shadows or reflections (these are too expensive to compute for LOD geometry).
-- The visual seam at the DH boundary may be noticeable depending on lighting conditions. This is normal.
-- This patch requires **Iris 1.7.6** specifically. Earlier builds have a missing `DH_TERRAIN` transform registration that causes the entire shader pipeline to disable when DH is present.
+- Distant terrain has no shadows, and does not appear in water reflections.
+- Overworld only: the Nether and End have no distant terrain with this pack.
+- If you update or change the original pack, delete the `-BabylonDH` folder and restart to rebuild it.
+- A folder named `...-BabylonDH` that the mod did not create is left alone.
+
+## For developers
+
+- Shader sources: `src/main/resources/shaderpatch/complementary_v4/`.
+- Patcher: `src/main/java/com/palana/babylonmod/client/ShaderPackPatcher.java`. Bump `PATCH_VERSION` after changing the shader sources or the patcher's edits, so existing copies are rebuilt on the next launch.
+- `runClient` with Iris 1.7.6 and DH 3.x crashes with `NoSuchMethodError: DhApiMat4f.set`: the dev launcher remaps all mods together and Iris's bundled copy of the old DH API overwrites DH's own. Use an Iris jar with the `com/seibel/` classes removed in `run/mods` (dev only; the normal game is not affected).

@@ -1,0 +1,289 @@
+package com.palana.babylonmod.client;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.FileVisitResult;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.SimpleFileVisitor;
+import java.nio.file.StandardCopyOption;
+import java.nio.file.attribute.BasicFileAttributes;
+import java.util.ArrayList;
+import java.util.Enumeration;
+import java.util.List;
+import java.util.Optional;
+import java.util.regex.Pattern;
+import java.util.stream.Stream;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipFile;
+
+import com.palana.babylonmod.BabylonMod;
+
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
+import net.fabricmc.loader.api.FabricLoader;
+import net.fabricmc.loader.api.ModContainer;
+import net.minecraft.text.Text;
+import net.minecraft.util.Formatting;
+
+/**
+ * Makes Complementary Shaders v4 work with Distant Horizons.
+ *
+ * Complementary v4 predates DH's Iris integration, so it has no dh_terrain /
+ * dh_water programs and Iris refuses to draw LODs with it. We are not allowed to
+ * redistribute a modified copy of the pack, so instead this builds a patched copy
+ * of whatever the player already has installed, next to the original:
+ *
+ * shaderpacks/ComplementaryShaders_v4.7.2 -> shaderpacks/ComplementaryShaders_v4.7.2-BabylonDH
+ *
+ * The copy gets our DH programs (shipped in the mod jar under shaderpatch/) and
+ * one edit to the pack's fog so its border fog ends at the DH render distance
+ * instead of the vanilla one. The original pack is never modified.
+ */
+public final class ShaderPackPatcher {
+    /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
+    private static final String PATCH_VERSION = "3";
+
+    private static final String SUFFIX = "-BabylonDH";
+    private static final String MARKER = "babylon_dh_patch.txt";
+    private static final String PATCH_ROOT = "shaderpatch/complementary_v4";
+    private static final Pattern PACK_NAME = Pattern.compile("ComplementaryShaders_v4(\\.\\d+)*(\\.zip)?");
+
+    private static final List<String> PATCH_FILES = List.of(
+            "shaders/dh_terrain.vsh",
+            "shaders/dh_terrain.fsh",
+            "shaders/dh_water.vsh",
+            "shaders/dh_water.fsh",
+            "shaders/program/dh.glsl");
+
+    private static final String FOG_FILE = "shaders/lib/atmospherics/fog.glsl";
+    private static final String FOG_HEADER = String.join("\n",
+            "// Babylon Mod: with Distant Horizons the border fog fades out at the LOD",
+            "// render distance, otherwise it would draw a wall of fog in front of the LODs.",
+            "#ifdef DISTANT_HORIZONS",
+            "\tuniform int dhRenderDistance;",
+            "\t#define fog1Far max(far, float(dhRenderDistance))",
+            "#else",
+            "\t#define fog1Far far",
+            "#endif",
+            "",
+            "");
+
+    /** Packs built during this launch, announced in chat the first time the player joins a world. */
+    private static final List<String> builtPacks = new ArrayList<>();
+
+    private ShaderPackPatcher() {
+    }
+
+    public static void run() {
+        FabricLoader loader = FabricLoader.getInstance();
+        if (!loader.isModLoaded("distanthorizons")) {
+            return;
+        }
+
+        Path shaderpacks = loader.getGameDir().resolve("shaderpacks");
+        if (!Files.isDirectory(shaderpacks)) {
+            return;
+        }
+
+        List<Path> packs = new ArrayList<>();
+        try (Stream<Path> entries = Files.list(shaderpacks)) {
+            entries.filter(p -> PACK_NAME.matcher(p.getFileName().toString()).matches()).forEach(packs::add);
+        } catch (IOException e) {
+            BabylonMod.LOGGER.warn("Could not list shaderpacks folder", e);
+            return;
+        }
+
+        for (Path pack : packs) {
+            try {
+                patch(shaderpacks, pack);
+            } catch (IOException | RuntimeException e) {
+                BabylonMod.LOGGER.error("Failed to build Distant Horizons copy of shaderpack {}", pack.getFileName(), e);
+            }
+        }
+
+        ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
+            for (String name : builtPacks) {
+                client.inGameHud.getChatHud().addMessage(Text.literal("Babylon Mod: built a Distant Horizons compatible shaderpack, ")
+                        .append(Text.literal(name).formatted(Formatting.GOLD))
+                        .append(". Select it in Options > Video Settings > Shader Packs."));
+            }
+            builtPacks.clear();
+        });
+    }
+
+    private static void patch(Path shaderpacks, Path source) throws IOException {
+        String baseName = source.getFileName().toString().replaceFirst("\\.zip$", "");
+        Path target = shaderpacks.resolve(baseName + SUFFIX);
+        Path marker = target.resolve(MARKER);
+
+        if (Files.isRegularFile(marker) && Files.readString(marker).trim().equals(PATCH_VERSION)) {
+            return;
+        }
+
+        // Only ever delete a folder we created ourselves.
+        if (Files.exists(target)) {
+            if (!Files.isRegularFile(marker)) {
+                BabylonMod.LOGGER.warn("{} exists but was not created by Babylon Mod, leaving it alone", target);
+                return;
+            }
+            deleteTree(target);
+        }
+
+        if (Files.isDirectory(source)) {
+            copyDirectory(source, target);
+        } else {
+            extractZip(source, target);
+        }
+
+        if (!Files.isDirectory(target.resolve("shaders"))) {
+            deleteTree(target);
+            throw new IOException("No shaders folder found in " + source.getFileName());
+        }
+
+        ModContainer mod = FabricLoader.getInstance().getModContainer(BabylonMod.MOD_ID).orElseThrow();
+        for (String file : PATCH_FILES) {
+            Optional<Path> resource = mod.findPath(PATCH_ROOT + "/" + file);
+            if (resource.isEmpty()) {
+                throw new IOException("Missing mod resource " + PATCH_ROOT + "/" + file);
+            }
+            Path out = target.resolve(file);
+            Files.createDirectories(out.getParent());
+            try (InputStream in = Files.newInputStream(resource.get())) {
+                Files.copy(in, out, StandardCopyOption.REPLACE_EXISTING);
+            }
+        }
+
+        patchFog(target.resolve(FOG_FILE));
+        disableBlockClouds(target.resolve("shaders/shaders.properties"));
+
+        // Carry the player's shader options over to the copy.
+        Path options = shaderpacks.resolve(baseName + ".txt");
+        Path targetOptions = shaderpacks.resolve(baseName + SUFFIX + ".txt");
+        if (Files.isRegularFile(options) && !Files.exists(targetOptions)) {
+            Files.copy(options, targetOptions);
+        }
+
+        Files.writeString(marker, PATCH_VERSION + "\n");
+        BabylonMod.LOGGER.info("Built Distant Horizons compatible shaderpack '{}'. Select it in the Iris shader menu.",
+                target.getFileName());
+        builtPacks.add(target.getFileName().toString());
+    }
+
+    /** Points the border fog (Fog1) at the DH render distance. Fog2 (haze) is left alone. */
+    private static void patchFog(Path fogFile) throws IOException {
+        if (!Files.isRegularFile(fogFile)) {
+            BabylonMod.LOGGER.warn("{} not found, LODs will sit behind the pack's border fog", FOG_FILE);
+            return;
+        }
+
+        String fog = Files.readString(fogFile, StandardCharsets.UTF_8);
+        int fog2 = fog.indexOf("vec3 Fog2(");
+        String fog1 = fog2 < 0 ? "" : fog.substring(0, fog2);
+        String patched = fog1.replace("/ far *", "/ fog1Far *");
+
+        if (patched.equals(fog1)) {
+            BabylonMod.LOGGER.warn("Unexpected contents in {}, LODs will sit behind the pack's border fog", FOG_FILE);
+            return;
+        }
+
+        Files.writeString(fogFile, FOG_HEADER + patched + fog.substring(fog2), StandardCharsets.UTF_8);
+    }
+
+    /**
+     * Turns off both kinds of block clouds, which cannot be drawn correctly over LODs:
+     * - vanilla clouds, which the pack forces on with clouds=fancy and which render as black slabs;
+     * - DH's own far clouds, which need a dh_generic program the pack does not have.
+     * The pack's own shader clouds (the CLOUDS option) are drawn with the sky and still work.
+     */
+    private static void disableBlockClouds(Path properties) throws IOException {
+        String existing = Files.isRegularFile(properties) ? Files.readString(properties, StandardCharsets.UTF_8) : "";
+        existing = existing.replaceAll("(?m)^[ \t]*clouds[ \t]*=.*$", "");
+        Files.writeString(properties,
+                existing + "\n# Babylon Mod: block clouds do not work over Distant Horizons LODs\nclouds=off\ndhClouds=off\n",
+                StandardCharsets.UTF_8);
+    }
+
+    private static boolean skip(String relativePath) {
+        String name = relativePath.substring(relativePath.lastIndexOf('/') + 1);
+        // Leftovers from hand-installed DH patches; ours replace them.
+        return name.endsWith(".bak") || (relativePath.equals("shaders/" + name) && name.startsWith("dh_"));
+    }
+
+    private static void copyDirectory(Path source, Path target) throws IOException {
+        Files.walkFileTree(source, new SimpleFileVisitor<>() {
+            @Override
+            public FileVisitResult preVisitDirectory(Path dir, BasicFileAttributes attrs) throws IOException {
+                Files.createDirectories(target.resolve(source.relativize(dir).toString()));
+                return FileVisitResult.CONTINUE;
+            }
+
+            @Override
+            public FileVisitResult visitFile(Path file, BasicFileAttributes attrs) throws IOException {
+                String relative = source.relativize(file).toString().replace('\\', '/');
+                if (!skip(relative)) {
+                    Files.copy(file, target.resolve(relative));
+                }
+                return FileVisitResult.CONTINUE;
+            }
+        });
+    }
+
+    private static void extractZip(Path source, Path target) throws IOException {
+        try (ZipFile zip = new ZipFile(source.toFile())) {
+            // Packs are zipped either with shaders/ at the root or inside one wrapper folder.
+            String prefix = null;
+            for (Enumeration<? extends ZipEntry> e = zip.entries(); e.hasMoreElements();) {
+                String name = e.nextElement().getName();
+                int index = name.indexOf("shaders/");
+                if (index >= 0 && (index == 0 || name.charAt(index - 1) == '/')
+                        && (prefix == null || index < prefix.length())) {
+                    prefix = name.substring(0, index);
+                }
+            }
+            if (prefix == null) {
+                throw new IOException("No shaders folder found in " + source.getFileName());
+            }
+
+            Path root = target.toAbsolutePath().normalize();
+            for (Enumeration<? extends ZipEntry> e = zip.entries(); e.hasMoreElements();) {
+                ZipEntry entry = e.nextElement();
+                if (!entry.getName().startsWith(prefix)) {
+                    continue;
+                }
+                String relative = entry.getName().substring(prefix.length());
+                Path out = root.resolve(relative).normalize();
+                if (relative.isEmpty() || !out.startsWith(root) || skip(relative)) {
+                    continue;
+                }
+                if (entry.isDirectory()) {
+                    Files.createDirectories(out);
+                } else {
+                    Files.createDirectories(out.getParent());
+                    try (InputStream in = zip.getInputStream(entry)) {
+                        Files.copy(in, out, StandardCopyOption.REPLACE_EXISTING);
+                    }
+                }
+            }
+        }
+    }
+
+    private static void deleteTree(Path root) throws IOException {
+        if (!Files.exists(root)) {
+            return;
+        }
+        Files.walkFileTree(root, new SimpleFileVisitor<>() {
+            @Override
+            public FileVisitResult visitFile(Path file, BasicFileAttributes attrs) throws IOException {
+                Files.delete(file);
+                return FileVisitResult.CONTINUE;
+            }
+
+            @Override
+            public FileVisitResult postVisitDirectory(Path dir, IOException exc) throws IOException {
+                Files.delete(dir);
+                return FileVisitResult.CONTINUE;
+            }
+        });
+    }
+}
