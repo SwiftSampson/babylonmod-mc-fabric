@@ -29,3 +29,6 @@ forge*changelog.txt
 run-data/*
 src/generated/*
 src/main/generated/*
+
+# Windows
+Thumbs.db
