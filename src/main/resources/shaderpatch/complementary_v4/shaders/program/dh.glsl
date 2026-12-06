@@ -41,6 +41,7 @@ uniform ivec2 eyeBrightnessSmooth;
 uniform vec3 skyColor;
 uniform vec3 fogColor;
 
+uniform mat4 gbufferProjection;
 uniform mat4 gbufferProjectionInverse;
 uniform mat4 gbufferModelViewInverse;
 uniform mat4 shadowProjection;
@@ -48,6 +49,23 @@ uniform mat4 shadowModelView;
 
 #ifdef DH_WATER
 	uniform sampler2D depthtex0;
+
+	#ifdef REFLECTION
+		uniform sampler2D depthtex1;
+		uniform sampler2D gaux2;
+	#endif
+
+	#ifdef WATER_WAVES
+		uniform int worldDay;
+
+		uniform float frameTimeCounter;
+
+		uniform vec3 cameraPosition;
+
+		uniform mat4 gbufferModelView;
+
+		uniform sampler2D noisetex;
+	#endif
 #endif
 
 //Common Variables//
@@ -66,6 +84,56 @@ bool IsDHMaterial(int id) {
 	return abs(dhMat - float(id)) < 0.5;
 }
 
+#if defined DH_WATER && defined WATER_WAVES
+	//The pack's own waves from gbuffers_water, so the surface carries on unbroken where LOD water takes over
+	#if WORLD_TIME_ANIMATION == 2
+		float waveTime = (worldTime + int(mod(worldDay, 100.0) + 5.0) * 24000) * 0.05 * ANIMATION_SPEED;
+	#else
+		float waveTime = frameTimeCounter * ANIMATION_SPEED;
+	#endif
+
+	float GetWaterHeightMap(vec3 waterPos) {
+		vec2 wind = vec2(waveTime) * 0.0015 * WATER_SPEED - waterPos.y * 0.005;
+
+		vec4 noiseS = vec4(0.5);
+		noiseS.r = texture2D(noisetex, waterPos.xz / (1.0 * WATER_SIZE) - wind).g;
+		noiseS.g = texture2D(noisetex, waterPos.xz / (0.6 * WATER_SIZE) + wind).g;
+		noiseS.b = texture2D(noisetex, waterPos.xz / (0.35 * WATER_SIZE) + wind).g;
+		noiseS.a = texture2D(noisetex, waterPos.xz / (0.3 * WATER_SIZE) - wind).g;
+		noiseS *= - noiseS;
+		float noise = noiseS.r * WATER_NOISE_1
+					- noiseS.r * noiseS.g * WATER_NOISE_2
+					+ noiseS.g * WATER_NOISE_3
+					+ (noiseS.b - noiseS.a) * WATER_NOISE_4;
+
+		return noise * WATER_BUMP * (lmCoord.y * 0.9 + 0.1) * 0.42;
+	}
+
+	//View space normal of the waves on a water surface that faces up
+	vec3 GetWaterNormal(vec3 worldPos, float lViewPos) {
+		vec3 waterPos = worldPos + cameraPosition;
+
+		//Sampling wider with distance keeps far waves from turning into noise
+		float normalOffset = WATER_SHARPNESS * max(lViewPos / 96.0, 1.0);
+
+		float h1 = GetWaterHeightMap(waterPos + vec3( normalOffset, 0.0, 0.0));
+		float h2 = GetWaterHeightMap(waterPos + vec3(-normalOffset, 0.0, 0.0));
+		float h3 = GetWaterHeightMap(waterPos + vec3(0.0, 0.0,  normalOffset));
+		float h4 = GetWaterHeightMap(waterPos + vec3(0.0, 0.0, -normalOffset));
+
+		float xDelta = (h1 - h2) / normalOffset;
+		float yDelta = (h3 - h4) / normalOffset;
+		float aDelta = xDelta * xDelta + yDelta * yDelta;
+
+		vec3 normalMap = vec3(xDelta, yDelta, 1.0 - aDelta);
+		normalMap = clamp(normalMap, vec3(-1.75, -1.75, -0.75), vec3(1.75, 1.75, 2.75));
+		normalMap = normalMap * 0.03 + vec3(0.0, 0.0, 0.75);
+
+		//Tangent along world x, binormal along world z, normal up
+		return normalize(mat3(gbufferModelView) * normalMap.xzy);
+	}
+#endif
+
 //Includes//
 #include "/lib/color/dimensionColor.glsl"
 #include "/lib/color/skyColor.glsl"
@@ -74,6 +142,11 @@ bool IsDHMaterial(int id) {
 #include "/lib/util/spaceConversion.glsl"
 #include "/lib/atmospherics/sky.glsl"
 #include "/lib/atmospherics/fog.glsl"
+
+#if defined DH_WATER && defined REFLECTION
+	#include "/lib/util/dither.glsl"
+	#include "/lib/reflections/dhReflections.glsl"
+#endif
 
 //Program//
 void main() {
@@ -132,17 +205,34 @@ void main() {
 
 	#ifdef DH_WATER
 		if (water) {
-			//Distant water is mostly sky reflection, same as the pack's own water at grazing angles
-			float fresnel = 1.0 - clamp(dot(normal, -nViewPos), 0.0, 1.0);
-			fresnel = pow2(pow2(fresnel)) * fresnel;
-			fresnel = 0.04 + 0.96 * fresnel;
+			//Same surface as the pack's own water: waves, fresnel, reflection, opacity
+			vec3 newNormal = normal;
+			#ifdef WATER_WAVES
+				if (dot(normal, upVec) > 0.9) newNormal = GetWaterNormal(worldPos, lViewPos);
+			#endif
 
-			vec3 refDir = reflect(nViewPos, normal);
+			float fresnel = clamp(1.0 + dot(newNormal, nViewPos), 0.0, 1.0);
+			float fresnel4 = pow2(pow2(fresnel));
+			fresnel = fresnel4 * 0.95 + 0.05;
+			if (isEyeInWater == 1) fresnel *= 0.5;
+
+			vec3 refDir = reflect(nViewPos, newNormal);
 			vec3 skyReflection = GetSkyColor(lightCol, dot(refDir, upVec), refDir, true);
 			if (isEyeInWater == 1) skyReflection = 0.6 * pow(underwaterColor.rgb * (1.0 - blindFactor), vec3(2.0));
+			skyReflection *= pow(lightmap.y, 2.5);
 
-			albedo.rgb = mix(albedo.rgb, skyReflection, fresnel * pow(lightmap.y, 2.5));
-			albedo.a = mix(max(WATER_OPACITY, 0.6), 1.0, fresnel);
+			#ifdef REFLECTION
+				//Terrain and LODs where the reflected ray finds any, sky everywhere else
+				vec3 refNormal = mix(newNormal, normal, pow2(pow2(fresnel4)));
+				vec4 reflection = DHReflection(viewPos, refNormal, Bayer64(gl_FragCoord.xy));
+				skyReflection = mix(skyReflection, reflection.rgb, reflection.a);
+			#endif
+
+			albedo.rgb = mix(albedo.rgb, skyReflection, fresnel);
+
+			//The pack makes its water nearly opaque past 144 blocks, and LOD water is always further
+			albedo.a = mix(0.97, 0.9, 1.0 - fresnel);
+			if (isEyeInWater == 1) albedo.a = max(WATER_OPACITY, 0.6);
 		}
 	#else
 		albedo.a = 1.0;

@@ -42,7 +42,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "4";
+    private static final String PATCH_VERSION = "6";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -54,7 +54,8 @@ public final class ShaderPackPatcher {
             "shaders/dh_terrain.fsh",
             "shaders/dh_water.vsh",
             "shaders/dh_water.fsh",
-            "shaders/program/dh.glsl");
+            "shaders/program/dh.glsl",
+            "shaders/lib/reflections/dhReflections.glsl");
 
     private static final String FOG_FILE = "shaders/lib/atmospherics/fog.glsl";
     private static final String FOG_HEADER = String.join("\n",
@@ -82,6 +83,29 @@ public final class ShaderPackPatcher {
             "\t\t\tdhHaze = 1.0 - exp(-DH_HAZE * dhHaze * sqrt(dhHaze));",
             "\t\t\tfog = 1.0 - (1.0 - fog) * (1.0 - dhHaze);",
             "\t\t#endif");
+
+    private static final String REFLECTION_FILE = "shaders/lib/reflections/simpleReflections.glsl";
+    private static final String REFLECTION_HEADER = String.join("\n",
+            "// Babylon Mod: lets water and glass reflect Distant Horizons LODs.",
+            "#ifdef DISTANT_HORIZONS",
+            "	#include \"/lib/reflections/dhReflections.glsl\"",
+            "#endif",
+            "",
+            "");
+    private static final String REFLECTION_RETURN = "return reflection;";
+    /** Where the pack's own raytracer found nothing but sky, look again with the LODs included. */
+    private static final String REFLECTION_LODS = String.join("\n",
+            "#ifdef DISTANT_HORIZONS",
+            "		if (reflection.a < 0.999) {",
+            "			vec4 dhReflection = DHReflection(viewPos, normal, dither);",
+            "			float dhAmount = dhReflection.a * (1.0 - reflection.a);",
+            "			reflection.rgb = reflection.rgb * reflection.a + dhReflection.rgb * dhAmount;",
+            "			reflection.a += dhAmount;",
+            "			reflection.rgb /= max(reflection.a, 0.0001);",
+            "		}",
+            "	#endif",
+            "",
+            "	" + REFLECTION_RETURN);
 
     /** Packs built during this launch, announced in chat the first time the player joins a world. */
     private static final List<String> builtPacks = new ArrayList<>();
@@ -169,6 +193,7 @@ public final class ShaderPackPatcher {
         }
 
         patchFog(target.resolve(FOG_FILE));
+        patchReflections(target.resolve(REFLECTION_FILE));
         addHazeOption(target.resolve("shaders"));
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
 
@@ -211,6 +236,19 @@ public final class ShaderPackPatcher {
         }
 
         Files.writeString(fogFile, FOG_HEADER + patched + fog.substring(fog2), StandardCharsets.UTF_8);
+    }
+
+    /** Adds LODs to the reflections of the pack's own water, which otherwise reflects them as sky. */
+    private static void patchReflections(Path reflectionFile) throws IOException {
+        String reflections = Files.isRegularFile(reflectionFile) ? Files.readString(reflectionFile, StandardCharsets.UTF_8) : "";
+        int end = reflections.lastIndexOf(REFLECTION_RETURN);
+        if (end < 0 || !reflections.contains("vec4 SimpleReflection(vec3 viewPos, vec3 normal, float dither")) {
+            BabylonMod.LOGGER.warn("Unexpected contents in {}, nearby water will not reflect LODs", REFLECTION_FILE);
+            return;
+        }
+
+        Files.writeString(reflectionFile, REFLECTION_HEADER + reflections.substring(0, end) + REFLECTION_LODS
+                + reflections.substring(end + REFLECTION_RETURN.length()), StandardCharsets.UTF_8);
     }
 
     /** Puts the haze strength slider in the pack's Fog Settings screen. */
