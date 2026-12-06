@@ -16,7 +16,7 @@ import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
 
 public class ModIshtarGateBlock extends Block {
-        public static final IntProperty VARIANT = IntProperty.of("variant", 0, 6);
+        public static final IntProperty VARIANT = IntProperty.of("variant", 1, 4);
         protected static final EnumProperty<LocationType> LOCATION = EnumProperty.of("location", LocationType.class);
         public static DirectionProperty FACING = Properties.HORIZONTAL_FACING;
 

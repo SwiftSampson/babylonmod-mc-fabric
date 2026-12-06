@@ -93,7 +93,6 @@ public class ModConnectedBlock extends StairsBlock {
         }
 
         if (surroundingMatchingBlocksCount >= 4) {
-            System.out.println("Make it center block");
             return true;
         } else {
             return false;
@@ -131,7 +130,6 @@ public class ModConnectedBlock extends StairsBlock {
         }
 
         if (surroundingMatchingBlocksCount >= 4) {
-            System.out.println("Make it center block");
             asdasd = true;
         }
 

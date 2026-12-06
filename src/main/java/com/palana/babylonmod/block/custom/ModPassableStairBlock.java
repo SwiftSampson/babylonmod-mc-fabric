@@ -50,9 +50,6 @@ public class ModPassableStairBlock extends StairsBlock {
                         || !(ctx.getHitPos().y - (double) blockpos.getY() > 0.5D)) ? BlockHalf.BOTTOM : BlockHalf.TOP)
                 .with(WATERLOGGED, fluidState.getFluid() == Fluids.WATER);
         var asdas = getStairsShape(blockstate, ctx.getWorld(), blockpos);
-        System.out.println("BLOCK SHAPE" + asdas);
-        System.out.println("FACING" + ctx.getHorizontalPlayerFacing());
-        System.out.println("HALF" + blockstate.get(HALF));
 
         return blockstate.with(SHAPE, asdas);
     }
