@@ -25,6 +25,10 @@ repositories {
 
 loom {
     runs {
+		// Same JVM arguments as the launcher profile used for normal play
+		client {
+			vmArgs "-Xmx10G", "-XX:+UnlockExperimentalVMOptions", "-XX:+UseZGC", "-XX:+ZProactive"
+		}
 		// This adds a new gradle task that runs the datagen API: "gradlew runDatagen"
 		datagen {
 			inherit server
