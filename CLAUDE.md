@@ -101,9 +101,10 @@ Every shader change must fit one of these two forms:
 
 1. **A file we wrote ourselves**, under `src/main/resources/shaderpatch/complementary_v4/shaders/`, listed in `PATCH_FILES` and copied into the pack. It may `#include` the pack's own libs.
    - `dh_terrain.vsh/.fsh`, `dh_water.vsh/.fsh` — stubs that set defines (`DH_TERRAIN` / `DH_WATER`, `VSH` / `FSH`, `OVERWORLD`) and include `program/dh.glsl`.
-   - `program/dh.glsl` — all LOD lighting, fog, water waves and water reflections.
+   - `program/dh.glsl` — all LOD lighting, shadow lookup, fog, water waves and water reflections.
+   - `dh_shadow.vsh/.fsh` + `program/dh_shadow.glsl` — draws LODs into the pack's shadow map.
    - `lib/reflections/dhReflections.glsl` — screen space raytracer that can see LODs.
-2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `disableBlockClouds`, `addModBlocks`, `enableWavingLeaves`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
+2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `disableBlockClouds`, `addModBlocks`, `enableWavingLeaves`, `enableLodShadows`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
 
 ### Mod blocks in the pack's `block.properties`
 
@@ -121,6 +122,10 @@ Complementary decides what sways, what lets sunlight through and which material 
 - Inside dh programs `near` / `far` are DH's planes, not vanilla's. Use `gbufferProjection` for vanilla projection and `dhProjection` / `dhProjectionInverse` for DH's. Screen x/y is the same in both, only depth differs.
 - Available names: macro `DISTANT_HORIZONS`; `DH_BLOCK_WATER` and the other `DH_BLOCK_*` ids; vertex input `dhMaterialId`; uniforms `dhRenderDistance` (int, blocks), `dhFarPlane`, `dhNearPlane`. `gl_MultiTexCoord1` is the 0-1 lightmap coordinate.
 - The pack's reflection image is `gaux2` (colortex5), stored as `pow(colour, 0.125) * 0.5`, and it already contains the LODs.
+- LODs only cast shadows if the pack has a `dh_shadow` program (there is no fallback to `shadow`). In that pass the `gl_` matrices are the shadow view and projection.
+- Never set `dhShadow.enabled=true`. It is not needed (unset counts as on for creating the program), and it makes Iris build the shadow culling frustum from DH's projection instead of vanilla's. DH's near plane is far from the camera, so vanilla chunks near the player get culled from the shadow map depending on camera angle: sunlit tower interiors, and water turning flat brown because its bed is suddenly lit. Unset, the frustum is the vanilla one, which reaches 4 times the render distance, so LODs further than that cast no shadows.
+- The pack's shadow map is distorted (`shadowMapBias = 1 - 25.6 / shadowDistance`), so a texel is about 0.02 blocks at the player but 2-3 blocks at 300 and over 20 at 1000 with `shadowDistance=1024`. The distortion is per vertex and LOD triangles are huge, so `dh_shadow.glsl` recomputes depth per pixel and `dh.glsl` scales its bias by the texel size.
+- The shadow projection keeps Iris's default planes (0.05 to 256). The pack stores clip z * 0.2, which stretches that to about 600 blocks either side of the player along the light direction. Asking Iris for DH-sized planes (`shadowNearPlane`/`shadowFarPlane` = -1) would rescale depth and break every bias in the pack's own shadow code.
 - The pack sets `clouds=fancy`; vanilla clouds and DH's own clouds both render wrongly over LODs, so the copy sets `clouds=off` and `dhClouds=off`. The pack's shader clouds still work.
 
 ### Dev setup on a new machine
@@ -143,8 +148,8 @@ There is no automated check for any of this. The result has to be looked at in g
 
 ### State and ideas
 
-Done: LOD terrain and water lighting, border fog moved to the DH distance, distance haze with a settings slider, cloud fix, wave normals and terrain reflections on distant water, LODs in nearby water's reflections.
+Done: LOD terrain and water lighting, border fog moved to the DH distance, distance haze with a settings slider, cloud fix, wave normals and terrain reflections on distant water, LODs in nearby water's reflections, shadow map shadows on LODs out to the pack's `shadowDistance` (written but not yet looked at in game).
 
-Not done: shadows on distant terrain; Nether and End (only `OVERWORLD` dh programs exist); DH palm crowns (an attempt is on branch `dh-palm-crowns`, rejected as too blocky).
+Not done: shadows past `shadowDistance` (screen space shadows against `dhDepthTex` would be the way); Nether and End (only `OVERWORLD` dh programs exist); DH palm crowns (an attempt is on branch `dh-palm-crowns`, rejected as too blocky).
 
 BSL is the visual reference for how distant water should look.

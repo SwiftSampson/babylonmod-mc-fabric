@@ -3,7 +3,7 @@ Distant Horizons LOD programs for Complementary v4 - installed by Babylon Mod.
 
 Iris gives DH its own depth buffer, so LODs are never depth-tested against
 vanilla chunks and the pack's deferred pass treats LOD pixels as sky. That means:
-  - lighting and fog have to be finished here, nothing later will add them;
+  - lighting, shadows and fog have to be finished here, nothing later will add them;
   - LOD water is drawn after vanilla terrain, so it must be thrown away by hand
     wherever vanilla geometry already covers the pixel (depthtex0 < 1.0).
 */
@@ -191,6 +191,46 @@ bool IsDHMaterial(int id) {
 	#include "/lib/reflections/dhReflections.glsl"
 #endif
 
+#ifdef SHADOWS
+	uniform sampler2DShadow shadowtex0;
+
+	//Sun shadow on a LOD, read from the pack's shadow map, which program/dh_shadow.glsl draws
+	//the LODs into. 1.0 is fully lit. Past the reach of the map everything counts as lit.
+	float GetDHShadow(vec3 worldPos, float NdotL) {
+		float coverage = clamp((shadowDistance * 0.9166667 - length(worldPos)) / (shadowDistance * 0.125), 0.0, 1.0);
+		if (coverage <= 0.0 || NdotL <= 0.0) return 1.0;
+
+		vec3 shadowPos = WorldToShadow(worldPos);
+		float distortFactor = length(shadowPos.xy) * shadowMapBias + (1.0 - shadowMapBias);
+
+		//Blocks covered by one texel here. The distortion spends most of the map near the player.
+		float texelBlocks = 2.0 * shadowDistance / float(shadowMapResolution)
+						  * distortFactor * distortFactor / (1.0 - shadowMapBias);
+
+		float NdotLm = NdotL * 0.99 + 0.01;
+		float slope = min(sqrt(1.0 - NdotLm * NdotLm) / NdotLm, 6.0);
+		float biasBlocks = 0.5 + 1.5 * texelBlocks * slope;
+
+		//The pack stores clip z * 0.2, which makes one block this much depth
+		float depthPerBlock = abs(shadowProjection[2][2]) * 0.1;
+
+		shadowPos.xy = shadowPos.xy / distortFactor * 0.5 + 0.5;
+		shadowPos.z = shadowPos.z * 0.1 + 0.5 - biasBlocks * depthPerBlock;
+
+		//Nothing is known about a spot further from the sun than the map reaches
+		coverage *= clamp((1.0 - shadowPos.z) / (64.0 * depthPerBlock), 0.0, 1.0);
+
+		float offset = 1.0 / float(shadowMapResolution);
+		float shadow = shadow2D(shadowtex0, shadowPos).x * 2.0;
+		shadow += shadow2D(shadowtex0, vec3(shadowPos.xy + vec2( offset,  offset), shadowPos.z)).x;
+		shadow += shadow2D(shadowtex0, vec3(shadowPos.xy + vec2(-offset,  offset), shadowPos.z)).x;
+		shadow += shadow2D(shadowtex0, vec3(shadowPos.xy + vec2( offset, -offset), shadowPos.z)).x;
+		shadow += shadow2D(shadowtex0, vec3(shadowPos.xy + vec2(-offset, -offset), shadowPos.z)).x;
+
+		return mix(1.0, shadow / 6.0, coverage);
+	}
+#endif
+
 //Program//
 void main() {
 	#ifdef DH_WATER
@@ -216,7 +256,7 @@ void main() {
 		if (water) albedo.rgb = waterColor.rgb * waterColor.rgb * 3.0 * waterColor.a;
 	#endif
 
-	//Lighting, following lib/lighting/forwardLighting.glsl without the shadow map
+	//Lighting, following lib/lighting/forwardLighting.glsl
 	vec2 lightmap = clamp((lmCoord - 0.03125) * 1.06667, 0.0, 1.0);
 	if (illuminated) lightmap.x = 1.0;
 
@@ -231,8 +271,12 @@ void main() {
 	vec3 lightingCol = pow(lightCol, vec3(1.0 + sunVisibility * 1.5 - 0.5 * timeBrightness)) * LIGHT_GROUND;
 	vec3 ambientColM = ambientCol * AMBIENT_GROUND;
 
-	float skyExposure = smoothstep(0.7, 0.95, lightmap.y);
-	vec3 sceneLighting = mix(ambientColM, lightingCol, NdotL * shadowMult * skyExposure);
+	//Sky light stands in for shadows under overhangs, the shadow map adds the ones cast by terrain
+	float shadow = smoothstep(0.7, 0.95, lightmap.y);
+	#ifdef SHADOWS
+		shadow *= GetDHShadow(worldPos, NdotL);
+	#endif
+	vec3 sceneLighting = mix(ambientColM, lightingCol, NdotL * shadowMult * shadow);
 	if (isEyeInWater == 0) sceneLighting *= pow(lightmap.y, 2.5);
 
 	float lightmapX2 = lightmap.x * lightmap.x;

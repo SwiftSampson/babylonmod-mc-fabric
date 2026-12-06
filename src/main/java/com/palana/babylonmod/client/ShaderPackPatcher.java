@@ -37,14 +37,14 @@ import net.minecraft.util.Formatting;
  * shaderpacks/ComplementaryShaders_v4.7.2 -> shaderpacks/ComplementaryShaders_v4.7.2-BabylonDH
  *
  * The copy gets our DH programs (shipped in the mod jar under shaderpatch/) and
- * one edit to the pack's fog so its border fog ends at the DH render distance
- * instead of the vanilla one. It also lists the mod's plants and bricks in the
- * pack's block.properties, so they sway and are lit like their vanilla
+ * a few small edits to the pack's own files, such as its border fog ending at the
+ * DH render distance instead of the vanilla one. It also lists the mod's plants and
+ * bricks in the pack's block.properties, so they sway and are lit like their vanilla
  * counterparts. The original pack is never modified.
  */
 public final class ShaderPackPatcher {
-    /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "10";
+    /** Bump whenever the shipped shader files or the edits to the pack change, to rebuild existing copies. */
+    private static final String PATCH_VERSION = "11";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -58,7 +58,10 @@ public final class ShaderPackPatcher {
             "shaders/dh_water.fsh",
             "shaders/dh_generic.vsh",
             "shaders/dh_generic.fsh",
+            "shaders/dh_shadow.vsh",
+            "shaders/dh_shadow.fsh",
             "shaders/program/dh.glsl",
+            "shaders/program/dh_shadow.glsl",
             "shaders/lib/reflections/dhReflections.glsl");
 
     private static final String FOG_FILE = "shaders/lib/atmospherics/fog.glsl";
@@ -206,6 +209,7 @@ public final class ShaderPackPatcher {
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
         addModBlocks(mod, target.resolve(BLOCKS_FILE));
         enableWavingLeaves(target.resolve(SETTINGS_FILE));
+        enableLodShadows(target.resolve("shaders/shaders.properties"));
 
         // Carry the player's shader options over to the copy.
         Path options = shaderpacks.resolve(baseName + ".txt");
@@ -354,6 +358,21 @@ public final class ShaderPackPatcher {
             return;
         }
         Files.writeString(settingsFile, patched, StandardCharsets.UTF_8);
+    }
+
+    /**
+     * Makes dh_shadow follow the pack's own shadow toggle.
+     *
+     * dhShadow.enabled is deliberately left unset. Iris draws LODs into the shadow map either
+     * way once dh_shadow exists, but with it set to true Iris culls the shadow pass against
+     * DH's projection, whose near plane is far from the camera, and the vanilla chunks close
+     * to the player drop out of the shadow map depending on where the camera points.
+     */
+    private static void enableLodShadows(Path properties) throws IOException {
+        String existing = Files.isRegularFile(properties) ? Files.readString(properties, StandardCharsets.UTF_8) : "";
+        Files.writeString(properties,
+                existing + "\n# Babylon Mod: Distant Horizons LODs cast shadows\nprogram.dh_shadow.enabled=SHADOWS\n",
+                StandardCharsets.UTF_8);
     }
 
     private static boolean skip(String relativePath) {
