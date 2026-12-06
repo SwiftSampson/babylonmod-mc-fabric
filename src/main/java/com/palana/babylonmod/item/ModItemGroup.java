@@ -349,7 +349,6 @@ public class ModItemGroup {
                         entries.add(ModBlocks.FOLIAGE_DARK);
                         entries.add(ModBlocks.FOLIAGE_FLOWERS);
 
-                        // entries.add(ModBlocks.RUBY_FENCE);
 
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST_SLAB);

@@ -20,13 +20,14 @@ import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.WorldAccess;
 
 public class ModDirectionalSlabBlock extends SlabBlock {
-    public static DirectionProperty FACING = Properties.FACING;
+    public static DirectionProperty FACING = Properties.HORIZONTAL_FACING;
     public static final EnumProperty<SlabType> TYPE = Properties.SLAB_TYPE;
     public static final BooleanProperty WATERLOGGED = Properties.WATERLOGGED;
     protected static final VoxelShape BOTTOM_AABB = Block.createCuboidShape(0.0D, 0.0D, 0.0D, 16.0D, 8.0D, 16.0D);
     protected static final VoxelShape TOP_AABB = Block.createCuboidShape(0.0D, 8.0D, 0.0D, 16.0D, 16.0D, 16.0D);
     public static final BooleanProperty IS_ABOVE_FENCE = BooleanProperty.of("is_above_fence");
-    protected static final EnumProperty<LocationType> LOCATION = EnumProperty.of("location", LocationType.class);
+    protected static final EnumProperty<LocationType> LOCATION = EnumProperty.of("location", LocationType.class,
+            LocationType.MIDDLE, LocationType.LEFT, LocationType.RIGHT);
 
     public ModDirectionalSlabBlock(Settings settings) {
 
@@ -93,36 +94,21 @@ public class ModDirectionalSlabBlock extends SlabBlock {
             if (clockwiseBlock.equals("block.babylonmod.market_roof_slanted")
                     && oppositeClockwiseBlock.equals("block.babylonmod.market_roof_slanted")) {
 
-                System.out.println("SLAB LOGS MIDDLE BLOCK");
                 location = LocationType.MIDDLE;
-                System.out.println(
-                        "SLAB BLOCKS. direction: " + pState.get(FACING) + ", isAboveFence: " + isAboveFence
-                                + ", location: " + location + ", blockType: " + pState.get(TYPE));
 
                 return pState.with(IS_ABOVE_FENCE, isAboveFence).with(LOCATION, LocationType.MIDDLE);
             } else if (clockwiseBlock.equals("block.babylonmod.market_roof_slanted")) {
-                System.out.println("SLAB LOGS LEFT BLOCK");
                 location = LocationType.LEFT;
-                System.out.println(
-                        "SLAB BLOCKS. direction: " + pState.get(FACING) + ", isAboveFence: " + isAboveFence
-                                + ", location: " + location + ", blockType: " + pState.get(TYPE));
 
                 return pState.with(IS_ABOVE_FENCE, isAboveFence).with(LOCATION, LocationType.LEFT);
             } else if (oppositeClockwiseBlock.equals("block.babylonmod.market_roof_slanted")) {
-                System.out.println("SLAB LOGS RIGHT BLOCK");
                 location = LocationType.RIGHT;
-                System.out.println(
-                        "SLAB BLOCKS. direction: " + pState.get(FACING) + ", isAboveFence: " + isAboveFence
-                                + ", location: " + location + ", blockType: " + pState.get(TYPE));
 
                 return pState.with(IS_ABOVE_FENCE, isAboveFence).with(LOCATION, LocationType.RIGHT);
 
             }
 
         }
-        System.out.println(
-                "SLAB BLOCKS. direction: " + pState.get(FACING) + ", isAboveFence: " + isAboveFence
-                        + ", location: " + location + ", blockType: " + pState.get(TYPE));
 
         return pState.with(IS_ABOVE_FENCE, isAboveFence);
 

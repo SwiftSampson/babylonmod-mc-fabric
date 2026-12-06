@@ -33,30 +33,7 @@ import net.minecraft.block.sapling.SaplingGenerator;
 
 public class ModBlocks {
 
-        public static Block LAPIS_BRICK = registerBlock("lapis_brick",
-                        new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE_WALL)));
-
-        public static Block LAPIS_BRICK_STAIRS = registerBlock("lapis_brick_stairs",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE_STAIRS)));
-
-        public static Block LAPIS_BRICK_SLAB = registerBlock("lapis_brick_slab",
-                        new SlabBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE_SLAB)));
-
-        public static Block PALM_CORE_BOTTOM = registerBlock("palm_core_bottom",
-                        new Block(FabricBlockSettings.copyOf(Blocks.FERN)));
-
-        public static Block PALM_CORE_TOP = registerBlock("palm_core_top",
-                        new Block(FabricBlockSettings.copyOf(Blocks.FERN)));
-
         public static Block PALM_LEAVES = registerBlock("palm_leaves",
-                        new DirectionalPalmLeaves(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
-
-        public static Block PALM_LEAVES_2 = registerBlock("palm_leaves_2",
-                        new Block(FabricBlockSettings.copyOf(Blocks.IRON_BLOCK)));
-
-        public static Block PALM_TOP = registerBlock("palm_top",
                         new DirectionalPalmLeaves(
                                         FabricBlockSettings.copyOf(Blocks.OAK_LEAVES)));
 
@@ -67,9 +44,6 @@ public class ModBlocks {
         public static Block OAK_LOG_TWO = registerBlock("oak_log_two",
                         new ModScalableBlock(
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
-
-        public static Block PALM_CORE_FROND = registerBlock("palm_core_frond",
-                        new Block(FabricBlockSettings.copyOf(Blocks.FERN)));
 
         // Straight tower shit
         public static Block SANDSTONE_PEAK = registerBlock("sandstone_peak",
@@ -430,7 +404,7 @@ public class ModBlocks {
 
         public static Block LIME_GYPSUM_PLASTER_RECESS = registerBlock(
                         "lime_gypsum_plaster_recess",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block SANDSTONE_PEAK_CORNER_DIAGONAL = registerBlock(
@@ -472,11 +446,6 @@ public class ModBlocks {
                         new ModDiagonalBlock(
                                         FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).nonOpaque()));
 
-        public static Block SANDSTONE_EXTENDED_BLOCK_CORNER_DIAGONAL = registerBlock(
-                        "sandstone_extended_block_corner_diagonal",
-                        new ModDiagonalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.IRON_BLOCK).nonOpaque()));
-
         public static Block SANDSTONE_ROUND_WINDOW = registerBlock(
                         "sandstone_round_window",
                         new ModDirectionalBlock(
@@ -499,72 +468,72 @@ public class ModBlocks {
 
         public static Block SANDSTONE_WINDOW_RECTANGLE = registerBlock(
                         "sandstone_window_rectangle",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE_STAIRS).nonOpaque()));
 
         public static Block SANDSTONE_WINDOW_RECTANGLE_STEPPED = registerBlock(
                         "sandstone_window_rectangle_stepped",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE_STAIRS)));
 
         public static Block POLISHED_SANDSTONE_FENCE = registerBlock(
                         "polished_sandstone_fence",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block POLISHED_SANDSTONE_FENCE_SMALL = registerBlock(
                         "polished_sandstone_fence_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block POLISHED_SANDSTONE_FENCE_SHORT = registerBlock(
                         "polished_sandstone_fence_short",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block POLISHED_SANDSTONE_FENCE_SHORT_SMALL = registerBlock(
                         "polished_sandstone_fence_short_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LAPIS_FENCE = registerBlock(
                         "lapis_fence",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LAPIS_FENCE_SMALL = registerBlock(
                         "lapis_fence_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LAPIS_FENCE_SHORT = registerBlock(
                         "lapis_fence_short",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LAPIS_FENCE_SHORT_SMALL = registerBlock(
                         "lapis_fence_short_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE = registerBlock(
                         "lime_gypsum_plaster_fence",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SMALL = registerBlock(
                         "lime_gypsum_plaster_fence_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SHORT = registerBlock(
                         "lime_gypsum_plaster_fence_short",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SHORT_SMALL = registerBlock(
                         "lime_gypsum_plaster_fence_short_small",
-                        new StairsBlock(ModBlocks.LAPIS_BRICK.getDefaultState(),
+                        new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
                                         FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
 
         public static Block DYNAMIC_SAND = registerBlock(
@@ -815,10 +784,6 @@ public class ModBlocks {
                         "small_tan_rug",
                         new ModRugBlock(
                                         FabricBlockSettings.copyOf(Blocks.RED_WOOL)));
-
-        public static final Block RUBY_FENCE = registerBlock("ruby_fence",
-                        new WallBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_FENCE)));
 
         public static Block WHEAT_SACK = registerBlock(
                         "wheat_sack",

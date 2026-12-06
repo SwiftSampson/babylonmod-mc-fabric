@@ -1,6 +1,6 @@
 # Blender 4.3.2
 # www.blender.org
-mtllib Lamassu.mtl
+mtllib lamassu.mtl
 o Top_Half
 v 0.283543 2.658544 6.039229
 v 0.757158 2.658544 5.907773

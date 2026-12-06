@@ -63,7 +63,6 @@ public class ModDiagonalBlock extends HorizontalFacingBlock implements Waterlogg
     @Override
     public BlockState getStateForNeighborUpdate(BlockState state, Direction direction, BlockState neighborState,
             WorldAccess world, BlockPos pos, BlockPos neighborPos) {
-        System.out.println("getStateForNeighborUpdate");
 
         boolean shouldBeWaterlogged = isAdjacentToWater(world, pos);
 
@@ -92,7 +91,6 @@ public class ModDiagonalBlock extends HorizontalFacingBlock implements Waterlogg
     }
 
     private static boolean isAdjacentToWater(WorldAccess world, BlockPos pos) {
-        System.out.println("isAdjacentToWater");
 
         // Offset the position vertically down by 2
         BlockPos belowPos = pos;

@@ -12,7 +12,7 @@ import net.minecraft.util.math.Direction;
 import net.minecraft.world.World;
 
 public class ModProcessionalBlock extends Block {
-        public static final IntProperty VARIANT = IntProperty.of("variant", 0, 6);
+        public static final IntProperty VARIANT = IntProperty.of("variant", 0, 4);
         public static DirectionProperty FACING = Properties.HORIZONTAL_FACING;
 
         public ModProcessionalBlock(Settings settings) {
@@ -57,7 +57,7 @@ public class ModProcessionalBlock extends Block {
                         } else if (leftBlock.get(VARIANT) == 3) {
                                 variant = 4;
                         } else {
-                                variant = 5;
+                                variant = 0;
 
                         }
 

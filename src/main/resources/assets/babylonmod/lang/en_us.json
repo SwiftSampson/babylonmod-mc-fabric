@@ -1,5 +1,4 @@
 {
-  "block.babylonmod.lapis_brick": "Lapis Lazuli Bricks",
 
   "block.babylonmod.ebony_log": "Ebony Log",
   "block.babylonmod.ebony_wood": "Ebony Wood",
@@ -13,10 +12,5 @@
 
   "creativetab.babylon_tab": "Babylon Custom Blocks",
   "creativetab.dev_tab": "Developer Tab",
-  "creativetab.mc_babylon_tab": "Babylon Repurposed Blocks",
-
-  "block.babylonmod.palm_core_bottom": "Palm Core Bottom",
-  "block.babylonmod.palm_core_top": "Palm Core Top",
-  "block.babylonmod.palm_core_frond": "Palm Frond",
-  "block.babylonmod.palm_top": "Palm Top"
+  "creativetab.mc_babylon_tab": "Babylon Repurposed Blocks"
 }

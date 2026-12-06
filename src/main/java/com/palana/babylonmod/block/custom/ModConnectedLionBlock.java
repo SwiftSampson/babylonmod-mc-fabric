@@ -26,9 +26,10 @@ import org.jetbrains.annotations.Nullable;
 import com.palana.babylonmod.block.custom.types.LocationType;
 
 public class ModConnectedLionBlock extends Block {
-    public static final IntProperty VARIANT = IntProperty.of("variant", 1, 6);
+    public static final IntProperty VARIANT = IntProperty.of("variant", 1, 4);
     public static DirectionProperty FACING = Properties.HORIZONTAL_FACING;
-    protected static final EnumProperty<LocationType> LOCATION = EnumProperty.of("location", LocationType.class);
+    protected static final EnumProperty<LocationType> LOCATION = EnumProperty.of("location", LocationType.class,
+            LocationType.BOTTOM, LocationType.TOP);
 
     public ModConnectedLionBlock(Settings settings) {
         super(settings);
@@ -99,7 +100,6 @@ public class ModConnectedLionBlock extends Block {
             }
         }
 
-        System.out.println("belowBlock " + belowBlock.getBlock().getTranslationKey());
         return this.getDefaultState().with(FACING, ctx.getHorizontalPlayerFacing())
                 .with(VARIANT, variant).with(LOCATION, location);
 

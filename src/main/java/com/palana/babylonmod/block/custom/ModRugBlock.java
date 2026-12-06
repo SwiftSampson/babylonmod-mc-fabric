@@ -13,8 +13,8 @@ import net.minecraft.world.World;
 import org.jetbrains.annotations.Nullable;
 
 public class ModRugBlock extends Block {
-        public static final IntProperty VARIANT = IntProperty.of("variant", 0, 6);
-        public static DirectionProperty FACING = Properties.FACING;
+        public static final IntProperty VARIANT = IntProperty.of("variant", 0, 1);
+        public static DirectionProperty FACING = Properties.HORIZONTAL_FACING;
 
         public ModRugBlock(Settings settings) {
                 super(settings);
