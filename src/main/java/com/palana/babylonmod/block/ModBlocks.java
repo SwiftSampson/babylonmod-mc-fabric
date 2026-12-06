@@ -15,6 +15,7 @@ import com.palana.babylonmod.block.custom.ModProcessionalBlock;
 import com.palana.babylonmod.block.custom.ModRugBlock;
 import com.palana.babylonmod.block.custom.ModSaplingBlock;
 import com.palana.babylonmod.block.custom.ModScalableBlock;
+import com.palana.babylonmod.block.custom.ModWaterloggedDirectionalBlock;
 import com.palana.babylonmod.block.custom.ModWheatBlock;
 import com.palana.babylonmod.block.custom.types.SizeType;
 import com.palana.babylonmod.world.tree.PalmSaplingGenerator;
@@ -619,28 +620,28 @@ public class ModBlocks {
 
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT = registerBlock(
                         "sandstone_bridge_back_right",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT = registerBlock(
                         "sandstone_bridge_back_left",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER = registerBlock(
                         "sandstone_bridge_front_center",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT = registerBlock(
                         "sandstone_bridge_front_right",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT = registerBlock(
                         "sandstone_bridge_front_left",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block MARKET_STALL = registerBlock(
                         "market_stall",
@@ -656,53 +657,53 @@ public class ModBlocks {
                         new ModDirectionalSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_back_right_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_back_left_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_center_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_right_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_left_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_back_right_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_back_left_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_center_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_right_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_left_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block LAMASSU = registerBlock(
                         "lamassu",

@@ -44,7 +44,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the edits to the pack change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "11";
+    private static final String PATCH_VERSION = "12";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
