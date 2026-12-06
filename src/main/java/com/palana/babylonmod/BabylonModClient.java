@@ -96,7 +96,21 @@ public class BabylonModClient implements ClientModInitializer {
                         ModBlocks.BABYLON_ROSE_BUSH,
                         ModBlocks.BABYLON_PEONY,
                         ModBlocks.BABYLON_PITCHER_PLANT,
-                        ModBlocks.BABYLON_PINK_PETALS);
+                        ModBlocks.BABYLON_PINK_PETALS,
+                        ModBlocks.BABYLON_POTTED_DANDELION,
+                        ModBlocks.BABYLON_POTTED_POPPY,
+                        ModBlocks.BABYLON_POTTED_BLUE_ORCHID,
+                        ModBlocks.BABYLON_POTTED_ALLIUM,
+                        ModBlocks.BABYLON_POTTED_AZURE_BLUET,
+                        ModBlocks.BABYLON_POTTED_RED_TULIP,
+                        ModBlocks.BABYLON_POTTED_ORANGE_TULIP,
+                        ModBlocks.BABYLON_POTTED_WHITE_TULIP,
+                        ModBlocks.BABYLON_POTTED_PINK_TULIP,
+                        ModBlocks.BABYLON_POTTED_OXEYE_DAISY,
+                        ModBlocks.BABYLON_POTTED_CORNFLOWER,
+                        ModBlocks.BABYLON_POTTED_LILY_OF_THE_VALLEY,
+                        ModBlocks.BABYLON_POTTED_WITHER_ROSE,
+                        ModBlocks.BABYLON_POTTED_TORCHFLOWER);
         // Petal stems take the same fixed grass colour as the mod's grass and ferns; the petals are untinted.
         ColorProviderRegistry.BLOCK.register((state, view, pos, tintIndex) -> tintIndex != 0 ? 0xbfb755 : -1,
                         ModBlocks.BABYLON_PINK_PETALS);

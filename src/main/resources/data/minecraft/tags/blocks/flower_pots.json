@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "babylonmod:babylon_potted_dandelion",
+    "babylonmod:babylon_potted_poppy",
+    "babylonmod:babylon_potted_blue_orchid",
+    "babylonmod:babylon_potted_allium",
+    "babylonmod:babylon_potted_azure_bluet",
+    "babylonmod:babylon_potted_red_tulip",
+    "babylonmod:babylon_potted_orange_tulip",
+    "babylonmod:babylon_potted_white_tulip",
+    "babylonmod:babylon_potted_pink_tulip",
+    "babylonmod:babylon_potted_oxeye_daisy",
+    "babylonmod:babylon_potted_cornflower",
+    "babylonmod:babylon_potted_lily_of_the_valley",
+    "babylonmod:babylon_potted_wither_rose",
+    "babylonmod:babylon_potted_torchflower"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/flowers/flower_pot_cross",
+  "textures": {
+    "plant": "babylonmod:block/flowers/torchflower_pot"
+  }
+}

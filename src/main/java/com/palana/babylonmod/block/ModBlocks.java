@@ -1192,6 +1192,37 @@ public class ModBlocks {
         public static Block BABYLON_PINK_PETALS = registerBlock("babylon_pink_petals",
                         new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
 
+        // Potted versions. Putting one of the flowers above into a vanilla flower pot gives these;
+        // like the vanilla potted flowers they have no item of their own.
+        public static Block BABYLON_POTTED_DANDELION = registerBlockWithoutItem("babylon_potted_dandelion",
+                        new FlowerPotBlock(BABYLON_DANDELION, FabricBlockSettings.copyOf(Blocks.POTTED_DANDELION)));
+        public static Block BABYLON_POTTED_POPPY = registerBlockWithoutItem("babylon_potted_poppy",
+                        new FlowerPotBlock(BABYLON_POPPY, FabricBlockSettings.copyOf(Blocks.POTTED_POPPY)));
+        public static Block BABYLON_POTTED_BLUE_ORCHID = registerBlockWithoutItem("babylon_potted_blue_orchid",
+                        new FlowerPotBlock(BABYLON_BLUE_ORCHID, FabricBlockSettings.copyOf(Blocks.POTTED_BLUE_ORCHID)));
+        public static Block BABYLON_POTTED_ALLIUM = registerBlockWithoutItem("babylon_potted_allium",
+                        new FlowerPotBlock(BABYLON_ALLIUM, FabricBlockSettings.copyOf(Blocks.POTTED_ALLIUM)));
+        public static Block BABYLON_POTTED_AZURE_BLUET = registerBlockWithoutItem("babylon_potted_azure_bluet",
+                        new FlowerPotBlock(BABYLON_AZURE_BLUET, FabricBlockSettings.copyOf(Blocks.POTTED_AZURE_BLUET)));
+        public static Block BABYLON_POTTED_RED_TULIP = registerBlockWithoutItem("babylon_potted_red_tulip",
+                        new FlowerPotBlock(BABYLON_RED_TULIP, FabricBlockSettings.copyOf(Blocks.POTTED_RED_TULIP)));
+        public static Block BABYLON_POTTED_ORANGE_TULIP = registerBlockWithoutItem("babylon_potted_orange_tulip",
+                        new FlowerPotBlock(BABYLON_ORANGE_TULIP, FabricBlockSettings.copyOf(Blocks.POTTED_ORANGE_TULIP)));
+        public static Block BABYLON_POTTED_WHITE_TULIP = registerBlockWithoutItem("babylon_potted_white_tulip",
+                        new FlowerPotBlock(BABYLON_WHITE_TULIP, FabricBlockSettings.copyOf(Blocks.POTTED_WHITE_TULIP)));
+        public static Block BABYLON_POTTED_PINK_TULIP = registerBlockWithoutItem("babylon_potted_pink_tulip",
+                        new FlowerPotBlock(BABYLON_PINK_TULIP, FabricBlockSettings.copyOf(Blocks.POTTED_PINK_TULIP)));
+        public static Block BABYLON_POTTED_OXEYE_DAISY = registerBlockWithoutItem("babylon_potted_oxeye_daisy",
+                        new FlowerPotBlock(BABYLON_OXEYE_DAISY, FabricBlockSettings.copyOf(Blocks.POTTED_OXEYE_DAISY)));
+        public static Block BABYLON_POTTED_CORNFLOWER = registerBlockWithoutItem("babylon_potted_cornflower",
+                        new FlowerPotBlock(BABYLON_CORNFLOWER, FabricBlockSettings.copyOf(Blocks.POTTED_CORNFLOWER)));
+        public static Block BABYLON_POTTED_LILY_OF_THE_VALLEY = registerBlockWithoutItem("babylon_potted_lily_of_the_valley",
+                        new FlowerPotBlock(BABYLON_LILY_OF_THE_VALLEY, FabricBlockSettings.copyOf(Blocks.POTTED_LILY_OF_THE_VALLEY)));
+        public static Block BABYLON_POTTED_WITHER_ROSE = registerBlockWithoutItem("babylon_potted_wither_rose",
+                        new FlowerPotBlock(BABYLON_WITHER_ROSE, FabricBlockSettings.copyOf(Blocks.POTTED_WITHER_ROSE)));
+        public static Block BABYLON_POTTED_TORCHFLOWER = registerBlockWithoutItem("babylon_potted_torchflower",
+                        new FlowerPotBlock(BABYLON_TORCHFLOWER, FabricBlockSettings.copyOf(Blocks.POTTED_TORCHFLOWER)));
+
         public static Block BABYLON_HAY_BALE = registerBlock("babylon_hay_bale",
                         new PillarBlock(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK)));
 
@@ -1200,6 +1231,10 @@ public class ModBlocks {
 
         private static Block registerBlock(String name, Block block) {
                 registerBlockItem(name, block);
+                return Registry.register(Registries.BLOCK, new Identifier(BabylonMod.MOD_ID, name), block);
+        }
+
+        private static Block registerBlockWithoutItem(String name, Block block) {
                 return Registry.register(Registries.BLOCK, new Identifier(BabylonMod.MOD_ID, name), block);
         }
 

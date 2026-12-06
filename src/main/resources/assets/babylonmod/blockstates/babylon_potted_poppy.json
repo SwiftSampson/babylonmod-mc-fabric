@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/potted_poppy",
+        "weight": 20
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_poppy1",
+        "weight": 20
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_poppy2",
+        "weight": 20
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_poppy3",
+        "weight": 20
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_poppy4",
+        "weight": 20
+      }
+    ]
+  }
+}

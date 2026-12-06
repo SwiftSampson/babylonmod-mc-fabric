@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/flowers/flower_pot_cross2",
+  "textures": {
+    "plant": "babylonmod:block/flowers/oxeye_daisy_pot2"
+  }
+}

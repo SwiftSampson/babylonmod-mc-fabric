@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/potted_lily_of_the_valley",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_lily_of_the_valley1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_lily_of_the_valley2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_lily_of_the_valley3",
+        "weight": 25
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion3",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion4",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_dandelion5",
+        "weight": 25
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/potted_pink_tulip",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_pink_tulip1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_pink_tulip2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/potted_pink_tulip3",
+        "weight": 25
+      }
+    ]
+  }
+}
