@@ -1,0 +1,7 @@
+{
+  "parent": "babylonmod:block/flowers/flowerbed_2",
+  "textures": {
+    "flowerbed": "babylonmod:block/flowers/pink_petals",
+    "stem": "babylonmod:block/flowers/pink_petals_stem"
+  }
+}

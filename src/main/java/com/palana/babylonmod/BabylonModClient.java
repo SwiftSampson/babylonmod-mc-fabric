@@ -75,6 +75,32 @@ public class BabylonModClient implements ClientModInitializer {
         ColorProviderRegistry.BLOCK.register((state, view, pos, tintIndex) -> 0xbfb755, ModBlocks.BABYLON_LARGE_FERN);
         ColorProviderRegistry.ITEM.register((stack, tintIndex) -> 0xbfb755, ModBlocks.BABYLON_LARGE_FERN);
 
+        // Flowers
+        BlockRenderLayerMap.INSTANCE.putBlocks(RenderLayer.getCutout(),
+                        ModBlocks.BABYLON_DANDELION,
+                        ModBlocks.BABYLON_POPPY,
+                        ModBlocks.BABYLON_BLUE_ORCHID,
+                        ModBlocks.BABYLON_ALLIUM,
+                        ModBlocks.BABYLON_AZURE_BLUET,
+                        ModBlocks.BABYLON_RED_TULIP,
+                        ModBlocks.BABYLON_ORANGE_TULIP,
+                        ModBlocks.BABYLON_WHITE_TULIP,
+                        ModBlocks.BABYLON_PINK_TULIP,
+                        ModBlocks.BABYLON_OXEYE_DAISY,
+                        ModBlocks.BABYLON_CORNFLOWER,
+                        ModBlocks.BABYLON_LILY_OF_THE_VALLEY,
+                        ModBlocks.BABYLON_WITHER_ROSE,
+                        ModBlocks.BABYLON_TORCHFLOWER,
+                        ModBlocks.BABYLON_SUNFLOWER,
+                        ModBlocks.BABYLON_LILAC,
+                        ModBlocks.BABYLON_ROSE_BUSH,
+                        ModBlocks.BABYLON_PEONY,
+                        ModBlocks.BABYLON_PITCHER_PLANT,
+                        ModBlocks.BABYLON_PINK_PETALS);
+        // Petal stems take the same fixed grass colour as the mod's grass and ferns; the petals are untinted.
+        ColorProviderRegistry.BLOCK.register((state, view, pos, tintIndex) -> tintIndex != 0 ? 0xbfb755 : -1,
+                        ModBlocks.BABYLON_PINK_PETALS);
+
         // Foliage Light — fixed colour sampled from BabylonCraft oak_leaves colormap
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.FOLIAGE_LIGHT, RenderLayer.getCutout());
         ColorProviderRegistry.BLOCK.register((state, world, pos, tintIndex) -> 0xAFB260, ModBlocks.FOLIAGE_LIGHT);

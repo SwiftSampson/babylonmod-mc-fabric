@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/red_tulip"
+      },
+      {
+        "model": "babylonmod:block/flowers/red_tulip1"
+      },
+      {
+        "model": "babylonmod:block/flowers/red_tulip2"
+      },
+      {
+        "model": "babylonmod:block/flowers/red_tulip3"
+      }
+    ]
+  }
+}

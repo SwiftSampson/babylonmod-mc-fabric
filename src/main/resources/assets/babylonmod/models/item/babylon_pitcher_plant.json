@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/flowers/custom_cross",
+  "textures": {
+    "cross": "babylonmod:block/flowers/pitcher_crop_top_stage_4"
+  }
+}

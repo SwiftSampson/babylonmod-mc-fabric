@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/allium",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/allium1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/allium2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/allium3",
+        "weight": 25
+      }
+    ]
+  }
+}

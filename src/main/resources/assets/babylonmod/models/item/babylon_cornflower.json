@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/flowers/custom_cross_small",
+  "textures": {
+    "cross": "babylonmod:block/flowers/cornflower"
+  }
+}

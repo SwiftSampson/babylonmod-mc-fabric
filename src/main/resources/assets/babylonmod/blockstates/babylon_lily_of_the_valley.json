@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/lily_of_the_valley"
+      },
+      {
+        "model": "babylonmod:block/flowers/lily_of_the_valley1"
+      },
+      {
+        "model": "babylonmod:block/flowers/lily_of_the_valley2"
+      },
+      {
+        "model": "babylonmod:block/flowers/lily_of_the_valley3"
+      }
+    ]
+  }
+}

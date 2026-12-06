@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/oxeye_daisy",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/oxeye_daisy1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/oxeye_daisy2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/oxeye_daisy3",
+        "weight": 25
+      }
+    ]
+  }
+}

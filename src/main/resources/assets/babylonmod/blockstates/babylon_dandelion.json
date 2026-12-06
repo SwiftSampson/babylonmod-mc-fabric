@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/dandelion"
+      },
+      {
+        "model": "babylonmod:block/flowers/dandelion1"
+      },
+      {
+        "model": "babylonmod:block/flowers/dandelion2"
+      },
+      {
+        "model": "babylonmod:block/flowers/dandelion3"
+      },
+      {
+        "model": "babylonmod:block/flowers/dandelion4"
+      },
+      {
+        "model": "babylonmod:block/flowers/dandelion5"
+      }
+    ]
+  }
+}

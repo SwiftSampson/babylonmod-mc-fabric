@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/poppy"
+      },
+      {
+        "model": "babylonmod:block/flowers/poppy1"
+      },
+      {
+        "model": "babylonmod:block/flowers/poppy2"
+      },
+      {
+        "model": "babylonmod:block/flowers/poppy3"
+      },
+      {
+        "model": "babylonmod:block/flowers/poppy4"
+      }
+    ]
+  }
+}

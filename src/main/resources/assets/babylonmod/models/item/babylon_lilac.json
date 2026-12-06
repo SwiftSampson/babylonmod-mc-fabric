@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/flowers/custom_cross",
+  "textures": {
+    "cross": "babylonmod:block/flowers/lilac_top"
+  }
+}

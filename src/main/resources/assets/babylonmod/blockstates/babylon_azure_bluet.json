@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/azure_bluet",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/azure_bluet1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/azure_bluet2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/azure_bluet3",
+        "weight": 25
+      }
+    ]
+  }
+}

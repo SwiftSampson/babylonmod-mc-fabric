@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "babylonmod:block/flowers/oxeye_daisy"
+  }
+}

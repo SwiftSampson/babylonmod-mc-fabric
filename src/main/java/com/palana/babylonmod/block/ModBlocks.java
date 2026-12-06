@@ -28,6 +28,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.minecraft.block.*;
 import net.minecraft.block.sapling.SaplingGenerator;
+import net.minecraft.entity.effect.StatusEffects;
 
 // Block transparency: https://fabricmc.net/wiki/tutorial:blockappearance
 
@@ -1148,6 +1149,48 @@ public class ModBlocks {
 
         public static Block BABYLON_LARGE_FERN = registerBlock("babylon_large_fern",
                         new TallPlantBlock(FabricBlockSettings.copyOf(Blocks.LARGE_FERN)));
+
+        // Copies of the vanilla flowers with the mod's own textures, so they look the same under any resource pack.
+        public static Block BABYLON_DANDELION = registerBlock("babylon_dandelion",
+                        new FlowerBlock(StatusEffects.SATURATION, 7, FabricBlockSettings.copyOf(Blocks.DANDELION)));
+        public static Block BABYLON_POPPY = registerBlock("babylon_poppy",
+                        new FlowerBlock(StatusEffects.NIGHT_VISION, 5, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_BLUE_ORCHID = registerBlock("babylon_blue_orchid",
+                        new FlowerBlock(StatusEffects.SATURATION, 7, FabricBlockSettings.copyOf(Blocks.BLUE_ORCHID)));
+        public static Block BABYLON_ALLIUM = registerBlock("babylon_allium",
+                        new FlowerBlock(StatusEffects.FIRE_RESISTANCE, 4, FabricBlockSettings.copyOf(Blocks.ALLIUM)));
+        public static Block BABYLON_AZURE_BLUET = registerBlock("babylon_azure_bluet",
+                        new FlowerBlock(StatusEffects.BLINDNESS, 8, FabricBlockSettings.copyOf(Blocks.AZURE_BLUET)));
+        public static Block BABYLON_RED_TULIP = registerBlock("babylon_red_tulip",
+                        new FlowerBlock(StatusEffects.WEAKNESS, 9, FabricBlockSettings.copyOf(Blocks.RED_TULIP)));
+        public static Block BABYLON_ORANGE_TULIP = registerBlock("babylon_orange_tulip",
+                        new FlowerBlock(StatusEffects.WEAKNESS, 9, FabricBlockSettings.copyOf(Blocks.ORANGE_TULIP)));
+        public static Block BABYLON_WHITE_TULIP = registerBlock("babylon_white_tulip",
+                        new FlowerBlock(StatusEffects.WEAKNESS, 9, FabricBlockSettings.copyOf(Blocks.WHITE_TULIP)));
+        public static Block BABYLON_PINK_TULIP = registerBlock("babylon_pink_tulip",
+                        new FlowerBlock(StatusEffects.WEAKNESS, 9, FabricBlockSettings.copyOf(Blocks.PINK_TULIP)));
+        public static Block BABYLON_OXEYE_DAISY = registerBlock("babylon_oxeye_daisy",
+                        new FlowerBlock(StatusEffects.REGENERATION, 8, FabricBlockSettings.copyOf(Blocks.OXEYE_DAISY)));
+        public static Block BABYLON_CORNFLOWER = registerBlock("babylon_cornflower",
+                        new FlowerBlock(StatusEffects.JUMP_BOOST, 6, FabricBlockSettings.copyOf(Blocks.CORNFLOWER)));
+        public static Block BABYLON_LILY_OF_THE_VALLEY = registerBlock("babylon_lily_of_the_valley",
+                        new FlowerBlock(StatusEffects.POISON, 12, FabricBlockSettings.copyOf(Blocks.LILY_OF_THE_VALLEY)));
+        public static Block BABYLON_WITHER_ROSE = registerBlock("babylon_wither_rose",
+                        new WitherRoseBlock(StatusEffects.WITHER, FabricBlockSettings.copyOf(Blocks.WITHER_ROSE)));
+        public static Block BABYLON_TORCHFLOWER = registerBlock("babylon_torchflower",
+                        new FlowerBlock(StatusEffects.NIGHT_VISION, 5, FabricBlockSettings.copyOf(Blocks.TORCHFLOWER)));
+        public static Block BABYLON_SUNFLOWER = registerBlock("babylon_sunflower",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.SUNFLOWER)));
+        public static Block BABYLON_LILAC = registerBlock("babylon_lilac",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.LILAC)));
+        public static Block BABYLON_ROSE_BUSH = registerBlock("babylon_rose_bush",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.ROSE_BUSH)));
+        public static Block BABYLON_PEONY = registerBlock("babylon_peony",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.PEONY)));
+        public static Block BABYLON_PITCHER_PLANT = registerBlock("babylon_pitcher_plant",
+                        new TallPlantBlock(FabricBlockSettings.copyOf(Blocks.PITCHER_PLANT)));
+        public static Block BABYLON_PINK_PETALS = registerBlock("babylon_pink_petals",
+                        new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
 
         public static Block BABYLON_HAY_BALE = registerBlock("babylon_hay_bale",
                         new PillarBlock(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK)));

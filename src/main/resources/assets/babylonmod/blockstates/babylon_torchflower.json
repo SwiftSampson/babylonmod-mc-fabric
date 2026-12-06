@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/torchflower"
+      },
+      {
+        "model": "babylonmod:block/flowers/torchflower1"
+      },
+      {
+        "model": "babylonmod:block/flowers/torchflower2"
+      },
+      {
+        "model": "babylonmod:block/flowers/torchflower3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/wither_rose"
+      },
+      {
+        "model": "babylonmod:block/flowers/wither_rose1"
+      },
+      {
+        "model": "babylonmod:block/flowers/wither_rose2"
+      },
+      {
+        "model": "babylonmod:block/flowers/wither_rose3"
+      }
+    ]
+  }
+}

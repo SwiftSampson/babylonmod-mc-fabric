@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/flowers/blue_orchid",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/blue_orchid1",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/blue_orchid2",
+        "weight": 25
+      },
+      {
+        "model": "babylonmod:block/flowers/blue_orchid3",
+        "weight": 25
+      }
+    ]
+  }
+}
