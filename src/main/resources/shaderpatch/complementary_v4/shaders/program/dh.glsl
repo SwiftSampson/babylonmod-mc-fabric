@@ -22,6 +22,12 @@ varying vec3 sunVec, upVec;
 
 varying vec4 color;
 
+//Distant Horizons 3.4+ block textures: position on the block grid, face (0 down, 1 up,
+//2 north, 3 south, 4 west, 5 east) and tile number in DH's texture atlas, 0 for no texture.
+//Plain varyings are fine for face and tile, every corner of a quad carries the same value.
+varying vec3 dhBlockPos;
+varying float dhFace, dhTile;
+
 //////////Fragment Shader//////////Fragment Shader//////////Fragment Shader//////////
 #ifdef FSH
 
@@ -68,6 +74,10 @@ uniform mat4 shadowModelView;
 	#endif
 #endif
 
+//DH binds its block texture atlas to texture unit 1 before drawing LODs. Iris keeps that unit
+//free in world programs but has no sampler name for it, hence the explicit binding.
+layout(binding = 1) uniform sampler2D dhBlockAtlas;
+
 //Common Variables//
 float eBS = eyeBrightnessSmooth.y / 240.0;
 float sunVisibility = clamp(dot( sunVec,upVec) + 0.0625, 0.0, 0.125) * 8.0;
@@ -78,6 +88,39 @@ vec3 lightVec = sunVec * (1.0 - 2.0 * float(timeAngle > 0.5325 && timeAngle < 0.
 //Common Functions//
 float GetLuminance(vec3 color) {
 	return dot(color,vec3(0.299, 0.587, 0.114));
+}
+
+//Same mapping DH bakes its tiles with, see its terrain frag.frag
+vec2 GetDHBlockFaceUV() {
+	int face = int(dhFace + 0.5);
+	vec3 pos = dhBlockPos;
+	if (face == 0) return vec2(pos.x, 1.0 - pos.z);
+	if (face == 1) return vec2(pos.x, pos.z);
+	if (face == 2) return vec2(1.0 - pos.x, 1.0 - pos.y);
+	if (face == 3) return vec2(pos.x, 1.0 - pos.y);
+	if (face == 4) return vec2(pos.z, 1.0 - pos.y);
+	return vec2(1.0 - pos.z, 1.0 - pos.y);
+}
+
+//Nearby LODs carry a tile from DH's atlas. A tile stores each texel as a ratio of the
+//LOD's flat colour (0.5 = unchanged), so tint and biome colour survive.
+vec3 ApplyDHBlockTexture(vec3 baseColor) {
+	float tile = floor(dhTile + 0.5);
+	if (tile < 0.5) return baseColor;
+
+	vec2 atlasSize = vec2(textureSize(dhBlockAtlas, 0));
+	//Nothing bound: textured LODs turned off in DH, or a DH older than 3.4
+	if (atlasSize.x < 16.0 || atlasSize.y < 16.0) return baseColor;
+
+	//256 tiles per row, 16 texels per tile
+	vec2 tileOrigin = vec2(mod(tile, 256.0), floor(tile / 256.0)) * 16.0;
+	vec2 faceUv = GetDHBlockFaceUV();
+	vec2 tileScale = 16.0 / atlasSize;
+	vec2 uv = tileOrigin / atlasSize + fract(faceUv) * tileScale;
+	//Gradients from the unwrapped coordinate keep mip selection steady across block edges
+	vec4 texel = textureGrad(dhBlockAtlas, uv, dFdx(faceUv) * tileScale, dFdy(faceUv) * tileScale);
+
+	return mix(baseColor, clamp(baseColor * texel.rgb * 2.0, 0.0, 1.0), texel.a);
 }
 
 bool IsDHMaterial(int id) {
@@ -155,7 +198,7 @@ void main() {
 		if (texture2D(depthtex0, screenCoord).r < 1.0) discard;
 	#endif
 
-	vec4 albedo = vec4(pow(max(color.rgb, vec3(0.0001)), vec3(2.2)), color.a);
+	vec4 albedo = vec4(pow(max(ApplyDHBlockTexture(color.rgb), vec3(0.0001)), vec3(2.2)), color.a);
 
 	float lViewPos = length(viewPos);
 	vec3 nViewPos = viewPos / lViewPos;
@@ -263,6 +306,19 @@ void main() {
 	lmCoord = (gl_TextureMatrix[1] * gl_MultiTexCoord1).xy;
 	normal = normalize(mat3(gl_ModelViewMatrix) * gl_Normal);
 	dhMat = float(dhMaterialId);
+
+	//Iris declares DH's raw vertex attributes as vPosition and irisExtra. Since DH 3.4 the last
+	//two bytes of irisExtra hold the atlas tile (low byte first); older versions leave them 0.
+	//DH's generic objects (beacon beams, its clouds) have neither attribute.
+	#ifdef DH_GENERIC
+		dhBlockPos = vec3(0.0);
+		dhFace = 0.0;
+		dhTile = 0.0;
+	#else
+		dhBlockPos = vec3(vPosition.xyz);
+		dhFace = float(irisExtra.y);
+		dhTile = float(irisExtra.z) + float(irisExtra.w) * 256.0;
+	#endif
 
 	const vec2 sunRotationData = vec2(cos(sunPathRotation * 0.01745329251994), -sin(sunPathRotation * 0.01745329251994));
 	float ang = fract(timeAngle - 0.25);

@@ -44,7 +44,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "8";
+    private static final String PATCH_VERSION = "10";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -56,6 +56,8 @@ public final class ShaderPackPatcher {
             "shaders/dh_terrain.fsh",
             "shaders/dh_water.vsh",
             "shaders/dh_water.fsh",
+            "shaders/dh_generic.vsh",
+            "shaders/dh_generic.fsh",
             "shaders/program/dh.glsl",
             "shaders/lib/reflections/dhReflections.glsl");
 
