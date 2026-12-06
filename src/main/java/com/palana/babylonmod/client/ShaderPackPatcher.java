@@ -38,11 +38,13 @@ import net.minecraft.util.Formatting;
  *
  * The copy gets our DH programs (shipped in the mod jar under shaderpatch/) and
  * one edit to the pack's fog so its border fog ends at the DH render distance
- * instead of the vanilla one. The original pack is never modified.
+ * instead of the vanilla one. It also lists the mod's plants and bricks in the
+ * pack's block.properties, so they sway and are lit like their vanilla
+ * counterparts. The original pack is never modified.
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the fog edit change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "6";
+    private static final String PATCH_VERSION = "7";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -106,6 +108,10 @@ public final class ShaderPackPatcher {
             "	#endif",
             "",
             "	" + REFLECTION_RETURN);
+
+    private static final String BLOCKS_FILE = "shaders/block.properties";
+    private static final String BLOCK_ADDITIONS = "block_additions.properties";
+    private static final String SETTINGS_FILE = "shaders/lib/common.glsl";
 
     /** Packs built during this launch, announced in chat the first time the player joins a world. */
     private static final List<String> builtPacks = new ArrayList<>();
@@ -196,6 +202,8 @@ public final class ShaderPackPatcher {
         patchReflections(target.resolve(REFLECTION_FILE));
         addHazeOption(target.resolve("shaders"));
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
+        addModBlocks(mod, target.resolve(BLOCKS_FILE));
+        enableWavingLeaves(target.resolve(SETTINGS_FILE));
 
         // Carry the player's shader options over to the copy.
         Path options = shaderpacks.resolve(baseName + ".txt");
@@ -283,6 +291,67 @@ public final class ShaderPackPatcher {
         Files.writeString(properties,
                 existing + "\n# Babylon Mod: block clouds do not work over Distant Horizons LODs\nclouds=off\ndhClouds=off\n",
                 StandardCharsets.UTF_8);
+    }
+
+    /**
+     * Lists the mod's blocks under the pack's block IDs. The pack decides what sways, what lets
+     * light through and which material a block has purely from the names in block.properties, so
+     * without this the mod's foliage is lit like stone and never moves.
+     */
+    private static void addModBlocks(ModContainer mod, Path blocksFile) throws IOException {
+        Optional<Path> resource = mod.findPath(PATCH_ROOT + "/" + BLOCK_ADDITIONS);
+        if (resource.isEmpty()) {
+            throw new IOException("Missing mod resource " + PATCH_ROOT + "/" + BLOCK_ADDITIONS);
+        }
+        if (!Files.isRegularFile(blocksFile)) {
+            BabylonMod.LOGGER.warn("{} not found, mod plants will not sway or be lit as foliage", BLOCKS_FILE);
+            return;
+        }
+
+        List<String> lines = new ArrayList<>(Files.readAllLines(blocksFile, StandardCharsets.UTF_8));
+        for (String addition : Files.readAllLines(resource.get(), StandardCharsets.UTF_8)) {
+            int equals = addition.indexOf('=');
+            if (addition.startsWith("#") || equals < 0) {
+                continue;
+            }
+            String key = "block." + addition.substring(0, equals).trim();
+
+            // Only the first match: that is the branch for current Minecraft versions.
+            int index = -1;
+            for (int i = 0; i < lines.size() && index < 0; i++) {
+                String line = lines.get(i);
+                if (line.startsWith(key) && line.substring(key.length()).trim().startsWith("=")) {
+                    index = i;
+                }
+            }
+            if (index < 0) {
+                BabylonMod.LOGGER.warn("No {} in {}, skipping the mod blocks for it", key, BLOCKS_FILE);
+                continue;
+            }
+
+            StringBuilder line = new StringBuilder(lines.get(index).stripTrailing());
+            List<String> listed = List.of(line.substring(line.indexOf("=") + 1).trim().split("\\s+"));
+            for (String block : addition.substring(equals + 1).trim().split("\\s+")) {
+                // The player may have added some by hand already.
+                if (!block.isEmpty() && !listed.contains(block)) {
+                    line.append(' ').append(block);
+                }
+            }
+            lines.set(index, line.toString());
+        }
+        Files.writeString(blocksFile, String.join("\n", lines) + "\n", StandardCharsets.UTF_8);
+    }
+
+    /** Waving leaves are off by default in the pack. The player can still turn them off in its settings. */
+    private static void enableWavingLeaves(Path settingsFile) throws IOException {
+        String settings = Files.isRegularFile(settingsFile) ? Files.readString(settingsFile, StandardCharsets.UTF_8) : "";
+        String patched = settings.replaceFirst("(?m)^([ \\t]*)//[ \\t]*(#define WAVING_LEAVES\\b)", "$1$2");
+        if (patched.equals(settings)) {
+            BabylonMod.LOGGER.warn("Unexpected contents in {}, leaves will not sway unless turned on in the pack's settings",
+                    SETTINGS_FILE);
+            return;
+        }
+        Files.writeString(settingsFile, patched, StandardCharsets.UTF_8);
     }
 
     private static boolean skip(String relativePath) {

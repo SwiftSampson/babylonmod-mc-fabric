@@ -103,7 +103,13 @@ Every shader change must fit one of these two forms:
    - `dh_terrain.vsh/.fsh`, `dh_water.vsh/.fsh` — stubs that set defines (`DH_TERRAIN` / `DH_WATER`, `VSH` / `FSH`, `OVERWORLD`) and include `program/dh.glsl`.
    - `program/dh.glsl` — all LOD lighting, fog, water waves and water reflections.
    - `lib/reflections/dhReflections.glsl` — screen space raytracer that can see LODs.
-2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `disableBlockClouds`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
+2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `disableBlockClouds`, `addModBlocks`, `enableWavingLeaves`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
+
+### Mod blocks in the pack's `block.properties`
+
+Complementary decides what sways, what lets sunlight through and which material a block has purely from block names listed under numeric IDs in `shaders/block.properties`. A mod block that is not listed is lit like plain stone and never moves. `addModBlocks` appends the names in `shaderpatch/complementary_v4/block_additions.properties` (`<pack ID>=<blocks>`) to the matching lines, skipping names already there.
+
+**When adding a plant, leaf, crop or glazed/sandstone-type block to the mod, add it to that file too** and bump `PATCH_VERSION`. IDs in use: `18` leaves, `31` grass/ferns, `6` small plants and saplings, `175`/`176` tall plant upper/lower half, `59` crops, `10316` glazed and lapis brick, `10376` sandstone and plaster. The sway itself is in the pack's `lib/vertex/waving.glsl`; leaves waving is off by default in v4, so `enableWavingLeaves` turns the default on. A player's saved options (`shaderpacks/<pack>.txt`) still override it.
 
 **Bump `PATCH_VERSION`** after any change to the shader sources or the patcher's edits. The version is stored in `babylon_dh_patch.txt` inside the copy; a mismatch rebuilds the copy on the next launch. The patcher only ever deletes a `-BabylonDH` folder that has that marker file.
 
