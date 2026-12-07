@@ -47,6 +47,9 @@ public class ModBlocks {
                         new ModScalableBlock(
                                         FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
+        public static Block OAK_LOG_FULL = registerBlock("oak_log_full",
+                        new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
+
         // Straight tower shit
         public static Block SANDSTONE_PEAK = registerBlock("sandstone_peak",
                         new ModDirectionalBlock(
