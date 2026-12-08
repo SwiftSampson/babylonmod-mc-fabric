@@ -104,7 +104,7 @@ Every shader change must fit one of these two forms:
    - `program/dh.glsl` — all LOD lighting, shadow lookup, fog, water waves and water reflections.
    - `dh_shadow.vsh/.fsh` + `program/dh_shadow.glsl` — draws LODs into the pack's shadow map.
    - `lib/reflections/dhReflections.glsl` — screen space raytracer that can see LODs.
-2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `disableBlockClouds`, `addModBlocks`, `enableWavingLeaves`, `enableLodShadows`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
+2. **A small text edit to one of the pack's files**, applied by a `patchXxx` method in the patcher (currently `patchFog`, `patchReflections`, `addHazeOption`, `patchLeafLighting`, `disableBlockClouds`, `addModBlocks`, `enableWavingLeaves`, `enableLodShadows`). Each edit finds an anchor string, and if the anchor is missing it logs a warning and skips rather than failing. Never copy a whole pack file into the mod.
 
 ### Mod blocks in the pack's `block.properties`
 
@@ -148,7 +148,7 @@ There is no automated check for any of this. The result has to be looked at in g
 
 ### State and ideas
 
-Done: LOD terrain and water lighting, border fog moved to the DH distance, distance haze with a settings slider, cloud fix, wave normals and terrain reflections on distant water, LODs in nearby water's reflections, shadow map shadows on LODs out to the pack's `shadowDistance` (written but not yet looked at in game).
+Done: LOD terrain and water lighting, border fog moved to the DH distance, distance haze with a settings slider, cloud fix, wave normals and terrain reflections on distant water, LODs in nearby water's reflections, shadow map shadows on LODs out to the pack's `shadowDistance` (written but not yet looked at in game), leaf subsurface lighting faded out with distance (`LEAF_GLOW_DISTANCE` slider; the pack's leaf shadow filter is a fixed 0.002 of the distorted shadow map, tens of blocks wide at range, so far canopies lost their self shadowing and glowed fluoro green).
 
 Not done: shadows past `shadowDistance` (screen space shadows against `dhDepthTex` would be the way); Nether and End (only `OVERWORLD` dh programs exist); DH palm crowns (an attempt is on branch `dh-palm-crowns`, rejected as too blocky).
 

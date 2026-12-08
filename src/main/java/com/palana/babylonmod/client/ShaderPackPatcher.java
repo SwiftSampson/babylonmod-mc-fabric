@@ -44,7 +44,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the edits to the pack change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "11";
+    private static final String PATCH_VERSION = "13";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -113,6 +113,23 @@ public final class ShaderPackPatcher {
             "	#endif",
             "",
             "	" + REFLECTION_RETURN);
+
+    private static final String LIGHTING_FILE = "shaders/lib/lighting/forwardLighting.glsl";
+    private static final String LIGHTING_HEADER = String.join("\n",
+            "// Babylon Mod: distance in blocks at which leaves stop letting sunlight through. 1024 leaves the pack as it was.",
+            "#define LEAF_GLOW_DISTANCE 96.0 //[32.0 48.0 64.0 96.0 128.0 160.0 192.0 256.0 384.0 512.0 1024.0]",
+            "",
+            "");
+    private static final String LIGHTING_ANCHOR = "float emissive, float subsurface, float leaves, float materialAO) {";
+    /**
+     * The pack blurs a leaf's shadow lookup over a fixed slice of its distorted shadow map, which is
+     * a fraction of a block near the player but whole canopies further out. Far leaves then lose their
+     * self shadowing while still being lit from every side, and glow bright green.
+     */
+    private static final String LIGHTING_FADE = String.join("\n",
+            LIGHTING_ANCHOR,
+            "\t// Babylon Mod: far leaves are lit like ordinary blocks",
+            "\tsubsurface *= 1.0 - leaves * smoothstep(LEAF_GLOW_DISTANCE * 0.5, LEAF_GLOW_DISTANCE, lViewPos);");
 
     private static final String BLOCKS_FILE = "shaders/block.properties";
     private static final String BLOCK_ADDITIONS = "block_additions.properties";
@@ -206,6 +223,7 @@ public final class ShaderPackPatcher {
         patchFog(target.resolve(FOG_FILE));
         patchReflections(target.resolve(REFLECTION_FILE));
         addHazeOption(target.resolve("shaders"));
+        patchLeafLighting(target.resolve("shaders"));
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
         addModBlocks(mod, target.resolve(BLOCKS_FILE));
         enableWavingLeaves(target.resolve(SETTINGS_FILE));
@@ -267,20 +285,45 @@ public final class ShaderPackPatcher {
 
     /** Puts the haze strength slider in the pack's Fog Settings screen. */
     private static void addHazeOption(Path shaders) throws IOException {
+        addOption(shaders, "FOG", "DH_HAZE", "Distant Horizons Haze",
+                "Babylon Mod: strength of the haze that builds up out to the Distant Horizons render distance."
+                        + " 0 turns it off.");
+    }
+
+    /** Fades the see-through lighting of leaves out with distance, with a slider next to the pack's subsurface options. */
+    private static void patchLeafLighting(Path shaders) throws IOException {
+        Path lightingFile = shaders.getParent().resolve(LIGHTING_FILE);
+        String lighting = Files.isRegularFile(lightingFile) ? Files.readString(lightingFile, StandardCharsets.UTF_8) : "";
+        int anchor = lighting.indexOf(LIGHTING_ANCHOR);
+        if (anchor < 0 || !lighting.contains("float lViewPos")) {
+            BabylonMod.LOGGER.warn("Unexpected contents in {}, distant leaves will stay overly bright", LIGHTING_FILE);
+            return;
+        }
+
+        Files.writeString(lightingFile, LIGHTING_HEADER + lighting.substring(0, anchor) + LIGHTING_FADE
+                + lighting.substring(anchor + LIGHTING_ANCHOR.length()), StandardCharsets.UTF_8);
+        addOption(shaders, "SUBSURFACE", "LEAF_GLOW_DISTANCE", "Leaf Scatter Distance",
+                "Babylon Mod: distance in blocks at which leaves stop letting sunlight through. Further away their"
+                        + " shadows are too blurred to hold the effect back and trees turn bright green."
+                        + " 1024 leaves the pack as it was.");
+    }
+
+    /** Adds a slider for one of our settings to a screen of the pack's settings menu. */
+    private static void addOption(Path shaders, String screen, String option, String label, String comment)
+            throws IOException {
         Path properties = shaders.resolve("shaders.properties");
         if (Files.isRegularFile(properties)) {
             String text = Files.readString(properties, StandardCharsets.UTF_8);
-            text = text.replaceFirst("(?m)^([ \\t]*screen\\.FOG[ \\t]*=.*?)[ \\t]*$", "$1 DH_HAZE");
-            text = text.replaceFirst("(?m)^([ \\t]*sliders[ \\t]*=.*?)[ \\t]*$", "$1 DH_HAZE");
+            text = text.replaceFirst("(?m)^([ \\t]*screen\\." + screen + "[ \\t]*=.*?)[ \\t]*$", "$1 " + option);
+            text = text.replaceFirst("(?m)^([ \\t]*sliders[ \\t]*=.*?)[ \\t]*$", "$1 " + option);
             Files.writeString(properties, text, StandardCharsets.UTF_8);
         }
 
         Path lang = shaders.resolve("lang/en_US.lang");
         if (Files.isRegularFile(lang)) {
             Files.writeString(lang, Files.readString(lang, StandardCharsets.UTF_8)
-                    + "\noption.DH_HAZE=Distant Horizons Haze"
-                    + "\noption.DH_HAZE.comment=Babylon Mod: strength of the haze that builds up out to the"
-                    + " Distant Horizons render distance. 0 turns it off.\n",
+                    + "\noption." + option + "=" + label
+                    + "\noption." + option + ".comment=" + comment + "\n",
                     StandardCharsets.UTF_8);
         }
     }
