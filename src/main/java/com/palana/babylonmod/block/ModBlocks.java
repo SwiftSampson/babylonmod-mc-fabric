@@ -15,6 +15,7 @@ import com.palana.babylonmod.block.custom.ModProcessionalBlock;
 import com.palana.babylonmod.block.custom.ModRugBlock;
 import com.palana.babylonmod.block.custom.ModSaplingBlock;
 import com.palana.babylonmod.block.custom.ModScalableBlock;
+import com.palana.babylonmod.block.custom.ModWaterloggedDirectionalBlock;
 import com.palana.babylonmod.block.custom.ModWheatBlock;
 import com.palana.babylonmod.block.custom.types.SizeType;
 import com.palana.babylonmod.world.tree.PalmSaplingGenerator;
@@ -44,7 +45,10 @@ public class ModBlocks {
 
         public static Block OAK_LOG_TWO = registerBlock("oak_log_two",
                         new ModScalableBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
+
+        public static Block OAK_LOG_FULL = registerBlock("oak_log_full",
+                        new PillarBlock(FabricBlockSettings.copyOf(Blocks.OAK_LOG)));
 
         // Straight tower shit
         public static Block SANDSTONE_PEAK = registerBlock("sandstone_peak",
@@ -69,48 +73,48 @@ public class ModBlocks {
 
         public static Block SANDSTONE_STEPPED_PEAK = registerBlock("sandstone_stepped_peak",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_STEPPED_PEAK_CORNER = registerBlock(
                         "sandstone_stepped_peak_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block PLASTER_STEPPED_PEAK = registerBlock("plaster_stepped_peak",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block PLASTER_STEPPED_PEAK_CORNER = registerBlock(
                         "plaster_stepped_peak_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block PLASTER_MERLON = registerBlock("plaster_merlon",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block PLASTER_MERLON_CORNER = registerBlock(
                         "plaster_merlon_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_INSET_WINDOW = registerBlock("sandstone_inset_window",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_SINGLE_ARCH = registerBlock("sandstone_single_arch",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block LIME_GYPSUM_PLASTER_SINGLE_ARCH = registerBlock(
                         "lime_gypsum_plaster_single_arch",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_SINGLE_ARCH_STEPPED = registerBlock(
                         "sandstone_single_arch_stepped",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_DOUBLE_ARCH = registerBlock("sandstone_double_arch",
                         new ModDirectionalBlock(
@@ -132,7 +136,7 @@ public class ModBlocks {
         public static Block SANDSTONE_TRIPLE_ARCH_CENTER = registerBlock(
                         "sandstone_triple_arch_center",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block LIME_GYPSUM_PLASTER_TRIPLE_ARCH = registerBlock(
                         "lime_gypsum_plaster_triple_arch",
@@ -142,7 +146,7 @@ public class ModBlocks {
         public static Block LIME_GYPSUM_PLASTER_TRIPLE_ARCH_CENTER = registerBlock(
                         "lime_gypsum_plaster_triple_arch_center",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_FIVE_ARCH_CENTER = registerBlock(
                         "sandstone_five_arch_center",
@@ -196,11 +200,11 @@ public class ModBlocks {
 
         public static Block LAPIS_INSET_WINDOW = registerBlock("lapis_inset_window",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block LAPIS_SINGLE_ARCH = registerBlock("lapis_single_arch",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block LAPIS_DOUBLE_ARCH = registerBlock("lapis_double_arch",
                         new ModDirectionalBlock(
@@ -227,7 +231,7 @@ public class ModBlocks {
 
         public static Block SANDSTONE_PEAK_CORNER = registerBlock("sandstone_peak_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
 
         public static Block SANDSTONE_COVER = registerBlock(
                         "sandstone_cover",
@@ -297,7 +301,7 @@ public class ModBlocks {
         public static Block LAPIS_EXTENDED_BLOCK = registerBlock(
                         "lapis_extended_block",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block SANDSTONE_STEPPED_BOTTOM_CORNER_TOP = registerBlock(
                         "sandstone_stepped_bottom_corner_top",
@@ -406,7 +410,7 @@ public class ModBlocks {
         public static Block LIME_GYPSUM_PLASTER_RECESS = registerBlock(
                         "lime_gypsum_plaster_recess",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block SANDSTONE_PEAK_CORNER_DIAGONAL = registerBlock(
                         "sandstone_peak_corner_diagonal",
@@ -480,62 +484,62 @@ public class ModBlocks {
         public static Block POLISHED_SANDSTONE_FENCE = registerBlock(
                         "polished_sandstone_fence",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block POLISHED_SANDSTONE_FENCE_SMALL = registerBlock(
                         "polished_sandstone_fence_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block POLISHED_SANDSTONE_FENCE_SHORT = registerBlock(
                         "polished_sandstone_fence_short",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block POLISHED_SANDSTONE_FENCE_SHORT_SMALL = registerBlock(
                         "polished_sandstone_fence_short_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LAPIS_FENCE = registerBlock(
                         "lapis_fence",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LAPIS_FENCE_SMALL = registerBlock(
                         "lapis_fence_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LAPIS_FENCE_SHORT = registerBlock(
                         "lapis_fence_short",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LAPIS_FENCE_SHORT_SMALL = registerBlock(
                         "lapis_fence_short_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE = registerBlock(
                         "lime_gypsum_plaster_fence",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SMALL = registerBlock(
                         "lime_gypsum_plaster_fence_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SHORT = registerBlock(
                         "lime_gypsum_plaster_fence_short",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block LIME_GYPSUM_PLASTER_FENCE_SHORT_SMALL = registerBlock(
                         "lime_gypsum_plaster_fence_short_small",
                         new StairsBlock(Blocks.SANDSTONE.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block DYNAMIC_SAND = registerBlock(
                         "dynamic_sand",
@@ -619,132 +623,132 @@ public class ModBlocks {
 
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT = registerBlock(
                         "sandstone_bridge_back_right",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT = registerBlock(
                         "sandstone_bridge_back_left",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER = registerBlock(
                         "sandstone_bridge_front_center",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT = registerBlock(
                         "sandstone_bridge_front_right",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT = registerBlock(
                         "sandstone_bridge_front_left",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block MARKET_STALL = registerBlock(
                         "market_stall",
                         new ModConnectedBlock(Blocks.SANDSTONE_STAIRS.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block OFFSET_FENCE_POST = registerBlock(
                         "offset_fence_post",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_ROOF_SLANTED = registerBlock(
                         "market_roof_slanted",
-                        new ModDirectionalSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_back_right_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_back_left_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_center_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_right_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_front_left_muddy_bottom",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_back_right_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_BACK_LEFT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_back_left_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_CENTER_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_center_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_RIGHT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_right_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block SANDSTONE_BRIDGE_FRONT_LEFT_MUDDY_TOP = registerBlock(
                         "sandstone_bridge_front_left_muddy_top",
-                        new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                        new ModWaterloggedDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
 
         public static Block LAMASSU = registerBlock(
                         "lamassu",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
 
         public static Block SMALL_BARREL = registerBlock(
                         "small_barrel",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block LARGE_BARREL = registerBlock(
                         "large_barrel",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TABLE = registerBlock(
                         "market_table",
                         new ModPassableStairBlock(Blocks.SANDSTONE_STAIRS.getDefaultState(),
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TABLE_SINGLE = registerBlock(
                         "market_table_single",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TRAY_EMPTY = registerBlock(
                         "market_tray_empty",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TRAY_FILLED_BERRIES = registerBlock(
                         "market_tray_filled_berries",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TRAY_FILLED_GRAPES = registerBlock(
                         "market_tray_filled_grapes",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block MARKET_TRAY_FILLED_DATES = registerBlock(
                         "market_tray_filled_dates",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block BLUE_LEFT = registerBlock(
                         "blue_left",
@@ -789,36 +793,36 @@ public class ModBlocks {
         public static Block WHEAT_SACK = registerBlock(
                         "wheat_sack",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().solid()));
 
         public static Block BARLEY_SACK = registerBlock(
                         "barley_sack",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().solid()));
 
         public static Block WIDE_VASE = registerBlock(
                         "wide_vase",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
 
         public static Block TALL_VASE = registerBlock(
                         "tall_vase",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
 
         public static Block BARREL_PLANTER_SMALL = registerBlock(
                         "barrel_planter_small",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block BARREL_PLANTER = registerBlock(
                         "barrel_planter",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block PLANTABLE_BARREL_PLANTER = registerBlock(
                         "plantable_barrel_planter",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block LARGE_PLANTABLE_BARREL_PLANTER = registerBlock(
                         "large_plantable_barrel_planter",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block CYPRESS = registerBlock("cypress",
                         new Block(FabricBlockSettings.copyOf(Blocks.FERN)));
@@ -830,10 +834,10 @@ public class ModBlocks {
                         new Block(FabricBlockSettings.copyOf(Blocks.FERN)));
 
         public static Block CYPRESS_POT_SMALL = registerBlock("cypress_pot_small",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
 
         public static Block CYPRESS_POT = registerBlock("cypress_pot",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
 
         public static Block MUD = registerBlock("mud",
                         new Block(
@@ -869,52 +873,52 @@ public class ModBlocks {
 
         public static Block CRATE_1 = registerBlock(
                         "crate_1",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_ANGLED = registerBlock(
                         "crate_1_angled",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_OFFSET = registerBlock(
                         "crate_1_offset",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_SMALL = registerBlock(
                         "crate_1_small",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_SMALL_ANGLED = registerBlock(
                         "crate_1_small_angled",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_SMALL_OFFSET = registerBlock(
                         "crate_1_small_offset",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_1_SMALL_GROUP = registerBlock(
                         "crate_1_small_group",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2 = registerBlock(
                         "crate_2",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2_OFFSET = registerBlock(
                         "crate_2_offset",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2_ANGLED = registerBlock(
                         "crate_2_angled",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2_SMALL = registerBlock(
                         "crate_2_small",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2_SMALL_ANGLED = registerBlock(
                         "crate_2_small_angled",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block CRATE_2_SMALL_OFFSET = registerBlock(
                         "crate_2_small_offset",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block SQUARE_BARREL = registerBlock(
                         "square_barrel",
-                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block SQUARE_BARREL_ANGLED = registerBlock(
                         "square_barrel_angled",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
         public static Block SQUARE_BARREL_OFFSET = registerBlock(
                         "square_barrel_offset",
-                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_SAPLING)));
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
 
         public static Block BABYLON_WHEAT_CROP = registerBlock("babylon_wheat_crop",
                         new ModWheatBlock(
@@ -993,16 +997,16 @@ public class ModBlocks {
 
         public static Block BAKED_BRICKS_MERLON_CORNER = registerBlock("baked_bricks_merlon_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
         public static Block BAKED_BRICKS_MERLON = registerBlock("baked_bricks_merlon",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
         public static Block GLAZED_BRICKS_MERLON_CORNER = registerBlock("glazed_bricks_merlon_corner",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
         public static Block GLAZED_BRICKS_MERLON = registerBlock("glazed_bricks_merlon",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.OAK_SAPLING).nonOpaque()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
         public static Block GLAZED_BRICKS_ANIMAL_WALL = registerBlock("glazed_bricks_animal_wall",
                         new WallBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE_SLAB)));
         public static Block GLAZED_BRICK_WALL = registerBlock("glazed_brick_wall",

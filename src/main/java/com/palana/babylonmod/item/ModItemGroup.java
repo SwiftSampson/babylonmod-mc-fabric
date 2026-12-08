@@ -151,6 +151,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.PALM_SAPLING_LARGE);
                         // entries.add(ModBlocks.DRIFTWOOD_SAPLING);
                         entries.add(ModBlocks.OAK_LOG_TWO);
+                        entries.add(ModBlocks.OAK_LOG_FULL);
 
                         entries.add(ModBlocks.SANDSTONE_COVER);
 
@@ -273,6 +274,7 @@ public class ModItemGroup {
                         entries.add(Blocks.AZALEA_LEAVES);
                         entries.add(Blocks.BIRCH_FENCE);
                         entries.add(ModBlocks.OAK_LOG_TWO);
+                        entries.add(ModBlocks.OAK_LOG_FULL);
 
                     }).build());
 
