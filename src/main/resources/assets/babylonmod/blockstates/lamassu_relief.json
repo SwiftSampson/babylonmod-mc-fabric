@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "babylonmod:block/decoration/lamassu_relief" },
+    "facing=west": { "model": "babylonmod:block/decoration/lamassu_relief", "y": 90 },
+    "facing=north": { "model": "babylonmod:block/decoration/lamassu_relief", "y": 180 },
+    "facing=east": { "model": "babylonmod:block/decoration/lamassu_relief", "y": 270 }
+  }
+}

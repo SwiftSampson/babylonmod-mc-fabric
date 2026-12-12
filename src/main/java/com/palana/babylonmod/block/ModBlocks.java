@@ -711,7 +711,23 @@ public class ModBlocks {
         public static Block LAMASSU = registerBlock(
                         "lamassu",
                         new ModDirectionalBlock(
-                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid()));
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision().solid()));
+
+        public static Block LAMASSU_PAINTED = registerBlock(
+                        "lamassu_painted",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision().solid()));
+
+        public static Block LAMASSU_RELIEF = registerBlock(
+                        "lamassu_relief",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision().solid()));
+
+        public static Block LAMASSU_RELIEF_PAINTED = registerBlock(
+                        "lamassu_relief_painted",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision().solid()));
+
 
         public static Block SMALL_BARREL = registerBlock(
                         "small_barrel",

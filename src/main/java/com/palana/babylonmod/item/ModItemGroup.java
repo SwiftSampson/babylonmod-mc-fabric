@@ -320,6 +320,9 @@ public class ModItemGroup {
                         entries.add(ModBlocks.SQUARE_BARREL_ANGLED);
                         entries.add(ModBlocks.SQUARE_BARREL_OFFSET);
                         entries.add(ModBlocks.LAMASSU);
+                        entries.add(ModBlocks.LAMASSU_PAINTED);
+                        entries.add(ModBlocks.LAMASSU_RELIEF);
+                        entries.add(ModBlocks.LAMASSU_RELIEF_PAINTED);
 
                     }).build());
 

@@ -1,0 +1,10 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "model": "babylonmod:models/block/decoration/lamassu_painted.obj",
+  "textures": {
+    "particle": "babylonmod:block/lamassu/lamassu_painted"
+  }
+}
