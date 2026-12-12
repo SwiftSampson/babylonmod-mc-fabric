@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/walls/sandstone_stepped_block_bottom_diagonal_shadowed_corner"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/sandstone_stepped_block_bottom_diagonal_shadowed_corner"
+  }
 }

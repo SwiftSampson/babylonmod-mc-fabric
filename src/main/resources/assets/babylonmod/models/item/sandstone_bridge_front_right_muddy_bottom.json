@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/bridges/sandstone_bridge_front_right_muddy_bottom"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/sandstone_bridge_front_right_muddy_bottom"
+  }
 }

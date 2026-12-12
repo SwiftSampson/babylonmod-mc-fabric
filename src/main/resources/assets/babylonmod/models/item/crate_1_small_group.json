@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/items/crate_1_small_group"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/crate_1_small_group"
+  }
 }

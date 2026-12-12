@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/sandstone_diagonal_wall_shadowed"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/sandstone_diagonal_wall_shadowed"
+  }
 }

@@ -1,3 +1,6 @@
 {
-    "parent": "babylonmod:block/foliage_light"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/foliage_light"
+  }
 }
