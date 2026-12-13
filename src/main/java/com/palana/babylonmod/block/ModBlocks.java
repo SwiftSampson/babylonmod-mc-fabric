@@ -13,6 +13,8 @@ import com.palana.babylonmod.block.custom.ModIshtarGateBlock;
 import com.palana.babylonmod.block.custom.ModPassableStairBlock;
 import com.palana.babylonmod.block.custom.ModProcessionalBlock;
 import com.palana.babylonmod.block.custom.ModRugBlock;
+import com.palana.babylonmod.block.custom.ModHangingRugBlock;
+import com.palana.babylonmod.block.custom.ModConnectedCarpetBlock;
 import com.palana.babylonmod.block.custom.ModSaplingBlock;
 import com.palana.babylonmod.block.custom.ModScalableBlock;
 import com.palana.babylonmod.block.custom.ModWaterloggedDirectionalBlock;
@@ -806,6 +808,42 @@ public class ModBlocks {
                         new ModRugBlock(
                                         FabricBlockSettings.copyOf(Blocks.RED_WOOL)));
 
+        public static Block HANGING_BLUE_RUG = registerBlock(
+                        "hanging_blue_rug",
+                        new ModHangingRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().nonOpaque()));
+
+        public static Block HANGING_RED_RUG = registerBlock(
+                        "hanging_red_rug",
+                        new ModHangingRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().nonOpaque()));
+
+        public static Block HANGING_WHITE_RUG = registerBlock(
+                        "hanging_white_rug",
+                        new ModHangingRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().nonOpaque()));
+
+        public static Block HANGING_TAN_RUG = registerBlock(
+                        "hanging_tan_rug",
+                        new ModHangingRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_WOOL).noCollision().nonOpaque()));
+
+        public static Block BLUE_WOVEN_CARPET = registerBlock(
+                        "blue_woven_carpet",
+                        new ModConnectedCarpetBlock(FabricBlockSettings.copyOf(Blocks.WHITE_CARPET)));
+
+        public static Block RED_WOVEN_CARPET = registerBlock(
+                        "red_woven_carpet",
+                        new ModConnectedCarpetBlock(FabricBlockSettings.copyOf(Blocks.WHITE_CARPET)));
+
+        public static Block WHITE_WOVEN_CARPET = registerBlock(
+                        "white_woven_carpet",
+                        new ModConnectedCarpetBlock(FabricBlockSettings.copyOf(Blocks.WHITE_CARPET)));
+
+        public static Block TAN_WOVEN_CARPET = registerBlock(
+                        "tan_woven_carpet",
+                        new ModConnectedCarpetBlock(FabricBlockSettings.copyOf(Blocks.WHITE_CARPET)));
+
         public static Block WHEAT_SACK = registerBlock(
                         "wheat_sack",
                         new ModDirectionalBlock(
@@ -822,6 +860,62 @@ public class ModBlocks {
 
         public static Block TALL_VASE = registerBlock(
                         "tall_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block ROUND_VASE = registerBlock(
+                        "round_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block CLAY_TALL_VASE = registerBlock(
+                        "clay_tall_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block CLAY_WIDE_VASE = registerBlock(
+                        "clay_wide_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block CLAY_ROUND_VASE = registerBlock(
+                        "clay_round_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block ROSETTE_BOTTLE_VASE = registerBlock(
+                        "rosette_bottle_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block FADED_GLAZED_TALL_VASE = registerBlock(
+                        "faded_glazed_tall_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block FADED_GLAZED_WIDE_VASE = registerBlock(
+                        "faded_glazed_wide_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block FADED_GLAZED_ROUND_VASE = registerBlock(
+                        "faded_glazed_round_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block SANDSTONE_TALL_VASE = registerBlock(
+                        "sandstone_tall_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block SANDSTONE_WIDE_VASE = registerBlock(
+                        "sandstone_wide_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block SANDSTONE_ROUND_VASE = registerBlock(
+                        "sandstone_round_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block ROSETTE_TALL_VASE = registerBlock(
+                        "rosette_tall_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block ROSETTE_WIDE_VASE = registerBlock(
+                        "rosette_wide_vase",
+                        new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
+
+        public static Block ROSETTE_ROUND_VASE = registerBlock(
+                        "rosette_round_vase",
                         new Block(FabricBlockSettings.copyOf(Blocks.TERRACOTTA).noCollision().solid()));
 
         public static Block BARREL_PLANTER_SMALL = registerBlock(

@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_udlr"
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_dlr"
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_ulr"
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_lr"
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_udr"
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_dr"
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_ur"
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_r"
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_udl"
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_dl"
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_ul"
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_l"
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_ud"
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_d"
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_u"
+    },
+    "east=true,north=true,south=true,west=true": {
+      "model": "babylonmod:block/hanging_rug/white_woven_carpet_none"
+    }
+  }
+}

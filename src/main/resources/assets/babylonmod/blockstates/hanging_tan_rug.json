@@ -1,0 +1,984 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udlr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udlr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udlr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udlr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dlr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dlr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dlr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dlr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ulr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ulr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ulr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ulr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_lr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_lr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_lr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_lr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dr"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dr",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dr",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dr",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ur"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ur",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ur",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ur",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_r"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_r",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_r",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_r",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udl"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udl",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udl",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_udl",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dl"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dl",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dl",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "false",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_dl",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ul"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ul",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ul",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ul",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_l"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_l",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_l",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "true",
+        "left": "false",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_l",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ud"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ud",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ud",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_ud",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_d"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_d",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_d",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "false",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_d",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_u"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_u",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_u",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_u",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true",
+        "down": "true",
+        "left": "true",
+        "right": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "left": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_right"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "down": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_fringe"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "left": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "down": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_fringe",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "left": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "down": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_fringe",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "left": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "false",
+        "right": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/rod_end_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "down": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/hanging_rug/hanging_tan_rug_fringe",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "model": "babylonmod:models/block/items/rosette_bottle_vase.obj",
+  "textures": {
+    "particle": "babylonmod:block/vases/rosette_bottle_vase"
+  }
+}
