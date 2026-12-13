@@ -2,6 +2,7 @@ package com.palana.babylonmod;
 
 import com.mojang.logging.LogUtils;
 import com.palana.babylonmod.block.ModBlocks;
+import com.palana.babylonmod.block.entity.ModBlockEntities;
 import com.palana.babylonmod.item.ModItemGroup;
 import com.palana.babylonmod.item.ModItems;
 import com.palana.babylonmod.world.gen.ModWorldGeneration;
@@ -20,6 +21,7 @@ public class BabylonMod implements ModInitializer {
         ModItemGroup.registerItemGroups();
         ModItems.registerModItems();
         ModBlocks.registerModBlocks();
+        ModBlockEntities.registerBlockEntities();
         ModWorldGeneration.generateModWorldGen();
         ModTrunkPlacerTypes.register();
         ModFoliagePlacerTypes.register();

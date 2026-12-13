@@ -2,6 +2,13 @@
   "block.babylonmod.oak_log_full": "Oak Log Full",
 
   "block.babylonmod.lamassu": "Lamassu",
+  "block.babylonmod.drying_line_hook": "Drying Line Hook",
+  "item.babylonmod.drying_line": "Drying Line",
+  "item.babylonmod.drying_line.started": "Line tied on: now use it on a second hook",
+  "item.babylonmod.drying_line.joined": "Washing line strung",
+  "item.babylonmod.drying_line.cancelled": "Line cancelled",
+  "item.babylonmod.drying_line.too_far": "Too far: hooks must be within 32 blocks",
+  "item.babylonmod.drying_line.missing": "The first hook is gone",
   "block.babylonmod.flat_blue_rug": "Flat Blue Rug",
   "block.babylonmod.flat_red_rug": "Flat Red Rug",
   "block.babylonmod.flat_white_rug": "Flat White Rug",

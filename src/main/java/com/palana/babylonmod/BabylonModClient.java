@@ -1,7 +1,10 @@
 package com.palana.babylonmod;
 
 import com.palana.babylonmod.block.ModBlocks;
+import com.palana.babylonmod.block.entity.ModBlockEntities;
+import com.palana.babylonmod.client.DryingLineRenderer;
 import com.palana.babylonmod.client.ShaderPackPatcher;
+import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
 
 import dev.felnull.specialmodelloader.api.event.SpecialModelLoaderEvents;
 import net.fabricmc.api.ClientModInitializer;
@@ -17,6 +20,8 @@ public class BabylonModClient implements ClientModInitializer {
     public void onInitializeClient() {
         // Runs before Iris loads its shaderpack, so a freshly built copy is selectable straight away.
         ShaderPackPatcher.run();
+
+        BlockEntityRendererFactories.register(ModBlockEntities.DRYING_LINE_HOOK, DryingLineRenderer::new);
 
         SpecialModelLoaderEvents.LOAD_SCOPE.register(location -> BabylonMod.MOD_ID.equals(location.getNamespace()));
 

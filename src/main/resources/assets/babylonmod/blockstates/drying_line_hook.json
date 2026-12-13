@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "babylonmod:block/drying_line_hook"
+    },
+    "facing=east": {
+      "model": "babylonmod:block/drying_line_hook",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "babylonmod:block/drying_line_hook",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "babylonmod:block/drying_line_hook",
+      "y": 270
+    }
+  }
+}

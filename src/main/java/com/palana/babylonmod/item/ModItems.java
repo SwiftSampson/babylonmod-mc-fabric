@@ -22,6 +22,9 @@ public class ModItems {
     public static final Item BABYLON_WHEAT_SEEDS = registerItem("babylon_wheat_seeds",
             new AliasedBlockItem(ModBlocks.BABYLON_WHEAT_CROP, new FabricItemSettings()));
 
+    public static final Item DRYING_LINE = registerItem("drying_line",
+            new DryingLineItem(new FabricItemSettings()));
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(BabylonMod.MOD_ID, name), item);
     }

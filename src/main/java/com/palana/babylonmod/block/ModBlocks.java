@@ -15,6 +15,7 @@ import com.palana.babylonmod.block.custom.ModProcessionalBlock;
 import com.palana.babylonmod.block.custom.ModRugBlock;
 import com.palana.babylonmod.block.custom.ModFlatRugBlock;
 import com.palana.babylonmod.block.custom.ModHangingRugBlock;
+import com.palana.babylonmod.block.custom.DryingLineHookBlock;
 import com.palana.babylonmod.block.custom.ModConnectedCarpetBlock;
 import com.palana.babylonmod.block.custom.ModSaplingBlock;
 import com.palana.babylonmod.block.custom.ModScalableBlock;
@@ -864,6 +865,12 @@ public class ModBlocks {
         public static Block TAN_WOVEN_CARPET = registerBlock(
                         "tan_woven_carpet",
                         new ModConnectedCarpetBlock(FabricBlockSettings.copyOf(Blocks.WHITE_CARPET)));
+
+        public static Block DRYING_LINE_HOOK = registerBlock(
+                        "drying_line_hook",
+                        new DryingLineHookBlock(
+                                        FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().nonOpaque()
+                                                        .strength(0.5f)));
 
         public static Block WHEAT_SACK = registerBlock(
                         "wheat_sack",

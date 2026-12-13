@@ -306,6 +306,8 @@ public class ModItemGroup {
                         entries.add(ModBlocks.RED_WOVEN_CARPET);
                         entries.add(ModBlocks.WHITE_WOVEN_CARPET);
                         entries.add(ModBlocks.TAN_WOVEN_CARPET);
+                        entries.add(ModBlocks.DRYING_LINE_HOOK);
+                        entries.add(ModItems.DRYING_LINE);
                         entries.add(ModBlocks.WHEAT_SACK);
                         entries.add(ModBlocks.BARLEY_SACK);
                         entries.add(ModBlocks.WIDE_VASE);
