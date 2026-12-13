@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "parent": "special-model-loader:builtin/obj",
+  "model": "babylonmod:models/block/deck/gangplank_bottom.obj",
+  "textures": {
+    "particle": "babylonmod:block/deck_planks"
+  }
+}

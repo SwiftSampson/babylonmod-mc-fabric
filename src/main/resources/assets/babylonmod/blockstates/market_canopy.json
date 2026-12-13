@@ -1,0 +1,13 @@
+{
+  "multipart": [
+    { "apply": { "model": "babylonmod:block/market/market_stall_center" } },
+    { "when": { "north": "false" }, "apply": { "model": "babylonmod:block/market/market_canopy_skirt", "y": 0 } },
+    { "when": { "east": "false" }, "apply": { "model": "babylonmod:block/market/market_canopy_skirt", "y": 90 } },
+    { "when": { "south": "false" }, "apply": { "model": "babylonmod:block/market/market_canopy_skirt", "y": 180 } },
+    { "when": { "west": "false" }, "apply": { "model": "babylonmod:block/market/market_canopy_skirt", "y": 270 } },
+    { "when": { "north_east": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 0 } },
+    { "when": { "south_east": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 90 } },
+    { "when": { "south_west": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 180 } },
+    { "when": { "north_west": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 270 } }
+  ]
+}

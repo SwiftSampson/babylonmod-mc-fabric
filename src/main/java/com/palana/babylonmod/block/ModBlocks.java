@@ -1,7 +1,15 @@
 package com.palana.babylonmod.block;
 
 import com.palana.babylonmod.BabylonMod;
+import com.palana.babylonmod.block.custom.DeckBeamBlock;
+import com.palana.babylonmod.block.custom.DeckPlanksBlock;
+import com.palana.babylonmod.block.custom.DeckSlabBlock;
 import com.palana.babylonmod.block.custom.DirectionalPalmLeaves;
+import com.palana.babylonmod.block.custom.GangplankBlock;
+import com.palana.babylonmod.block.custom.JettyPoleBlock;
+import com.palana.babylonmod.block.custom.MarketAwningBlock;
+import com.palana.babylonmod.block.custom.MarketCanopyBlock;
+import com.palana.babylonmod.block.custom.MarketPoleBlock;
 import com.palana.babylonmod.block.custom.ModConnectedBlock;
 import com.palana.babylonmod.block.custom.ModConnectedLionBlock;
 import com.palana.babylonmod.block.custom.ModDiagonalBlock;
@@ -21,6 +29,7 @@ import com.palana.babylonmod.block.custom.ModSaplingBlock;
 import com.palana.babylonmod.block.custom.ModScalableBlock;
 import com.palana.babylonmod.block.custom.ModWaterloggedDirectionalBlock;
 import com.palana.babylonmod.block.custom.ModWheatBlock;
+import com.palana.babylonmod.block.custom.ThinDeckBlock;
 import com.palana.babylonmod.block.custom.types.SizeType;
 import com.palana.babylonmod.world.tree.PalmSaplingGenerator;
 
@@ -101,6 +110,25 @@ public class ModBlocks {
                         "plaster_merlon_corner",
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
+
+        // Plaster versions of the sandstone peak and extended block, same settings as those
+        public static Block PLASTER_PEAK = registerBlock("plaster_peak",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque()));
+
+        public static Block PLASTER_PEAK_CORNER = registerBlock("plaster_peak_corner",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
+
+        public static Block PLASTER_EXTENDED_BLOCK = registerBlock(
+                        "plaster_extended_block",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque()));
+
+        public static Block PLASTER_EXTENDED_BLOCK_CORNER = registerBlock(
+                        "plaster_extended_block_corner",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque()));
 
         public static Block SANDSTONE_INSET_WINDOW = registerBlock("sandstone_inset_window",
                         new ModDirectionalBlock(
@@ -662,6 +690,15 @@ public class ModBlocks {
         public static Block MARKET_ROOF_SLANTED = registerBlock(
                         "market_roof_slanted",
                         new ModDirectionalSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
+
+        // The market stall pieces again, with shapes that work themselves out from their neighbours.
+        public static Block MARKET_CANOPY = registerBlock("market_canopy",
+                        new MarketCanopyBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
+        public static Block MARKET_AWNING = registerBlock("market_awning",
+                        new MarketAwningBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
+        public static Block MARKET_POLE = registerBlock("market_pole",
+                        new MarketPoleBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).noCollision().solid()));
+
         public static Block SANDSTONE_BRIDGE_BACK_RIGHT_MUDDY_BOTTOM = registerBlock(
                         "sandstone_bridge_back_right_muddy_bottom",
                         new ModWaterloggedDirectionalBlock(
@@ -1189,9 +1226,37 @@ public class ModBlocks {
                         "grass_block",
                         new ModGrassBlock(FabricBlockSettings.copyOf(Blocks.GRASS_BLOCK)));
 
+        public static Block COARSE_DIRT = registerBlock("coarse_dirt",
+                        new Block(FabricBlockSettings.copyOf(Blocks.COARSE_DIRT)));
+
         public static Block SAND = registerBlock(
                         "sand",
                         new SandBlock(14406560, FabricBlockSettings.copyOf(Blocks.SAND)));
+
+        public static Block OAK_PLANKS = registerBlock("oak_planks",
+                        new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+
+        // Weathered timber for bridges and jetties
+        public static Block DECK_PLANKS = registerBlock("deck_planks",
+                        new DeckPlanksBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+        public static Block DECK_PLANKS_SLAB = registerBlock("deck_planks_slab",
+                        new DeckSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+        public static Block DECK_PLANKS_THIN = registerBlock("deck_planks_thin",
+                        new ThinDeckBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS), false));
+        public static Block DECK_PLANKS_SEAM = registerBlock("deck_planks_seam",
+                        new DeckPlanksBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+        public static Block DECK_PLANKS_SEAM_SLAB = registerBlock("deck_planks_seam_slab",
+                        new DeckSlabBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));
+        public static Block DECK_BEAM = registerBlock("deck_beam",
+                        new DeckBeamBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque(), 6));
+        public static Block DECK_BEAM_TALL = registerBlock("deck_beam_tall",
+                        new DeckBeamBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque(), 10));
+        public static Block GANGPLANK = registerBlock("gangplank",
+                        new GangplankBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque()));
+        public static Block JETTY_DECK = registerBlock("jetty_deck",
+                        new ThinDeckBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS), true));
+        public static Block JETTY_POLE = registerBlock("jetty_pole",
+                        new JettyPoleBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque()));
 
         public static Block WOOD = registerBlock("wood",
                         new Block(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS)));

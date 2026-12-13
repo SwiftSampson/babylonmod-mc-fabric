@@ -24,6 +24,20 @@ public class ModItems {
 
     public static final Item DRYING_LINE = registerItem("drying_line",
             new DryingLineItem(new FabricItemSettings()));
+    // Builder's tools for the township houses, creative mode only
+    public static final Item HOUSE_WAND = registerItem("house_wand",
+            new HouseWandItem(new FabricItemSettings().maxCount(1), false));
+    public static final Item COURTYARD_ROOF_WAND = registerItem("courtyard_roof_wand",
+            new HouseWandItem(new FabricItemSettings().maxCount(1), true));
+    public static final Item PLOT_BRUSH = registerItem("plot_brush",
+            new PlotBrushItem(new FabricItemSettings().maxCount(1)));
+    public static final Item FARM_WAND = registerItem("farm_wand",
+            new FarmWandItem(new FabricItemSettings().maxCount(1)));
+    public static final Item DECOR_WAND = registerItem("decor_wand",
+            new DecorWandItem(new FabricItemSettings().maxCount(1)));
+
+    public static final Item TERRAIN_BRUSH = registerItem("terrain_brush",
+            new TerrainBrushItem(new FabricItemSettings().maxCount(1)));
 
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(BabylonMod.MOD_ID, name), item);

@@ -1,0 +1,8 @@
+{
+  "multipart": [
+    { "when": { "north_east": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 0 } },
+    { "when": { "south_east": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 90 } },
+    { "when": { "south_west": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 180 } },
+    { "when": { "north_west": "true" }, "apply": { "model": "babylonmod:block/market/offset_fence_post", "y": 270 } }
+  ]
+}

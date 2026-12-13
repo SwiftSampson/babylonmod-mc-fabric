@@ -1,0 +1,28 @@
+{
+  "multipart": [
+    { "when": { "facing": "east", "half": "top" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_top", "y": 0 } },
+    { "when": { "facing": "east", "half": "top", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_top", "y": 0 } },
+    { "when": { "facing": "east", "half": "top", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_top", "y": 0 } },
+    { "when": { "facing": "east", "half": "bottom" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_bottom", "y": 0 } },
+    { "when": { "facing": "east", "half": "bottom", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_bottom", "y": 0 } },
+    { "when": { "facing": "east", "half": "bottom", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_bottom", "y": 0 } },
+    { "when": { "facing": "south", "half": "top" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_top", "y": 90 } },
+    { "when": { "facing": "south", "half": "top", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_top", "y": 90 } },
+    { "when": { "facing": "south", "half": "top", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_top", "y": 90 } },
+    { "when": { "facing": "south", "half": "bottom" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_bottom", "y": 90 } },
+    { "when": { "facing": "south", "half": "bottom", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_bottom", "y": 90 } },
+    { "when": { "facing": "south", "half": "bottom", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_bottom", "y": 90 } },
+    { "when": { "facing": "west", "half": "top" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_top", "y": 180 } },
+    { "when": { "facing": "west", "half": "top", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_top", "y": 180 } },
+    { "when": { "facing": "west", "half": "top", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_top", "y": 180 } },
+    { "when": { "facing": "west", "half": "bottom" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_bottom", "y": 180 } },
+    { "when": { "facing": "west", "half": "bottom", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_bottom", "y": 180 } },
+    { "when": { "facing": "west", "half": "bottom", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_bottom", "y": 180 } },
+    { "when": { "facing": "north", "half": "top" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_top", "y": 270 } },
+    { "when": { "facing": "north", "half": "top", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_top", "y": 270 } },
+    { "when": { "facing": "north", "half": "top", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_top", "y": 270 } },
+    { "when": { "facing": "north", "half": "bottom" }, "apply": { "model": "babylonmod:block/market/market_roof_slanted_bottom", "y": 270 } },
+    { "when": { "facing": "north", "half": "bottom", "post_left": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_left_bottom", "y": 270 } },
+    { "when": { "facing": "north", "half": "bottom", "post_right": "true" }, "apply": { "model": "babylonmod:block/market/market_awning_post_right_bottom", "y": 270 } }
+  ]
+}

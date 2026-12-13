@@ -35,6 +35,7 @@ When adding a new block:
 1. Define it as a `public static final Block` in `ModBlocks.java`
 2. Add it to the appropriate creative tab in `ModItemGroup.java`
 3. Add blockstate JSON + model JSON (either by hand in `src/main/resources/assets/babylonmod/` or via datagen in `ModModelProvider.java`)
+4. Add it to the shader block list, `src/main/resources/shaderpatch/complementary_v4/block_additions.properties`, and bump `PATCH_VERSION` (see "Mod blocks in the pack's `block.properties`" below)
 
 ### Custom Block Types (`block/custom/`)
 
@@ -111,6 +112,12 @@ Every shader change must fit one of these two forms:
 Complementary decides what sways, what lets sunlight through and which material a block has purely from block names listed under numeric IDs in `shaders/block.properties`. A mod block that is not listed is lit like plain stone and never moves. `addModBlocks` appends the names in `shaderpatch/complementary_v4/block_additions.properties` (`<pack ID>=<blocks>`) to the matching lines, skipping names already there.
 
 **When adding a plant, leaf, crop or glazed/sandstone-type block to the mod, add it to that file too** and bump `PATCH_VERSION`. IDs in use: `18` leaves, `31` grass/ferns, `6` small plants and saplings, `175`/`176` tall plant upper/lower half, `59` crops, `10316` glazed and lapis brick, `10376` sandstone and plaster. The sway itself is in the pack's `lib/vertex/waving.glsl`; leaves waving is off by default in v4, so `enableWavingLeaves` turns the default on. A player's saved options (`shaderpacks/<pack>.txt`) still override it.
+
+**Keep that file up to date with every new block.** The rules for which line a block goes on:
+
+- A block based on an existing block (a retexture, a new shape or a variant of it) goes on the same line as the block it is based on.
+- Any block with `sandstone`, `baked_brick` or `baked_bricks` in its name goes on `10376`. Plaster blocks go there too.
+- Any block with `glazed_brick`, `glazed_bricks` or `lapis` in its name goes on `10316`.
 
 **Bump `PATCH_VERSION`** after any change to the shader sources or the patcher's edits. The version is stored in `babylon_dh_patch.txt` inside the copy; a mismatch rebuilds the copy on the next launch. The patcher only ever deletes a `-BabylonDH` folder that has that marker file.
 

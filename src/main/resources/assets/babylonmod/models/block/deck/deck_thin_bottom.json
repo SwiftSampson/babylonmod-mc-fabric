@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "babylonmod:block/deck_planks", "top": "babylonmod:block/deck_planks", "side": "babylonmod:block/deck_planks_side", "end": "babylonmod:block/deck_planks_end", "beam": "babylonmod:block/deck_beam", "beam_end": "babylonmod:block/deck_beam_end" },
+  "elements": [
+    { "from": [2, 0, 0], "to": [4, 2, 16],
+      "faces": {
+        "down": { "uv": [0, 0, 16, 2], "rotation": 90, "texture": "#beam" },
+        "up": { "uv": [0, 0, 16, 2], "rotation": 90, "texture": "#beam" },
+        "east": { "uv": [0, 0, 16, 2], "texture": "#beam" },
+        "west": { "uv": [0, 0, 16, 2], "texture": "#beam" },
+        "north": { "uv": [0, 0, 2, 2], "texture": "#beam_end" },
+        "south": { "uv": [0, 0, 2, 2], "texture": "#beam_end" }
+      } },
+    { "from": [12, 0, 0], "to": [14, 2, 16],
+      "faces": {
+        "down": { "uv": [0, 0, 16, 2], "rotation": 90, "texture": "#beam" },
+        "up": { "uv": [0, 0, 16, 2], "rotation": 90, "texture": "#beam" },
+        "east": { "uv": [0, 0, 16, 2], "texture": "#beam" },
+        "west": { "uv": [0, 0, 16, 2], "texture": "#beam" },
+        "north": { "uv": [0, 0, 2, 2], "texture": "#beam_end" },
+        "south": { "uv": [0, 0, 2, 2], "texture": "#beam_end" }
+      } },
+    { "from": [0, 2, 0], "to": [16, 5, 16],
+      "faces": {
+        "up": { "texture": "#top" }, "down": { "texture": "#top" },
+        "north": { "uv": [0, 0, 16, 3], "texture": "#side" }, "south": { "uv": [0, 0, 16, 3], "texture": "#side" },
+        "east": { "uv": [0, 0, 16, 3], "texture": "#end" }, "west": { "uv": [0, 0, 16, 3], "texture": "#end" }
+      } }
+  ]
+}

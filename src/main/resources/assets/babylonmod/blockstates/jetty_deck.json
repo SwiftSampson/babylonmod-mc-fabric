@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    { "when": { "axis": "x", "half": "top" }, "apply": { "model": "babylonmod:block/deck/jetty_deck_top" } },
+    { "when": { "axis": "z", "half": "top" }, "apply": { "model": "babylonmod:block/deck/jetty_deck_top", "y": 90 } },
+    { "when": { "axis": "x", "half": "bottom" }, "apply": { "model": "babylonmod:block/deck/jetty_deck_bottom" } },
+    { "when": { "axis": "z", "half": "bottom" }, "apply": { "model": "babylonmod:block/deck/jetty_deck_bottom", "y": 90 } },
+    { "when": { "post": "true", "pole_x": "middle", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_post_centre" } },
+    { "when": { "post": "true", "pole_x": "middle", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_post_side", "y": 0 } },
+    { "when": { "post": "true", "pole_x": "high", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_post_side", "y": 90 } },
+    { "when": { "post": "true", "pole_x": "middle", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_post_side", "y": 180 } },
+    { "when": { "post": "true", "pole_x": "low", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_post_side", "y": 270 } },
+    { "when": { "post": "true", "pole_x": "high", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_post_corner", "y": 0 } },
+    { "when": { "post": "true", "pole_x": "high", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_post_corner", "y": 90 } },
+    { "when": { "post": "true", "pole_x": "low", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_post_corner", "y": 180 } },
+    { "when": { "post": "true", "pole_x": "low", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_post_corner", "y": 270 } }
+  ]
+}

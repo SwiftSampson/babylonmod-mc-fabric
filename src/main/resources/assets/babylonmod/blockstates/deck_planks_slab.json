@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x,type=bottom": [ { "model": "babylonmod:block/deck/deck_planks_slab" }, { "model": "babylonmod:block/deck/deck_planks_slab1" }, { "model": "babylonmod:block/deck/deck_planks_slab2" } ],
+    "axis=z,type=bottom": [ { "model": "babylonmod:block/deck/deck_planks_slab", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks_slab1", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks_slab2", "y": 90 } ],
+    "axis=x,type=top": [ { "model": "babylonmod:block/deck/deck_planks_slab_top" }, { "model": "babylonmod:block/deck/deck_planks_slab_top1" }, { "model": "babylonmod:block/deck/deck_planks_slab_top2" } ],
+    "axis=z,type=top": [ { "model": "babylonmod:block/deck/deck_planks_slab_top", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks_slab_top1", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks_slab_top2", "y": 90 } ],
+    "axis=x,type=double": [ { "model": "babylonmod:block/deck/deck_planks" }, { "model": "babylonmod:block/deck/deck_planks1" }, { "model": "babylonmod:block/deck/deck_planks2" } ],
+    "axis=z,type=double": [ { "model": "babylonmod:block/deck/deck_planks", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks1", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks2", "y": 90 } ]
+  }
+}

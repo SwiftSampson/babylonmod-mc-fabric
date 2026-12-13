@@ -1,0 +1,13 @@
+{
+  "multipart": [
+    { "when": { "pole_x": "middle", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_centre" } },
+    { "when": { "pole_x": "middle", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_side", "y": 0 } },
+    { "when": { "pole_x": "high", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_side", "y": 90 } },
+    { "when": { "pole_x": "middle", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_side", "y": 180 } },
+    { "when": { "pole_x": "low", "pole_z": "middle" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_side", "y": 270 } },
+    { "when": { "pole_x": "high", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_corner", "y": 0 } },
+    { "when": { "pole_x": "high", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_corner", "y": 90 } },
+    { "when": { "pole_x": "low", "pole_z": "high" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_corner", "y": 180 } },
+    { "when": { "pole_x": "low", "pole_z": "low" }, "apply": { "model": "babylonmod:block/deck/jetty_pole_corner", "y": 270 } }
+  ]
+}

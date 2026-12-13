@@ -95,6 +95,10 @@ public class ModItemGroup {
                         entries.add(ModBlocks.PLASTER_MERLON_CORNER);
                         entries.add(ModBlocks.PLASTER_STEPPED_PEAK);
                         entries.add(ModBlocks.PLASTER_STEPPED_PEAK_CORNER);
+                        entries.add(ModBlocks.PLASTER_PEAK);
+                        entries.add(ModBlocks.PLASTER_PEAK_CORNER);
+                        entries.add(ModBlocks.PLASTER_EXTENDED_BLOCK);
+                        entries.add(ModBlocks.PLASTER_EXTENDED_BLOCK_CORNER);
 
                         entries.add(ModBlocks.SANDSTONE_INSET_WINDOW);
                         entries.add(ModBlocks.SANDSTONE_SINGLE_ARCH);
@@ -273,8 +277,6 @@ public class ModItemGroup {
                         entries.add(Blocks.OAK_LEAVES);
                         entries.add(Blocks.AZALEA_LEAVES);
                         entries.add(Blocks.BIRCH_FENCE);
-                        entries.add(ModBlocks.OAK_LOG_TWO);
-                        entries.add(ModBlocks.OAK_LOG_FULL);
 
                     }).build());
 
@@ -331,6 +333,12 @@ public class ModItemGroup {
                         entries.add(ModBlocks.PLANTABLE_BARREL_PLANTER);
                         entries.add(ModBlocks.LARGE_PLANTABLE_BARREL_PLANTER);
                         entries.add(ModItems.BABYLON_WHEAT_SEEDS);
+                        entries.add(ModItems.PLOT_BRUSH);
+                        entries.add(ModItems.HOUSE_WAND);
+                        entries.add(ModItems.FARM_WAND);
+                        entries.add(ModItems.DECOR_WAND);
+                        entries.add(ModItems.TERRAIN_BRUSH);
+                        entries.add(ModItems.COURTYARD_ROOF_WAND);
                         entries.add(ModBlocks.CRATE_1);
                         entries.add(ModBlocks.CRATE_1_ANGLED);
                         entries.add(ModBlocks.CRATE_1_OFFSET);
@@ -391,6 +399,23 @@ public class ModItemGroup {
                         entries.add(ModBlocks.GRASS_THREE);
                         entries.add(ModBlocks.GRASS_FOUR);
                         entries.add(ModBlocks.SAND);
+                        entries.add(ModBlocks.COARSE_DIRT);
+                        entries.add(ModBlocks.OAK_LOG_TWO);
+                        entries.add(ModBlocks.OAK_LOG_FULL);
+                        entries.add(ModBlocks.MARKET_CANOPY);
+                        entries.add(ModBlocks.MARKET_AWNING);
+                        entries.add(ModBlocks.MARKET_POLE);
+                        entries.add(ModBlocks.OAK_PLANKS);
+                        entries.add(ModBlocks.DECK_PLANKS);
+                        entries.add(ModBlocks.DECK_PLANKS_SLAB);
+                        entries.add(ModBlocks.DECK_PLANKS_THIN);
+                        entries.add(ModBlocks.DECK_PLANKS_SEAM);
+                        entries.add(ModBlocks.DECK_PLANKS_SEAM_SLAB);
+                        entries.add(ModBlocks.DECK_BEAM);
+                        entries.add(ModBlocks.DECK_BEAM_TALL);
+                        entries.add(ModBlocks.GANGPLANK);
+                        entries.add(ModBlocks.JETTY_DECK);
+                        entries.add(ModBlocks.JETTY_POLE);
                         entries.add(ModBlocks.WOOD);
                         entries.add(ModBlocks.WOOD_SLAB);
                         entries.add(ModBlocks.WOOD_STAIRS);

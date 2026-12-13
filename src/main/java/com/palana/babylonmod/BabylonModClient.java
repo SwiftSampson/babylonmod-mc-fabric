@@ -3,6 +3,11 @@ package com.palana.babylonmod;
 import com.palana.babylonmod.block.ModBlocks;
 import com.palana.babylonmod.block.entity.ModBlockEntities;
 import com.palana.babylonmod.client.DryingLineRenderer;
+import com.palana.babylonmod.client.HousePaintOverlay;
+import com.palana.babylonmod.client.DecorSettingsScreen;
+import com.palana.babylonmod.client.TerrainBrushScreen;
+import com.palana.babylonmod.client.FarmSettingsScreen;
+import com.palana.babylonmod.client.HouseSettingsScreen;
 import com.palana.babylonmod.client.ShaderPackPatcher;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactories;
 
@@ -20,6 +25,11 @@ public class BabylonModClient implements ClientModInitializer {
     public void onInitializeClient() {
         // Runs before Iris loads its shaderpack, so a freshly built copy is selectable straight away.
         ShaderPackPatcher.run();
+        HouseSettingsScreen.register();
+        FarmSettingsScreen.register();
+        DecorSettingsScreen.register();
+        TerrainBrushScreen.register();
+        HousePaintOverlay.register();
 
         BlockEntityRendererFactories.register(ModBlockEntities.DRYING_LINE_HOOK, DryingLineRenderer::new);
 

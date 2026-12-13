@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "": [
+      { "model": "babylonmod:block/oak_planks" },
+      { "model": "babylonmod:block/oak_planks1" },
+      { "model": "babylonmod:block/oak_planks2" },
+      { "model": "babylonmod:block/oak_planks3" },
+      { "model": "babylonmod:block/oak_planks4" }
+    ]
+  }
+}

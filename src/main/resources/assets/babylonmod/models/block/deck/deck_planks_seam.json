@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "babylonmod:block/deck_planks_seam", "up": "babylonmod:block/deck_planks_seam", "down": "babylonmod:block/deck_planks_seam",
+    "north": "babylonmod:block/deck_planks_side", "south": "babylonmod:block/deck_planks_side",
+    "east": "babylonmod:block/deck_planks_end", "west": "babylonmod:block/deck_planks_end"
+  }
+}

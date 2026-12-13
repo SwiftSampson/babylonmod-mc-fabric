@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x,type=bottom": { "model": "babylonmod:block/deck/deck_planks_seam_slab" },
+    "axis=z,type=bottom": { "model": "babylonmod:block/deck/deck_planks_seam_slab", "y": 90 },
+    "axis=x,type=top": { "model": "babylonmod:block/deck/deck_planks_seam_slab_top" },
+    "axis=z,type=top": { "model": "babylonmod:block/deck/deck_planks_seam_slab_top", "y": 90 },
+    "axis=x,type=double": { "model": "babylonmod:block/deck/deck_planks_seam" },
+    "axis=z,type=double": { "model": "babylonmod:block/deck/deck_planks_seam", "y": 90 }
+  }
+}

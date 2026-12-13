@@ -28,6 +28,7 @@ public class ModBlockTagProvider extends FabricTagProvider.BlockTagProvider {
                 .add(ModBlocks.GRASS_BLOCK)
                 .add(ModBlocks.GRASS_THREE)
                 .add(ModBlocks.GRASS_FOUR)
+                .add(ModBlocks.COARSE_DIRT)
                 .add(ModBlocks.PLANTABLE_BARREL_PLANTER)
                 .add(ModBlocks.LARGE_PLANTABLE_BARREL_PLANTER);
 

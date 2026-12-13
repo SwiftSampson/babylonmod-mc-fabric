@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "babylonmod:block/jetty_pole", "side": "babylonmod:block/jetty_pole", "end": "babylonmod:block/deck_beam_end" },
+  "elements": [
+    { "from": [10, 0, 1], "to": [16, 16, 5],
+      "faces": { "up": { "texture": "#end" }, "down": { "texture": "#end" }, "north": { "texture": "#side" }, "south": { "texture": "#side" }, "east": { "texture": "#side" }, "west": { "texture": "#side" } } },
+    { "from": [11, 0, 0], "to": [15, 16, 6],
+      "faces": { "up": { "texture": "#end" }, "down": { "texture": "#end" }, "north": { "texture": "#side" }, "south": { "texture": "#side" }, "east": { "texture": "#side" }, "west": { "texture": "#side" } } }
+  ]
+}

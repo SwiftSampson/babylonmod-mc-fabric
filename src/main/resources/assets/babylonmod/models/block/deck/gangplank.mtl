@@ -1,0 +1,4 @@
+newmtl deck
+map_Kd babylonmod:block/deck_planks
+newmtl beam
+map_Kd babylonmod:block/deck_beam

@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": [ { "model": "babylonmod:block/deck/deck_planks" }, { "model": "babylonmod:block/deck/deck_planks1" }, { "model": "babylonmod:block/deck/deck_planks2" } ],
+    "axis=z": [ { "model": "babylonmod:block/deck/deck_planks", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks1", "y": 90 }, { "model": "babylonmod:block/deck/deck_planks2", "y": 90 } ]
+  }
+}

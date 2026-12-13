@@ -1,0 +1,95 @@
+{
+  "variants": {
+    "facing=east": [
+      {
+        "model": "babylonmod:block/walls/plaster_peak",
+        "weight": 40,
+        "y": 360
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak1",
+        "weight": 20,
+        "y": 360
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak2",
+        "weight": 20,
+        "y": 360
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak3",
+        "weight": 20,
+        "y": 360
+      }
+    ],
+
+    "facing=west": [
+      {
+        "model": "babylonmod:block/walls/plaster_peak",
+        "weight": 40,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak1",
+        "weight": 20,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak2",
+        "weight": 20,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak3",
+        "weight": 20,
+        "y": 180
+      }
+    ],
+
+    "facing=north": [
+      {
+        "model": "babylonmod:block/walls/plaster_peak",
+        "weight": 40,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak1",
+        "weight": 20,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak2",
+        "weight": 20,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak3",
+        "weight": 20,
+        "y": 270
+      }
+    ],
+
+    "facing=south": [
+      {
+        "model": "babylonmod:block/walls/plaster_peak",
+        "weight": 40,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak1",
+        "weight": 20,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak2",
+        "weight": 20,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/walls/plaster_peak3",
+        "weight": 20,
+        "y": 90
+      }
+    ]
+  }
+}
