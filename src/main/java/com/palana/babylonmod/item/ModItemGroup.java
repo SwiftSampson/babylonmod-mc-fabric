@@ -294,6 +294,10 @@ public class ModItemGroup {
                         entries.add(ModBlocks.SMALL_WHITE_RUG);
                         entries.add(ModBlocks.SMALL_TAN_RUG);
                         entries.add(ModBlocks.SMALL_RED_RUG);
+                        entries.add(ModBlocks.FLAT_BLUE_RUG);
+                        entries.add(ModBlocks.FLAT_RED_RUG);
+                        entries.add(ModBlocks.FLAT_WHITE_RUG);
+                        entries.add(ModBlocks.FLAT_TAN_RUG);
                         entries.add(ModBlocks.HANGING_BLUE_RUG);
                         entries.add(ModBlocks.HANGING_RED_RUG);
                         entries.add(ModBlocks.HANGING_WHITE_RUG);

@@ -161,13 +161,13 @@ def fringe(tex):
 
 def carpet(tex):
     return {"parent": "minecraft:block/thin_block", "textures": {"rug": tex, "particle": tex}, "elements": [{
-        "from": [0, 0, 0], "to": [16, 1, 16],
+        "from": [0, 0, 0], "to": [16, 0.5, 16],
         "faces": {"up": {"uv": [0, 0, 16, 16], "texture": "#rug"},
                   "down": {"uv": [0, 0, 16, 16], "texture": "#rug", "cullface": "down"},
-                  "north": {"uv": [0, 0, 16, 1], "texture": "#rug", "cullface": "north"},
-                  "south": {"uv": [0, 15, 16, 16], "texture": "#rug", "cullface": "south"},
-                  "west": {"uv": [0, 0, 1, 16], "texture": "#rug", "cullface": "west"},
-                  "east": {"uv": [15, 0, 16, 16], "texture": "#rug", "cullface": "east"}}}]}
+                  "north": {"uv": [0, 0, 16, 0.5], "texture": "#rug", "cullface": "north"},
+                  "south": {"uv": [0, 15.5, 16, 16], "texture": "#rug", "cullface": "south"},
+                  "west": {"uv": [0, 0, 0.5, 16], "texture": "#rug", "cullface": "west"},
+                  "east": {"uv": [15.5, 0, 16, 16], "texture": "#rug", "cullface": "east"}}}]}
 
 
 def combos():

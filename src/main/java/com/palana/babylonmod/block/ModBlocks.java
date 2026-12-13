@@ -13,6 +13,7 @@ import com.palana.babylonmod.block.custom.ModIshtarGateBlock;
 import com.palana.babylonmod.block.custom.ModPassableStairBlock;
 import com.palana.babylonmod.block.custom.ModProcessionalBlock;
 import com.palana.babylonmod.block.custom.ModRugBlock;
+import com.palana.babylonmod.block.custom.ModFlatRugBlock;
 import com.palana.babylonmod.block.custom.ModHangingRugBlock;
 import com.palana.babylonmod.block.custom.ModConnectedCarpetBlock;
 import com.palana.babylonmod.block.custom.ModSaplingBlock;
@@ -807,6 +808,26 @@ public class ModBlocks {
                         "small_tan_rug",
                         new ModRugBlock(
                                         FabricBlockSettings.copyOf(Blocks.RED_WOOL)));
+
+        public static Block FLAT_BLUE_RUG = registerBlock(
+                        "flat_blue_rug",
+                        new ModFlatRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_CARPET).nonOpaque()));
+
+        public static Block FLAT_RED_RUG = registerBlock(
+                        "flat_red_rug",
+                        new ModFlatRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_CARPET).nonOpaque()));
+
+        public static Block FLAT_WHITE_RUG = registerBlock(
+                        "flat_white_rug",
+                        new ModFlatRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_CARPET).nonOpaque()));
+
+        public static Block FLAT_TAN_RUG = registerBlock(
+                        "flat_tan_rug",
+                        new ModFlatRugBlock(
+                                        FabricBlockSettings.copyOf(Blocks.WHITE_CARPET).nonOpaque()));
 
         public static Block HANGING_BLUE_RUG = registerBlock(
                         "hanging_blue_rug",
