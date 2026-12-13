@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/arches/sandstone_single_arch_stepped"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/sandstone_single_arch_stepped"
+  }
 }

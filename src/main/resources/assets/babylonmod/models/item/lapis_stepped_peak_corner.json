@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/walls/lapis_stepped_peak_corner"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/lapis_stepped_peak_corner"
+  }
 }

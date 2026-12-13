@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/sandstone_extended_full_block"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/sandstone_extended_full_block"
+  }
 }

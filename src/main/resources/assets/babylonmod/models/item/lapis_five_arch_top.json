@@ -1,3 +1,6 @@
 {
-  "parent": "babylonmod:block/arches/lapis_five_arch_top"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:item/lapis_five_arch_top"
+  }
 }
