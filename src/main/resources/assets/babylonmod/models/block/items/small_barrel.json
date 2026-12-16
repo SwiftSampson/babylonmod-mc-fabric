@@ -1,9 +1,10 @@
-﻿{
+{
   "__comment": "Add the following line on the same level as a 'model' declaration.",
   "flip_v": true,
   "ambientocclusion": true,
   "render_type": "translucent",
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/barrel_wood",
   "model": "babylonmod:models/block/items/small_barrel.obj",
   "textures": {
     "particle": "babylonmod:block/barrel_wood"

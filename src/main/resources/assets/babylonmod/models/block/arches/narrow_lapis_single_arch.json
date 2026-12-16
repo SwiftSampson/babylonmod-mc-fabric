@@ -3,6 +3,7 @@
   "loader": "forge:obj",
   "flip_v": true,
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/lapis_brick_match_sandstone",
   "model": "babylonmod:models/block/arches/narrow_lapis_single_arch.obj",
   "textures": {
     "particle": "babylonmod:block/lapis_brick_match_sandstone"

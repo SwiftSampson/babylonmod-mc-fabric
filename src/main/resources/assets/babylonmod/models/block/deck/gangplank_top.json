@@ -3,6 +3,7 @@
   "flip_v": true,
   "ambientocclusion": true,
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/deck_planks",
   "model": "babylonmod:models/block/deck/gangplank_top.obj",
   "textures": {
     "particle": "babylonmod:block/deck_planks"

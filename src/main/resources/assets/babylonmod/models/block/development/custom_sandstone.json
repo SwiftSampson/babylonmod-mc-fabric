@@ -1,5 +1,6 @@
-﻿{
+{
   "__comment": "Add the following line on the same level as a 'model' declaration.",
+  "particle": "babylonmod:block/sandstone",
   "loader": "forge:obj",
   "flip_v": true,
   "ambientocclusion": false,

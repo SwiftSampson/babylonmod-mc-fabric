@@ -3,6 +3,7 @@
   "flip_v": true,
   "ambientocclusion": true,
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/stall_post",
   "model": "babylonmod:models/block/market/market_awning_post_left_top.obj",
   "textures": {
     "particle": "babylonmod:block/stall_post"

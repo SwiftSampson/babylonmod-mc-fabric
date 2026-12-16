@@ -14,6 +14,7 @@ line up across faces. Each texel gets a "role" (ivory, gold, hair...) and a shad
 palette turns roles into colours, which is how the painted and sandstone versions share
 one layout. Head, beard and crown get twice the texel density so the face can be drawn.
 """
+import json
 import math
 import os
 
@@ -913,12 +914,13 @@ def build(name, meshes, painter, transform, keep=None):
         f.write(f'usemtl {name}\ns off\n')
         for vi, ni in obj_f:
             f.write('f ' + ' '.join(f'{a}/{a}/{ni}' for a in vi) + '\n')
+    # Special Model Loader reads only a top-level "particle"; textures.particle is ignored
     particle = 'babylonmod:block/lamassu/' + name
+    model = {"parent": "special-model-loader:builtin/obj", "particle": particle, "loader": "forge:obj",
+             "flip_v": True, "ambientocclusion": True,
+             "model": f"babylonmod:models/block/decoration/{name}.obj", "textures": {"particle": particle}}
     with open(os.path.join(MODEL_DIR, name + '.json'), 'w', newline='\n') as f:
-        f.write('{\n  "parent": "special-model-loader:builtin/obj",\n'
-                '  "loader": "forge:obj",\n  "flip_v": true,\n  "ambientocclusion": true,\n'
-                f'  "model": "babylonmod:models/block/decoration/{name}.obj",\n'
-                f'  "textures": {{\n    "particle": "{particle}"\n  }}\n}}\n')
+        f.write(json.dumps(model, indent=2) + '\n')
     print(f'{name}: {len(faces)} faces, atlas {ATLAS_W}x{H}')
 
 

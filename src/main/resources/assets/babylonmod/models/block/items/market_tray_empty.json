@@ -1,10 +1,11 @@
-﻿{
+{
   "__comment": "Add the following line on the same level as a 'model' declaration.",
   "loader": "forge:obj",
   "flip_v": true,
   "ambientocclusion": true,
   "render_type": "translucent",
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/market_wood",
   "model": "babylonmod:models/block/items/market_tray_empty.obj",
   "textures": {
     "particle": "babylonmod:block/market_wood"

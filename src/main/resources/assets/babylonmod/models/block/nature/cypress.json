@@ -1,4 +1,4 @@
-﻿{
+{
   "__comment": "Add the following line on the same level as a 'model' declaration.",
   "loader": "forge:obj",
   "flip_v": true,
@@ -6,6 +6,7 @@
   "backfaceculling": true,
   "render_type": "cutout",
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/tree_foliage",
   "model": "babylonmod:models/block/nature/cypress.obj",
   "textures": {
     "particle": "babylonmod:block/tree_foliage"

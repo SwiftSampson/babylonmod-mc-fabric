@@ -1,5 +1,6 @@
 {
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/vases/clay_wide_vase",
   "loader": "forge:obj",
   "flip_v": true,
   "ambientocclusion": true,

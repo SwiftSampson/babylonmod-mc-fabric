@@ -11,6 +11,7 @@ texel is painted from where it sits on the vase.
 
 Run from the repo root: python tools/vases/gen_vases.py
 """
+import json
 import math
 import os
 import random
@@ -529,11 +530,13 @@ def build(shape, kind):
         f.write(f'usemtl {name}\ns off\n')
         for vi, ni in faces:
             f.write('f ' + ' '.join(f'{a}/{a}/{ni}' for a in vi) + '\n')
+    # Special Model Loader reads only a top-level "particle"; textures.particle is ignored
+    particle = 'babylonmod:block/vases/' + name
+    model = {"parent": "special-model-loader:builtin/obj", "particle": particle, "loader": "forge:obj",
+             "flip_v": True, "ambientocclusion": True,
+             "model": f"babylonmod:models/block/items/{name}.obj", "textures": {"particle": particle}}
     with open(os.path.join(MODEL_DIR, name + '.json'), 'w', newline='\n') as f:
-        f.write('{\n  "parent": "special-model-loader:builtin/obj",\n'
-                '  "loader": "forge:obj",\n  "flip_v": true,\n  "ambientocclusion": true,\n'
-                f'  "model": "babylonmod:models/block/items/{name}.obj",\n'
-                f'  "textures": {{\n    "particle": "babylonmod:block/vases/{name}"\n  }}\n}}\n')
+        f.write(json.dumps(model, indent=2) + '\n')
     print(f'{name}: {len(faces)} faces, texture {W}x{H}')
     return name
 

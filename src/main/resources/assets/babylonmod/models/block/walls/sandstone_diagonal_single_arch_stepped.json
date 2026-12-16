@@ -4,6 +4,7 @@
   "flip_v": true,
   "ambientocclusion": false,
   "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/sandstone",
   "model": "babylonmod:models/block/walls/sandstone_diagonal_single_arch_stepped.obj",
   "textures": {
     "particle": "babylonmod:block/sandstone"
