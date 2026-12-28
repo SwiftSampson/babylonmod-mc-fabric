@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/myrtle_bush"
+      },
+      {
+        "model": "babylonmod:block/plants/myrtle_bush1"
+      },
+      {
+        "model": "babylonmod:block/plants/myrtle_bush2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/maidenhair_fern"
+      },
+      {
+        "model": "babylonmod:block/plants/maidenhair_fern1"
+      },
+      {
+        "model": "babylonmod:block/plants/maidenhair_fern2"
+      }
+    ]
+  }
+}

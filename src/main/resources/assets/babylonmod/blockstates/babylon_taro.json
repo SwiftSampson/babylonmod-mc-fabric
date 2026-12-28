@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/taro"
+      },
+      {
+        "model": "babylonmod:block/plants/taro1"
+      },
+      {
+        "model": "babylonmod:block/plants/taro2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/madonna_lily"
+      },
+      {
+        "model": "babylonmod:block/plants/madonna_lily1"
+      },
+      {
+        "model": "babylonmod:block/plants/madonna_lily2"
+      }
+    ]
+  }
+}

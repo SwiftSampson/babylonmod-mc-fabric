@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "half=lower": [
+      {
+        "model": "babylonmod:block/plants/reeds_bottom"
+      },
+      {
+        "model": "babylonmod:block/plants/reeds1_bottom"
+      }
+    ],
+    "half=upper": [
+      {
+        "model": "babylonmod:block/plants/reeds_top"
+      },
+      {
+        "model": "babylonmod:block/plants/reeds1_top"
+      }
+    ]
+  }
+}

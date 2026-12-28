@@ -1,0 +1,7 @@
+{
+  "parent": "babylonmod:block/plants/template_lotus",
+  "textures": {
+    "pad": "babylonmod:block/plants/lotus_pad2",
+    "flower": "babylonmod:block/plants/lotus_flower2"
+  }
+}

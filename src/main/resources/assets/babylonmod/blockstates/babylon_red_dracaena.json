@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/red_dracaena"
+      },
+      {
+        "model": "babylonmod:block/plants/red_dracaena1"
+      },
+      {
+        "model": "babylonmod:block/plants/red_dracaena2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/iris"
+      },
+      {
+        "model": "babylonmod:block/plants/iris1"
+      },
+      {
+        "model": "babylonmod:block/plants/iris2"
+      }
+    ]
+  }
+}

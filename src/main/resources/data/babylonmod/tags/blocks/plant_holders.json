@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "babylonmod:wide_vase",
+    "babylonmod:tall_vase",
+    "babylonmod:round_vase",
+    "babylonmod:clay_tall_vase",
+    "babylonmod:clay_wide_vase",
+    "babylonmod:clay_round_vase",
+    "babylonmod:rosette_bottle_vase",
+    "babylonmod:faded_glazed_tall_vase",
+    "babylonmod:faded_glazed_wide_vase",
+    "babylonmod:faded_glazed_round_vase",
+    "babylonmod:sandstone_tall_vase",
+    "babylonmod:sandstone_wide_vase",
+    "babylonmod:sandstone_round_vase",
+    "babylonmod:rosette_tall_vase",
+    "babylonmod:rosette_wide_vase",
+    "babylonmod:rosette_round_vase",
+    "babylonmod:plantable_barrel_planter",
+    "babylonmod:large_plantable_barrel_planter"
+  ]
+}

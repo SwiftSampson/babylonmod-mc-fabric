@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "half=lower": [
+      {
+        "model": "babylonmod:block/plants/banana_plant_bottom"
+      },
+      {
+        "model": "babylonmod:block/plants/banana_plant1_bottom"
+      }
+    ],
+    "half=upper": [
+      {
+        "model": "babylonmod:block/plants/banana_plant_top"
+      },
+      {
+        "model": "babylonmod:block/plants/banana_plant1_top"
+      }
+    ]
+  }
+}

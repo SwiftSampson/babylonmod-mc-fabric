@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/flax"
+      },
+      {
+        "model": "babylonmod:block/plants/flax1"
+      },
+      {
+        "model": "babylonmod:block/plants/flax2"
+      }
+    ]
+  }
+}

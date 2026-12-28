@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/crocus"
+      },
+      {
+        "model": "babylonmod:block/plants/crocus1"
+      },
+      {
+        "model": "babylonmod:block/plants/crocus2"
+      }
+    ]
+  }
+}

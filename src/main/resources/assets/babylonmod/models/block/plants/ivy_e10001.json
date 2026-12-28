@@ -1,0 +1,6 @@
+{
+  "parent": "babylonmod:block/plants/template_vine",
+  "textures": {
+    "vine": "babylonmod:block/plants/ivy_e10001"
+  }
+}

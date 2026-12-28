@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/boxwood_bush"
+      },
+      {
+        "model": "babylonmod:block/plants/boxwood_bush1"
+      },
+      {
+        "model": "babylonmod:block/plants/boxwood_bush2"
+      }
+    ]
+  }
+}

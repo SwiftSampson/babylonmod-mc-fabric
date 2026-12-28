@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "half=lower": [
+      {
+        "model": "babylonmod:block/plants/hollyhock_bottom"
+      },
+      {
+        "model": "babylonmod:block/plants/hollyhock1_bottom"
+      }
+    ],
+    "half=upper": [
+      {
+        "model": "babylonmod:block/plants/hollyhock_top"
+      },
+      {
+        "model": "babylonmod:block/plants/hollyhock1_top"
+      }
+    ]
+  }
+}

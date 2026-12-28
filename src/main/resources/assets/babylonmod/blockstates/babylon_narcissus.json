@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/narcissus"
+      },
+      {
+        "model": "babylonmod:block/plants/narcissus1"
+      },
+      {
+        "model": "babylonmod:block/plants/narcissus2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,912 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0000"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0001"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0010"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0011"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0100"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0101"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0110"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0111"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1000"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1001"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1010"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1011"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1100"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1101"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1110"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1111"
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0000",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0001",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0010",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0011",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0100",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0101",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0110",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0111",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1000",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1001",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1010",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1011",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1100",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1101",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1110",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1111",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0000",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0001",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0010",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0011",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0100",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0101",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0110",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0111",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1000",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1001",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1010",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1011",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1100",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1101",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1110",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1111",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0000",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0001",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0010",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0011",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0100",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0101",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0110",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0111",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1000",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1001",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1010",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1011",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1100",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1101",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1110",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e1111",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "up": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_e0000",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "hanging": "true",
+        "tip": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines"
+      }
+    },
+    {
+      "when": {
+        "hanging": "true",
+        "tip": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/hanging_vines_tip"
+      }
+    }
+  ]
+}

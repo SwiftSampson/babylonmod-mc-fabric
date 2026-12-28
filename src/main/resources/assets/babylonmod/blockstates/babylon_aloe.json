@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/aloe"
+      },
+      {
+        "model": "babylonmod:block/plants/aloe1"
+      },
+      {
+        "model": "babylonmod:block/plants/aloe2"
+      }
+    ]
+  }
+}

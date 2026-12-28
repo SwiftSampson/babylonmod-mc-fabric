@@ -1,0 +1,51 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/lotus"
+      },
+      {
+        "model": "babylonmod:block/plants/lotus",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plants/lotus",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plants/lotus",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plants/lotus1"
+      },
+      {
+        "model": "babylonmod:block/plants/lotus1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plants/lotus1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plants/lotus1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plants/lotus2"
+      },
+      {
+        "model": "babylonmod:block/plants/lotus2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plants/lotus2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plants/lotus2",
+        "y": 270
+      }
+    ]
+  }
+}

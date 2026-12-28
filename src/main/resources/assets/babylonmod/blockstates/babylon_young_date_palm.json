@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "half=lower": [
+      {
+        "model": "babylonmod:block/plants/young_date_palm_bottom"
+      },
+      {
+        "model": "babylonmod:block/plants/young_date_palm1_bottom"
+      }
+    ],
+    "half=upper": [
+      {
+        "model": "babylonmod:block/plants/young_date_palm_top"
+      },
+      {
+        "model": "babylonmod:block/plants/young_date_palm1_top"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1530 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy1"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy2"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0001"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00012"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0010"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00102"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00112"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0100"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01001"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01002"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01012"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0110"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01102"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01112"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1000"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10001"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10002"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1001"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10012"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1010"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10102"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10112"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1100"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11001"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11002"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "true",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11011"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11012"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1110"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11101"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11102"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "north": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_west": "false",
+        "c_east": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11111"
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11112"
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy1",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy2",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0001",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00012",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0010",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00102",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00112",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0100",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01001",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01002",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01012",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0110",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01102",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01112",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1000",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10001",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10002",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1001",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10012",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1010",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10102",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10112",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1100",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11001",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11002",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "true",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11011",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11012",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1110",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11101",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11102",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "east": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_north": "false",
+        "c_south": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11111",
+          "y": 90
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11112",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy1",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy2",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0001",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00012",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0010",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00102",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00112",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0100",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01001",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01002",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01012",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0110",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01102",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01112",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1000",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10001",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10002",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1001",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10012",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1010",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10102",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10112",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1100",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11001",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11002",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "true",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11011",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11012",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1110",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11101",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11102",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "south": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_east": "false",
+        "c_west": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11111",
+          "y": 180
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11112",
+          "y": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy1",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy2",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0001",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00012",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0010",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00102",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e00112",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0100",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01001",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01002",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01012",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0110",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01102",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "true",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e0111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e01112",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1000",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10001",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10002",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1001",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10012",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1010",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10102",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "false",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e10112",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1100",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11001",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11002",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "true",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11011",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11012",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1110",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11101",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11102",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "west": "true",
+        "c_up": "false",
+        "tip": "true",
+        "c_south": "false",
+        "c_north": "false"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy_e1111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11111",
+          "y": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy_e11112",
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "false",
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "babylonmod:block/plants/ivy",
+          "x": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy1",
+          "x": 270
+        },
+        {
+          "model": "babylonmod:block/plants/ivy2",
+          "x": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "hanging": "true",
+        "tip": "false"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/ivy_hanging"
+      }
+    },
+    {
+      "when": {
+        "hanging": "true",
+        "tip": "true"
+      },
+      "apply": {
+        "model": "babylonmod:block/plants/ivy_hanging_tip"
+      }
+    }
+  ]
+}

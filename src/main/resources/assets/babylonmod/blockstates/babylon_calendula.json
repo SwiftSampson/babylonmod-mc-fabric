@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/plants/calendula"
+      },
+      {
+        "model": "babylonmod:block/plants/calendula1"
+      },
+      {
+        "model": "babylonmod:block/plants/calendula2"
+      }
+    ]
+  }
+}

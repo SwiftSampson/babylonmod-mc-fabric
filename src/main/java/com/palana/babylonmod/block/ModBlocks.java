@@ -17,6 +17,8 @@ import com.palana.babylonmod.block.custom.ModDirectionalBlock;
 import com.palana.babylonmod.block.custom.ModDirectionalSlabBlock;
 import com.palana.babylonmod.block.custom.ModDynamicSandBlock;
 import com.palana.babylonmod.block.custom.ModGrassBlock;
+import com.palana.babylonmod.block.custom.ModLilyPadBlock;
+import com.palana.babylonmod.block.custom.ModVineBlock;
 import com.palana.babylonmod.block.custom.ModIshtarGateBlock;
 import com.palana.babylonmod.block.custom.ModPassableStairBlock;
 import com.palana.babylonmod.block.custom.ModProcessionalBlock;
@@ -31,16 +33,20 @@ import com.palana.babylonmod.block.custom.ModWaterloggedDirectionalBlock;
 import com.palana.babylonmod.block.custom.ModWheatBlock;
 import com.palana.babylonmod.block.custom.ThinDeckBlock;
 import com.palana.babylonmod.block.custom.types.SizeType;
+import com.palana.babylonmod.world.ModConfiguredFeatures;
 import com.palana.babylonmod.world.tree.PalmSaplingGenerator;
 
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.PlaceableOnWaterItem;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.minecraft.block.*;
+import net.minecraft.block.piston.PistonBehavior;
+import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.block.sapling.SaplingGenerator;
 import net.minecraft.entity.effect.StatusEffects;
 
@@ -1399,6 +1405,64 @@ public class ModBlocks {
         public static Block BABYLON_PINK_PETALS = registerBlock("babylon_pink_petals",
                         new FlowerbedBlock(FabricBlockSettings.copyOf(Blocks.PINK_PETALS)));
 
+        // Garden plants of Mesopotamia. Decorative only; each has a few texture variants.
+        public static Block BABYLON_IRIS = registerBlock("babylon_iris",
+                        new FlowerBlock(StatusEffects.SATURATION, 7, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_CROCUS = registerBlock("babylon_crocus",
+                        new FlowerBlock(StatusEffects.REGENERATION, 8, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_MADONNA_LILY = registerBlock("babylon_madonna_lily",
+                        new FlowerBlock(StatusEffects.POISON, 12, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_NARCISSUS = registerBlock("babylon_narcissus",
+                        new FlowerBlock(StatusEffects.WEAKNESS, 9, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_FLAX = registerBlock("babylon_flax",
+                        new FlowerBlock(StatusEffects.JUMP_BOOST, 6, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_CALENDULA = registerBlock("babylon_calendula",
+                        new FlowerBlock(StatusEffects.FIRE_RESISTANCE, 4, FabricBlockSettings.copyOf(Blocks.POPPY)));
+        public static Block BABYLON_LOTUS = registerWaterPlant("babylon_lotus",
+                        new ModLilyPadBlock(FabricBlockSettings.copyOf(Blocks.LILY_PAD)));
+        public static Block BABYLON_BOXWOOD_BUSH = registerBlock("babylon_boxwood_bush",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_MYRTLE_BUSH = registerBlock("babylon_myrtle_bush",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_TAMARISK_BUSH = registerBlock("babylon_tamarisk_bush",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_FAN_PALM = registerBlock("babylon_fan_palm",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_SWORD_FERN = registerBlock("babylon_sword_fern",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_MAIDENHAIR_FERN = registerBlock("babylon_maidenhair_fern",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_DRACAENA = registerBlock("babylon_dracaena",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_RED_DRACAENA = registerBlock("babylon_red_dracaena",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_ALOE = registerBlock("babylon_aloe",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_TARO = registerBlock("babylon_taro",
+                        new PlantBlock(FabricBlockSettings.copyOf(Blocks.FERN)));
+        public static Block BABYLON_REEDS = registerBlock("babylon_reeds",
+                        new TallPlantBlock(FabricBlockSettings.copyOf(Blocks.LARGE_FERN)));
+        public static Block BABYLON_HOLLYHOCK = registerBlock("babylon_hollyhock",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.ROSE_BUSH)));
+        public static Block BABYLON_OLEANDER = registerBlock("babylon_oleander",
+                        new TallFlowerBlock(FabricBlockSettings.copyOf(Blocks.ROSE_BUSH)));
+        public static Block BABYLON_BANANA_PLANT = registerBlock("babylon_banana_plant",
+                        new TallPlantBlock(FabricBlockSettings.copyOf(Blocks.LARGE_FERN)));
+        public static Block BABYLON_YOUNG_DATE_PALM = registerBlock("babylon_young_date_palm",
+                        new TallPlantBlock(FabricBlockSettings.copyOf(Blocks.LARGE_FERN)));
+        public static Block BABYLON_IVY = registerBlock("babylon_ivy",
+                        new ModVineBlock(FabricBlockSettings.copyOf(Blocks.VINE), false));
+        public static Block BABYLON_GRAPEVINE = registerBlock("babylon_grapevine",
+                        new ModVineBlock(FabricBlockSettings.copyOf(Blocks.VINE), false));
+        public static Block BABYLON_HANGING_VINES = registerBlock("babylon_hanging_vines",
+                        new ModVineBlock(FabricBlockSettings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly()
+                                        .nonOpaque().burnable().sounds(BlockSoundGroup.VINE)
+                                        .pistonBehavior(PistonBehavior.DESTROY), true));
+        public static Block BABYLON_HANGING_JASMINE = registerBlock("babylon_hanging_jasmine",
+                        new ModVineBlock(FabricBlockSettings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly()
+                                        .nonOpaque().burnable().sounds(BlockSoundGroup.VINE)
+                                        .pistonBehavior(PistonBehavior.DESTROY), true));
+
         // Potted versions. Putting one of the flowers above into a vanilla flower pot gives these;
         // like the vanilla potted flowers they have no item of their own.
         public static Block BABYLON_POTTED_DANDELION = registerBlockWithoutItem("babylon_potted_dandelion",
@@ -1442,6 +1506,13 @@ public class ModBlocks {
         }
 
         private static Block registerBlockWithoutItem(String name, Block block) {
+                return Registry.register(Registries.BLOCK, new Identifier(BabylonMod.MOD_ID, name), block);
+        }
+
+        /** For plants that float: the item places the block on top of water, like a lily pad. */
+        private static Block registerWaterPlant(String name, Block block) {
+                Registry.register(Registries.ITEM, new Identifier(BabylonMod.MOD_ID, name),
+                                new PlaceableOnWaterItem(block, new FabricItemSettings()));
                 return Registry.register(Registries.BLOCK, new Identifier(BabylonMod.MOD_ID, name), block);
         }
 

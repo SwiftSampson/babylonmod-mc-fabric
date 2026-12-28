@@ -149,10 +149,6 @@ public class ModItemGroup {
                         entries.add(ModBlocks.ISHTAR_GATE_DRAGON_GOLD_RIGHT);
                         entries.add(ModBlocks.ISHTAR_GATE_DRAGON_WHITE_RIGHT);
 
-                        entries.add(ModBlocks.PALM_SAPLING_XSMALL);
-                        entries.add(ModBlocks.PALM_SAPLING_SMALL);
-                        entries.add(ModBlocks.PALM_SAPLING);
-                        entries.add(ModBlocks.PALM_SAPLING_LARGE);
                         // entries.add(ModBlocks.DRIFTWOOD_SAPLING);
                         entries.add(ModBlocks.OAK_LOG_TWO);
                         entries.add(ModBlocks.OAK_LOG_FULL);
@@ -184,11 +180,6 @@ public class ModItemGroup {
                         entries.add(ModBlocks.CYAN_LEFT);
                         entries.add(ModBlocks.CYAN_RIGHT);
 
-                        entries.add(ModBlocks.CYPRESS_POT);
-                        entries.add(ModBlocks.CYPRESS_POT_SMALL);
-                        entries.add(ModBlocks.CYPRESS_SMALL);
-                        entries.add(ModBlocks.CYPRESS);
-                        entries.add(ModBlocks.CYPRESS_LARGE);
                         entries.add(ModBlocks.MUD);
                         entries.add(ModBlocks.MUD_ONE);
                         entries.add(ModBlocks.MUD_TWO);
@@ -370,29 +361,6 @@ public class ModItemGroup {
 
                         entries.add(ModBlocks.GRASS_BLOCK);
                         entries.add(ModBlocks.GRASS_ONE);
-                        entries.add(ModBlocks.BABYLON_SHORT_GRASS);
-                        entries.add(ModBlocks.BABYLON_FERN);
-                        entries.add(ModBlocks.BABYLON_LARGE_FERN);
-                        entries.add(ModBlocks.BABYLON_DANDELION);
-                        entries.add(ModBlocks.BABYLON_POPPY);
-                        entries.add(ModBlocks.BABYLON_BLUE_ORCHID);
-                        entries.add(ModBlocks.BABYLON_ALLIUM);
-                        entries.add(ModBlocks.BABYLON_AZURE_BLUET);
-                        entries.add(ModBlocks.BABYLON_RED_TULIP);
-                        entries.add(ModBlocks.BABYLON_ORANGE_TULIP);
-                        entries.add(ModBlocks.BABYLON_WHITE_TULIP);
-                        entries.add(ModBlocks.BABYLON_PINK_TULIP);
-                        entries.add(ModBlocks.BABYLON_OXEYE_DAISY);
-                        entries.add(ModBlocks.BABYLON_CORNFLOWER);
-                        entries.add(ModBlocks.BABYLON_LILY_OF_THE_VALLEY);
-                        entries.add(ModBlocks.BABYLON_WITHER_ROSE);
-                        entries.add(ModBlocks.BABYLON_TORCHFLOWER);
-                        entries.add(ModBlocks.BABYLON_SUNFLOWER);
-                        entries.add(ModBlocks.BABYLON_LILAC);
-                        entries.add(ModBlocks.BABYLON_ROSE_BUSH);
-                        entries.add(ModBlocks.BABYLON_PEONY);
-                        entries.add(ModBlocks.BABYLON_PITCHER_PLANT);
-                        entries.add(ModBlocks.BABYLON_PINK_PETALS);
                         entries.add(ModBlocks.BABYLON_HAY_BALE);
                         entries.add(ModBlocks.BABYLON_BIRCH_FENCE);
                         entries.add(ModBlocks.GRASS_TWO);
@@ -423,9 +391,6 @@ public class ModItemGroup {
                         entries.add(ModBlocks.BAKED_BRICK_WALL);
                         entries.add(ModBlocks.BAKED_BRICK_SLAB);
                         entries.add(ModBlocks.BAKED_BRICK_STAIRS);
-                        entries.add(ModBlocks.FOLIAGE_LIGHT);
-                        entries.add(ModBlocks.FOLIAGE_DARK);
-                        entries.add(ModBlocks.FOLIAGE_FLOWERS);
 
 
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST);
@@ -508,6 +473,95 @@ public class ModItemGroup {
                         entries.add(ModBlocks.GLAZED_LION_LARGE_RIGHT);
                         entries.add(ModBlocks.GLAZED_LION_LEFT);
                         entries.add(ModBlocks.GLAZED_LION_RIGHT);
+                    }).build());
+
+    // Ordered like vanilla's Natural Blocks tab: trunks, leaves, saplings, ground plants, flowers, tall plants, vines, water plants.
+    public static final ItemGroup PLANTS_TAB = Registry.register(Registries.ITEM_GROUP,
+            new Identifier(BabylonMod.MOD_ID, "plants"),
+            FabricItemGroup.builder().displayName(Text.translatable("Plants"))
+                    .icon(() -> new ItemStack(ModBlocks.BABYLON_IRIS))
+                    .entries((displayContext, entries) -> {
+                        // Trunks
+                        entries.add(ModBlocks.OAK_LOG_TWO);
+                        entries.add(ModBlocks.OAK_LOG_FULL);
+
+                        // Leaves
+                        entries.add(ModBlocks.FOLIAGE_LIGHT);
+                        entries.add(ModBlocks.FOLIAGE_DARK);
+                        entries.add(ModBlocks.FOLIAGE_FLOWERS);
+
+                        // Saplings and young trees
+                        entries.add(ModBlocks.PALM_SAPLING_XSMALL);
+                        entries.add(ModBlocks.PALM_SAPLING_SMALL);
+                        entries.add(ModBlocks.PALM_SAPLING);
+                        entries.add(ModBlocks.PALM_SAPLING_LARGE);
+                        entries.add(ModBlocks.CYPRESS_SMALL);
+                        entries.add(ModBlocks.CYPRESS);
+                        entries.add(ModBlocks.CYPRESS_LARGE);
+                        entries.add(ModBlocks.CYPRESS_POT_SMALL);
+                        entries.add(ModBlocks.CYPRESS_POT);
+
+                        // Grass, ferns and bushes
+                        entries.add(ModBlocks.BABYLON_SHORT_GRASS);
+                        entries.add(ModBlocks.BABYLON_FERN);
+                        entries.add(ModBlocks.BABYLON_SWORD_FERN);
+                        entries.add(ModBlocks.BABYLON_MAIDENHAIR_FERN);
+                        entries.add(ModBlocks.BABYLON_BOXWOOD_BUSH);
+                        entries.add(ModBlocks.BABYLON_MYRTLE_BUSH);
+                        entries.add(ModBlocks.BABYLON_TAMARISK_BUSH);
+                        entries.add(ModBlocks.BABYLON_FAN_PALM);
+                        entries.add(ModBlocks.BABYLON_DRACAENA);
+                        entries.add(ModBlocks.BABYLON_RED_DRACAENA);
+                        entries.add(ModBlocks.BABYLON_ALOE);
+                        entries.add(ModBlocks.BABYLON_TARO);
+
+                        // Small flowers
+                        entries.add(ModBlocks.BABYLON_DANDELION);
+                        entries.add(ModBlocks.BABYLON_POPPY);
+                        entries.add(ModBlocks.BABYLON_BLUE_ORCHID);
+                        entries.add(ModBlocks.BABYLON_ALLIUM);
+                        entries.add(ModBlocks.BABYLON_AZURE_BLUET);
+                        entries.add(ModBlocks.BABYLON_RED_TULIP);
+                        entries.add(ModBlocks.BABYLON_ORANGE_TULIP);
+                        entries.add(ModBlocks.BABYLON_WHITE_TULIP);
+                        entries.add(ModBlocks.BABYLON_PINK_TULIP);
+                        entries.add(ModBlocks.BABYLON_OXEYE_DAISY);
+                        entries.add(ModBlocks.BABYLON_CORNFLOWER);
+                        entries.add(ModBlocks.BABYLON_LILY_OF_THE_VALLEY);
+                        entries.add(ModBlocks.BABYLON_WITHER_ROSE);
+                        entries.add(ModBlocks.BABYLON_TORCHFLOWER);
+                        entries.add(ModBlocks.BABYLON_IRIS);
+                        entries.add(ModBlocks.BABYLON_CROCUS);
+                        entries.add(ModBlocks.BABYLON_MADONNA_LILY);
+                        entries.add(ModBlocks.BABYLON_NARCISSUS);
+                        entries.add(ModBlocks.BABYLON_FLAX);
+                        entries.add(ModBlocks.BABYLON_CALENDULA);
+                        entries.add(ModBlocks.BABYLON_PINK_PETALS);
+
+                        // Tall plants and flowers
+                        entries.add(ModBlocks.BABYLON_LARGE_FERN);
+                        entries.add(ModBlocks.BABYLON_SUNFLOWER);
+                        entries.add(ModBlocks.BABYLON_LILAC);
+                        entries.add(ModBlocks.BABYLON_ROSE_BUSH);
+                        entries.add(ModBlocks.BABYLON_PEONY);
+                        entries.add(ModBlocks.BABYLON_PITCHER_PLANT);
+                        entries.add(ModBlocks.BABYLON_HOLLYHOCK);
+                        entries.add(ModBlocks.BABYLON_OLEANDER);
+                        entries.add(ModBlocks.BABYLON_REEDS);
+                        entries.add(ModBlocks.BABYLON_BANANA_PLANT);
+                        entries.add(ModBlocks.BABYLON_YOUNG_DATE_PALM);
+
+                        // Vines
+                        entries.add(ModBlocks.BABYLON_IVY);
+                        entries.add(ModBlocks.BABYLON_GRAPEVINE);
+                        entries.add(ModBlocks.BABYLON_HANGING_VINES);
+                        entries.add(ModBlocks.BABYLON_HANGING_JASMINE);
+
+                        // Water plants
+                        entries.add(ModBlocks.BABYLON_LOTUS);
+
+                        // Seeds
+                        entries.add(ModItems.BABYLON_WHEAT_SEEDS);
                     }).build());
 
     public static void registerItemGroups() {
