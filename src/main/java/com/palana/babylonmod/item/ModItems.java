@@ -39,6 +39,12 @@ public class ModItems {
     public static final Item TERRAIN_BRUSH = registerItem("terrain_brush",
             new TerrainBrushItem(new FabricItemSettings().maxCount(1)));
 
+    public static final Item FOLIAGE_BRUSH = registerItem("foliage_brush",
+            new FoliageBrushItem(new FabricItemSettings().maxCount(1)));
+
+    public static final Item DOCK_WAND = registerItem("dock_wand",
+            new DockWandItem(new FabricItemSettings().maxCount(1)));
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(BabylonMod.MOD_ID, name), item);
     }

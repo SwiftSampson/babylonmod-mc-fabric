@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "babylonmod:block/sandstone_mid_dark4",
+    "up": "babylonmod:block/baked_bricks_top_fade_mud_top2",
+    "down": "babylonmod:block/throne_room/reed_matting2",
+    "north": "babylonmod:block/sandstone_mid_dark4",
+    "east": "babylonmod:block/sandstone_mid_dark4",
+    "west": "babylonmod:block/sandstone_mid_dark4",
+    "south": "babylonmod:block/lime_gypsum_plaster_top_fade2"
+  }
+}

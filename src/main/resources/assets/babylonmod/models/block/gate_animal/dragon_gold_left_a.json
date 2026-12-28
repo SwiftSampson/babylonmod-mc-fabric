@@ -1,0 +1,4 @@
+{
+  "parent": "babylonmod:block/gate_animal/half",
+  "textures": { "face": "babylonmod:block/gate_animal/dragon_gold_left_a" }
+}

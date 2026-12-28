@@ -1,0 +1,123 @@
+{
+  "variants": {
+    "axis=x,part=1": {
+      "model": "babylonmod:block/plaster_arch/sandstone_1"
+    },
+    "axis=z,part=1": {
+      "model": "babylonmod:block/plaster_arch/sandstone_1",
+      "y": 90
+    },
+    "axis=x,part=2": {
+      "model": "babylonmod:block/plaster_arch/sandstone_2"
+    },
+    "axis=z,part=2": {
+      "model": "babylonmod:block/plaster_arch/sandstone_2",
+      "y": 90
+    },
+    "axis=x,part=3": {
+      "model": "babylonmod:block/plaster_arch/sandstone_3"
+    },
+    "axis=z,part=3": {
+      "model": "babylonmod:block/plaster_arch/sandstone_3",
+      "y": 90
+    },
+    "axis=x,part=4": {
+      "model": "babylonmod:block/plaster_arch/sandstone_4"
+    },
+    "axis=z,part=4": {
+      "model": "babylonmod:block/plaster_arch/sandstone_4",
+      "y": 90
+    },
+    "axis=x,part=5": {
+      "model": "babylonmod:block/plaster_arch/sandstone_5"
+    },
+    "axis=z,part=5": {
+      "model": "babylonmod:block/plaster_arch/sandstone_5",
+      "y": 90
+    },
+    "axis=x,part=6": {
+      "model": "babylonmod:block/plaster_arch/sandstone_6"
+    },
+    "axis=z,part=6": {
+      "model": "babylonmod:block/plaster_arch/sandstone_6",
+      "y": 90
+    },
+    "axis=x,part=7": {
+      "model": "babylonmod:block/plaster_arch/sandstone_7"
+    },
+    "axis=z,part=7": {
+      "model": "babylonmod:block/plaster_arch/sandstone_7",
+      "y": 90
+    },
+    "axis=x,part=8": {
+      "model": "babylonmod:block/plaster_arch/sandstone_8"
+    },
+    "axis=z,part=8": {
+      "model": "babylonmod:block/plaster_arch/sandstone_8",
+      "y": 90
+    },
+    "axis=x,part=9": {
+      "model": "babylonmod:block/plaster_arch/sandstone_9"
+    },
+    "axis=z,part=9": {
+      "model": "babylonmod:block/plaster_arch/sandstone_9",
+      "y": 90
+    },
+    "axis=x,part=10": {
+      "model": "babylonmod:block/plaster_arch/sandstone_10"
+    },
+    "axis=z,part=10": {
+      "model": "babylonmod:block/plaster_arch/sandstone_10",
+      "y": 90
+    },
+    "axis=x,part=11": {
+      "model": "babylonmod:block/plaster_arch/sandstone_11"
+    },
+    "axis=z,part=11": {
+      "model": "babylonmod:block/plaster_arch/sandstone_11",
+      "y": 90
+    },
+    "axis=x,part=12": {
+      "model": "babylonmod:block/plaster_arch/sandstone_12"
+    },
+    "axis=z,part=12": {
+      "model": "babylonmod:block/plaster_arch/sandstone_12",
+      "y": 90
+    },
+    "axis=x,part=13": {
+      "model": "babylonmod:block/plaster_arch/sandstone_13"
+    },
+    "axis=z,part=13": {
+      "model": "babylonmod:block/plaster_arch/sandstone_13",
+      "y": 90
+    },
+    "axis=x,part=14": {
+      "model": "babylonmod:block/plaster_arch/sandstone_14"
+    },
+    "axis=z,part=14": {
+      "model": "babylonmod:block/plaster_arch/sandstone_14",
+      "y": 90
+    },
+    "axis=x,part=15": {
+      "model": "babylonmod:block/plaster_arch/sandstone_15"
+    },
+    "axis=z,part=15": {
+      "model": "babylonmod:block/plaster_arch/sandstone_15",
+      "y": 90
+    },
+    "axis=x,part=16": {
+      "model": "babylonmod:block/plaster_arch/sandstone_16"
+    },
+    "axis=z,part=16": {
+      "model": "babylonmod:block/plaster_arch/sandstone_16",
+      "y": 90
+    },
+    "axis=x,part=17": {
+      "model": "babylonmod:block/plaster_arch/sandstone_17"
+    },
+    "axis=z,part=17": {
+      "model": "babylonmod:block/plaster_arch/sandstone_17",
+      "y": 90
+    }
+  }
+}

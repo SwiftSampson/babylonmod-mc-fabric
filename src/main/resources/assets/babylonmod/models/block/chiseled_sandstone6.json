@@ -1,8 +1,9 @@
-﻿{
-    "__comment": "JimStoneCraft - 2020",
-    "parent": "minecraft:block/cube_column",
-    "textures": {
-        "end": "babylonmod:block/chiseled_sandstone_top",
-        "side": "babylonmod:block/chiseled_sandstone6"
-    }
+{
+  "__comment": "JimStoneCraft - 2020",
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "babylonmod:block/chiseled_sandstone_top",
+    "bottom": "babylonmod:block/throne_room/reed_matting2",
+    "side": "babylonmod:block/chiseled_sandstone6"
+  }
 }

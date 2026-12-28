@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "babylonmod:block/lime_gypsum_plaster3",
+    "side": "babylonmod:block/throne_room/frieze3"
+  }
+}

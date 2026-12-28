@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "babylonmod:block/baked_bricks_bottom_fade1",
+    "up": "babylonmod:block/baked_bricks_bottom_fade_top1",
+    "down": "babylonmod:block/baked_bricks_bottom_fade_top1",
+    "north": "babylonmod:block/baked_bricks_bottom_fade1",
+    "east": "babylonmod:block/baked_bricks_bottom_fade1",
+    "west": "babylonmod:block/baked_bricks_bottom_fade1",
+    "south": "babylonmod:block/lime_gypsum_plaster_bottom_fade1"
+  }
+}

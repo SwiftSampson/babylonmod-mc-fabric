@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "babylonmod:block/lapis_brick_match_sandstone", "side": "babylonmod:block/lapis_brick_match_sandstone" },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#face", "cullface": "north" },
+        "south": { "uv": [16, 0, 0, 16], "texture": "#face", "cullface": "south" },
+        "east": { "texture": "#side", "cullface": "east" },
+        "west": { "texture": "#side", "cullface": "west" },
+        "up": { "texture": "#side", "cullface": "up" },
+        "down": { "texture": "#side", "cullface": "down" }
+      }
+    }
+  ]
+}

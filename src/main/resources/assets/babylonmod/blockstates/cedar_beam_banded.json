@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "babylonmod:block/throne_room/cedar_beam_banded"
+    },
+    "axis=z": {
+      "model": "babylonmod:block/throne_room/cedar_beam_banded_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "babylonmod:block/throne_room/cedar_beam_banded_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

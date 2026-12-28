@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "babylonmod:block/lime_gypsum_plaster_bottom_fade"
+  }
+}

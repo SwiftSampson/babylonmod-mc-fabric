@@ -1,0 +1,242 @@
+{
+  "variants": {
+    "axis=x,back=false,part=1": {
+      "model": "babylonmod:block/plaster_arch/lined_a_1"
+    },
+    "axis=z,back=false,part=1": {
+      "model": "babylonmod:block/plaster_arch/lined_a_1",
+      "y": 90
+    },
+    "axis=x,back=true,part=1": {
+      "model": "babylonmod:block/plaster_arch/lined_b_1"
+    },
+    "axis=z,back=true,part=1": {
+      "model": "babylonmod:block/plaster_arch/lined_b_1",
+      "y": 90
+    },
+    "axis=x,back=false,part=2": {
+      "model": "babylonmod:block/plaster_arch/lined_a_2"
+    },
+    "axis=z,back=false,part=2": {
+      "model": "babylonmod:block/plaster_arch/lined_a_2",
+      "y": 90
+    },
+    "axis=x,back=true,part=2": {
+      "model": "babylonmod:block/plaster_arch/lined_b_2"
+    },
+    "axis=z,back=true,part=2": {
+      "model": "babylonmod:block/plaster_arch/lined_b_2",
+      "y": 90
+    },
+    "axis=x,back=false,part=3": {
+      "model": "babylonmod:block/plaster_arch/lined_a_3"
+    },
+    "axis=z,back=false,part=3": {
+      "model": "babylonmod:block/plaster_arch/lined_a_3",
+      "y": 90
+    },
+    "axis=x,back=true,part=3": {
+      "model": "babylonmod:block/plaster_arch/lined_b_3"
+    },
+    "axis=z,back=true,part=3": {
+      "model": "babylonmod:block/plaster_arch/lined_b_3",
+      "y": 90
+    },
+    "axis=x,back=false,part=4": {
+      "model": "babylonmod:block/plaster_arch/lined_a_4"
+    },
+    "axis=z,back=false,part=4": {
+      "model": "babylonmod:block/plaster_arch/lined_a_4",
+      "y": 90
+    },
+    "axis=x,back=true,part=4": {
+      "model": "babylonmod:block/plaster_arch/lined_b_4"
+    },
+    "axis=z,back=true,part=4": {
+      "model": "babylonmod:block/plaster_arch/lined_b_4",
+      "y": 90
+    },
+    "axis=x,back=false,part=5": {
+      "model": "babylonmod:block/plaster_arch/lined_a_5"
+    },
+    "axis=z,back=false,part=5": {
+      "model": "babylonmod:block/plaster_arch/lined_a_5",
+      "y": 90
+    },
+    "axis=x,back=true,part=5": {
+      "model": "babylonmod:block/plaster_arch/lined_b_5"
+    },
+    "axis=z,back=true,part=5": {
+      "model": "babylonmod:block/plaster_arch/lined_b_5",
+      "y": 90
+    },
+    "axis=x,back=false,part=6": {
+      "model": "babylonmod:block/plaster_arch/lined_a_6"
+    },
+    "axis=z,back=false,part=6": {
+      "model": "babylonmod:block/plaster_arch/lined_a_6",
+      "y": 90
+    },
+    "axis=x,back=true,part=6": {
+      "model": "babylonmod:block/plaster_arch/lined_b_6"
+    },
+    "axis=z,back=true,part=6": {
+      "model": "babylonmod:block/plaster_arch/lined_b_6",
+      "y": 90
+    },
+    "axis=x,back=false,part=7": {
+      "model": "babylonmod:block/plaster_arch/lined_a_7"
+    },
+    "axis=z,back=false,part=7": {
+      "model": "babylonmod:block/plaster_arch/lined_a_7",
+      "y": 90
+    },
+    "axis=x,back=true,part=7": {
+      "model": "babylonmod:block/plaster_arch/lined_b_7"
+    },
+    "axis=z,back=true,part=7": {
+      "model": "babylonmod:block/plaster_arch/lined_b_7",
+      "y": 90
+    },
+    "axis=x,back=false,part=8": {
+      "model": "babylonmod:block/plaster_arch/lined_a_8"
+    },
+    "axis=z,back=false,part=8": {
+      "model": "babylonmod:block/plaster_arch/lined_a_8",
+      "y": 90
+    },
+    "axis=x,back=true,part=8": {
+      "model": "babylonmod:block/plaster_arch/lined_b_8"
+    },
+    "axis=z,back=true,part=8": {
+      "model": "babylonmod:block/plaster_arch/lined_b_8",
+      "y": 90
+    },
+    "axis=x,back=false,part=9": {
+      "model": "babylonmod:block/plaster_arch/lined_a_9"
+    },
+    "axis=z,back=false,part=9": {
+      "model": "babylonmod:block/plaster_arch/lined_a_9",
+      "y": 90
+    },
+    "axis=x,back=true,part=9": {
+      "model": "babylonmod:block/plaster_arch/lined_b_9"
+    },
+    "axis=z,back=true,part=9": {
+      "model": "babylonmod:block/plaster_arch/lined_b_9",
+      "y": 90
+    },
+    "axis=x,back=false,part=10": {
+      "model": "babylonmod:block/plaster_arch/lined_a_10"
+    },
+    "axis=z,back=false,part=10": {
+      "model": "babylonmod:block/plaster_arch/lined_a_10",
+      "y": 90
+    },
+    "axis=x,back=true,part=10": {
+      "model": "babylonmod:block/plaster_arch/lined_b_10"
+    },
+    "axis=z,back=true,part=10": {
+      "model": "babylonmod:block/plaster_arch/lined_b_10",
+      "y": 90
+    },
+    "axis=x,back=false,part=11": {
+      "model": "babylonmod:block/plaster_arch/lined_a_11"
+    },
+    "axis=z,back=false,part=11": {
+      "model": "babylonmod:block/plaster_arch/lined_a_11",
+      "y": 90
+    },
+    "axis=x,back=true,part=11": {
+      "model": "babylonmod:block/plaster_arch/lined_b_11"
+    },
+    "axis=z,back=true,part=11": {
+      "model": "babylonmod:block/plaster_arch/lined_b_11",
+      "y": 90
+    },
+    "axis=x,back=false,part=12": {
+      "model": "babylonmod:block/plaster_arch/lined_a_12"
+    },
+    "axis=z,back=false,part=12": {
+      "model": "babylonmod:block/plaster_arch/lined_a_12",
+      "y": 90
+    },
+    "axis=x,back=true,part=12": {
+      "model": "babylonmod:block/plaster_arch/lined_b_12"
+    },
+    "axis=z,back=true,part=12": {
+      "model": "babylonmod:block/plaster_arch/lined_b_12",
+      "y": 90
+    },
+    "axis=x,back=false,part=13": {
+      "model": "babylonmod:block/plaster_arch/lined_a_13"
+    },
+    "axis=z,back=false,part=13": {
+      "model": "babylonmod:block/plaster_arch/lined_a_13",
+      "y": 90
+    },
+    "axis=x,back=true,part=13": {
+      "model": "babylonmod:block/plaster_arch/lined_b_13"
+    },
+    "axis=z,back=true,part=13": {
+      "model": "babylonmod:block/plaster_arch/lined_b_13",
+      "y": 90
+    },
+    "axis=x,back=false,part=14": {
+      "model": "babylonmod:block/plaster_arch/lined_a_14"
+    },
+    "axis=z,back=false,part=14": {
+      "model": "babylonmod:block/plaster_arch/lined_a_14",
+      "y": 90
+    },
+    "axis=x,back=true,part=14": {
+      "model": "babylonmod:block/plaster_arch/lined_b_14"
+    },
+    "axis=z,back=true,part=14": {
+      "model": "babylonmod:block/plaster_arch/lined_b_14",
+      "y": 90
+    },
+    "axis=x,back=false,part=15": {
+      "model": "babylonmod:block/plaster_arch/lined_a_15"
+    },
+    "axis=z,back=false,part=15": {
+      "model": "babylonmod:block/plaster_arch/lined_a_15",
+      "y": 90
+    },
+    "axis=x,back=true,part=15": {
+      "model": "babylonmod:block/plaster_arch/lined_b_15"
+    },
+    "axis=z,back=true,part=15": {
+      "model": "babylonmod:block/plaster_arch/lined_b_15",
+      "y": 90
+    },
+    "axis=x,back=false,part=16": {
+      "model": "babylonmod:block/plaster_arch/lined_a_16"
+    },
+    "axis=z,back=false,part=16": {
+      "model": "babylonmod:block/plaster_arch/lined_a_16",
+      "y": 90
+    },
+    "axis=x,back=true,part=16": {
+      "model": "babylonmod:block/plaster_arch/lined_b_16"
+    },
+    "axis=z,back=true,part=16": {
+      "model": "babylonmod:block/plaster_arch/lined_b_16",
+      "y": 90
+    },
+    "axis=x,back=false,part=17": {
+      "model": "babylonmod:block/plaster_arch/lined_a_17"
+    },
+    "axis=z,back=false,part=17": {
+      "model": "babylonmod:block/plaster_arch/lined_a_17",
+      "y": 90
+    },
+    "axis=x,back=true,part=17": {
+      "model": "babylonmod:block/plaster_arch/lined_b_17"
+    },
+    "axis=z,back=true,part=17": {
+      "model": "babylonmod:block/plaster_arch/lined_b_17",
+      "y": 90
+    }
+  }
+}

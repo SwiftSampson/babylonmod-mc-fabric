@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/breccia_bright_top2",
+  "model": "babylonmod:models/block/slope/breccia_bright_slope_inner02.obj",
+  "textures": {
+    "particle": "babylonmod:block/breccia_bright_top2"
+  }
+}

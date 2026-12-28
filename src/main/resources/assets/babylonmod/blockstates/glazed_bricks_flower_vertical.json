@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "": [
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical", "weight": 40 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical1", "weight": 5 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical2", "weight": 5 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical3", "weight": 10 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical4", "weight": 10 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical5", "weight": 5 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical6", "weight": 10 },
+      { "model": "babylonmod:block/walls/glazed_bricks_flower_vertical7", "weight": 15 }
+    ]
+  }
+}

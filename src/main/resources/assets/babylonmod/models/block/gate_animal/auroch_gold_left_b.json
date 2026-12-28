@@ -1,0 +1,4 @@
+{
+  "parent": "babylonmod:block/gate_animal/half",
+  "textures": { "face": "babylonmod:block/gate_animal/auroch_gold_left_b" }
+}

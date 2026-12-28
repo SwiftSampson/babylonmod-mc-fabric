@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "babylonmod:block/throne_room/cedar_beam_end",
+    "side": "babylonmod:block/throne_room/cedar_beam_banded"
+  }
+}

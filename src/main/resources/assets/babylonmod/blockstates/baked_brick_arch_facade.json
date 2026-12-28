@@ -1,0 +1,2093 @@
+{
+  "variants": {
+    "facing=north,part=0": {
+      "model": "babylonmod:block/plaster_facade/arch_loose"
+    },
+    "facing=east,part=0": {
+      "model": "babylonmod:block/plaster_facade/arch_loose",
+      "y": 90
+    },
+    "facing=south,part=0": {
+      "model": "babylonmod:block/plaster_facade/arch_loose",
+      "y": 180
+    },
+    "facing=west,part=0": {
+      "model": "babylonmod:block/plaster_facade/arch_loose",
+      "y": 270
+    },
+    "facing=north,part=1": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_1",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=1": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_1",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=1": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_1",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=1": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_1",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_1_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=2": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_2",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=2": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_2",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=2": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_2",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=2": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_2",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_2_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=3": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_3",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=3": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_3",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=3": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_3",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=3": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_3",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_3_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=4": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_4",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=4": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_4",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=4": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_4",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=4": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_4",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_4_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=5": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_5",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=5": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_5",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=5": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_5",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=5": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_5",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_5_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=6": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_6",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=6": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_6",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=6": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_6",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=6": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_6",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_6_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=7": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_7",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=7": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_7",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=7": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_7",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=7": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_7",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_7_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=8": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_8",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=8": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_8",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=8": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_8",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=8": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_8",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_8_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=9": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_9",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=9": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_9",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=9": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_9",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=9": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_9",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_9_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=10": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_10",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=10": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_10",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=10": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_10",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=10": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_10",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_10_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=11": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_11",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=11": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_11",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=11": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_11",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=11": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_11",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_11_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=12": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_12",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=12": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_12",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=12": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_12",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=12": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_12",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_12_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=13": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_13",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=13": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_13",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=13": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_13",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=13": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_13",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_13_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=14": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_14",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=14": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_14",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=14": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_14",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=14": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_14",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_14_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=15": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_15",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=15": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_15",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=15": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_15",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=15": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_15",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_15_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=16": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_16",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=16": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_16",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=16": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_16",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=16": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_16",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_16_5",
+        "weight": 10,
+        "y": 270
+      }
+    ],
+    "facing=north,part=17": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_17",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_5",
+        "weight": 10
+      }
+    ],
+    "facing=east,part=17": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_17",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south,part=17": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_17",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west,part=17": [
+      {
+        "model": "babylonmod:block/brick_facade/arch_17",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/brick_facade/arch_17_5",
+        "weight": 10,
+        "y": 270
+      }
+    ]
+  }
+}

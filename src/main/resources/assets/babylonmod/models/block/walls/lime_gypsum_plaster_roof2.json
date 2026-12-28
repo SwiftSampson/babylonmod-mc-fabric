@@ -1,11 +1,9 @@
 {
-	"credit": "Made with Blockbench",
-
-
-"parent": "minecraft:block/cube_bottom_top",
-"textures": {
-	"bottom": "babylonmod:block/mud_roof2",
-	"top": "babylonmod:block/mud_roof2",
-	"side": "babylonmod:block/lime_gypsum_plaster_top_fade2"
-}
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "babylonmod:block/throne_room/reed_matting2",
+    "top": "babylonmod:block/mud_roof2",
+    "side": "babylonmod:block/lime_gypsum_plaster_top_fade2"
+  }
 }

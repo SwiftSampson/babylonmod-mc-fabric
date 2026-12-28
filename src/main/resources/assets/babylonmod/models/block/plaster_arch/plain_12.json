@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/lime_gypsum_plaster",
+  "model": "babylonmod:models/block/plaster_arch/plain_12.obj",
+  "textures": {
+    "particle": "babylonmod:block/lime_gypsum_plaster"
+  }
+}

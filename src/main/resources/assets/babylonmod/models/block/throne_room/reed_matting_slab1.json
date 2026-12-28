@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "babylonmod:block/throne_room/reed_matting1",
+    "top": "babylonmod:block/throne_room/reed_matting1",
+    "side": "babylonmod:block/throne_room/reed_matting1"
+  }
+}

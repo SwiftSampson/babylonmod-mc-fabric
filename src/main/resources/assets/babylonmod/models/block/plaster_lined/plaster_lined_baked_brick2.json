@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "babylonmod:block/sandstone2",
+    "up": "babylonmod:block/sandstone_top2",
+    "down": "babylonmod:block/sandstone_bottom2",
+    "north": "babylonmod:block/sandstone2",
+    "east": "babylonmod:block/sandstone2",
+    "west": "babylonmod:block/sandstone2",
+    "south": "babylonmod:block/lime_gypsum_plaster2"
+  }
+}

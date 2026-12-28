@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/sandstone",
+  "model": "babylonmod:models/block/plaster_arch/lined_b_7.obj",
+  "textures": {
+    "particle": "babylonmod:block/sandstone"
+  }
+}

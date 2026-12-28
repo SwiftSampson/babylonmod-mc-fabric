@@ -1,0 +1,11 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "minecraft:block/campfire_fire",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": false,
+  "model": "babylonmod:models/block/decoration/bronze_cauldron_brazier_flame.obj",
+  "textures": {
+    "particle": "minecraft:block/campfire_fire"
+  }
+}

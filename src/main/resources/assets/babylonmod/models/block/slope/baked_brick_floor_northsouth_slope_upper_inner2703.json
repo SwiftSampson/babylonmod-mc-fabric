@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/baked_brick_floor_northsouth3",
+  "model": "babylonmod:models/block/slope/baked_brick_floor_northsouth_slope_upper_inner2703.obj",
+  "textures": {
+    "particle": "babylonmod:block/baked_brick_floor_northsouth3"
+  }
+}

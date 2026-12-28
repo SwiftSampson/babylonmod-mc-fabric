@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab_top"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab_top1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab_top2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_slab_top3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "blue=true": {
+      "model": "babylonmod:block/throne_room/palmette_blue"
+    },
+    "blue=false": {
+      "model": "babylonmod:block/throne_room/palmette_white"
+    }
+  }
+}

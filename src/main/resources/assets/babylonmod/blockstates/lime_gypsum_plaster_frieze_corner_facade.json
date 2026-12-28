@@ -1,0 +1,276 @@
+{
+  "variants": {
+    "corner=0,facing=north": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet3"
+      }
+    ],
+    "corner=0,facing=east": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet3",
+        "y": 90
+      }
+    ],
+    "corner=0,facing=south": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet3",
+        "y": 180
+      }
+    ],
+    "corner=0,facing=west": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_0_sheet3",
+        "y": 270
+      }
+    ],
+    "corner=1,facing=north": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet3"
+      }
+    ],
+    "corner=1,facing=east": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet3",
+        "y": 90
+      }
+    ],
+    "corner=1,facing=south": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet3",
+        "y": 180
+      }
+    ],
+    "corner=1,facing=west": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_1_sheet3",
+        "y": 270
+      }
+    ],
+    "corner=2,facing=north": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet3"
+      }
+    ],
+    "corner=2,facing=east": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet3",
+        "y": 90
+      }
+    ],
+    "corner=2,facing=south": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet3",
+        "y": 180
+      }
+    ],
+    "corner=2,facing=west": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_2_sheet3",
+        "y": 270
+      }
+    ],
+    "corner=3,facing=north": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet3"
+      }
+    ],
+    "corner=3,facing=east": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet3",
+        "y": 90
+      }
+    ],
+    "corner=3,facing=south": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet3",
+        "y": 180
+      }
+    ],
+    "corner=3,facing=west": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_corner_3_sheet3",
+        "y": 270
+      }
+    ]
+  }
+}

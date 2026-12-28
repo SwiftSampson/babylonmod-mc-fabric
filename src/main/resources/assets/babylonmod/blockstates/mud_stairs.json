@@ -2,14 +2,18 @@
   "__comment": "JimStoneCraft - 2021",
   "variants": {
     "facing=east,half=bottom,shape=straight": [
-      { "model": "babylonmod:block/walls/mud_stairs" },
+      {
+        "model": "babylonmod:block/walls/mud_stairs"
+      },
       {
         "model": "babylonmod:block/walls/mud_stairs1"
       },
       {
         "model": "babylonmod:block/walls/mud_stairs2"
       },
-      { "model": "babylonmod:block/walls/mud_stairs3" }
+      {
+        "model": "babylonmod:block/walls/mud_stairs3"
+      }
     ],
     "facing=west,half=bottom,shape=straight": [
       {
@@ -399,47 +403,47 @@
     ],
     "facing=east,half=top,shape=straight": [
       {
-        "model": "babylonmod:block/walls/mud_stairs",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs1",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down1",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs2",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down2",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs3",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down3",
         "x": 180,
         "uvlock": true
       }
     ],
     "facing=west,half=top,shape=straight": [
       {
-        "model": "babylonmod:block/walls/mud_stairs",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs1",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down1",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs2",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down2",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs3",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down3",
         "x": 180,
         "y": 180,
         "uvlock": true
@@ -447,25 +451,25 @@
     ],
     "facing=south,half=top,shape=straight": [
       {
-        "model": "babylonmod:block/walls/mud_stairs",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs1",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down1",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs2",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down2",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs3",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down3",
         "x": 180,
         "y": 90,
         "uvlock": true
@@ -473,25 +477,25 @@
     ],
     "facing=north,half=top,shape=straight": [
       {
-        "model": "babylonmod:block/walls/mud_stairs",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs1",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down1",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs2",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down2",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs3",
+        "model": "babylonmod:block/walls/mud_stairs_upside_down3",
         "x": 180,
         "y": 270,
         "uvlock": true
@@ -499,25 +503,25 @@
     ],
     "facing=east,half=top,shape=outer_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 90,
         "uvlock": true
@@ -525,25 +529,25 @@
     ],
     "facing=west,half=top,shape=outer_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 270,
         "uvlock": true
@@ -551,25 +555,25 @@
     ],
     "facing=south,half=top,shape=outer_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 180,
         "uvlock": true
@@ -577,69 +581,69 @@
     ],
     "facing=north,half=top,shape=outer_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "uvlock": true
       }
     ],
     "facing=east,half=top,shape=outer_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "uvlock": true
       }
     ],
     "facing=west,half=top,shape=outer_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 180,
         "uvlock": true
@@ -647,25 +651,25 @@
     ],
     "facing=south,half=top,shape=outer_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 90,
         "uvlock": true
@@ -673,25 +677,25 @@
     ],
     "facing=north,half=top,shape=outer_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer1",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down1",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer2",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down2",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_outer3",
+        "model": "babylonmod:block/walls/mud_stairs_outer_upside_down3",
         "x": 180,
         "y": 270,
         "uvlock": true
@@ -699,25 +703,25 @@
     ],
     "facing=east,half=top,shape=inner_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 90,
         "uvlock": true
@@ -725,25 +729,25 @@
     ],
     "facing=west,half=top,shape=inner_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 270,
         "uvlock": true
@@ -751,25 +755,25 @@
     ],
     "facing=south,half=top,shape=inner_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 180,
         "uvlock": true
@@ -777,69 +781,69 @@
     ],
     "facing=north,half=top,shape=inner_right": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "uvlock": true
       }
     ],
     "facing=east,half=top,shape=inner_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "uvlock": true
       }
     ],
     "facing=west,half=top,shape=inner_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 180,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 180,
         "uvlock": true
@@ -847,25 +851,25 @@
     ],
     "facing=south,half=top,shape=inner_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 90,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 90,
         "uvlock": true
@@ -873,25 +877,25 @@
     ],
     "facing=north,half=top,shape=inner_left": [
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner1",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down1",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner2",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down2",
         "x": 180,
         "y": 270,
         "uvlock": true
       },
       {
-        "model": "babylonmod:block/walls/mud_stairs_inner3",
+        "model": "babylonmod:block/walls/mud_stairs_inner_upside_down3",
         "x": 180,
         "y": 270,
         "uvlock": true

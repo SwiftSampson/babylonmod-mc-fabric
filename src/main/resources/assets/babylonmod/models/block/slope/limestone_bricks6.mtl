@@ -1,0 +1,6 @@
+newmtl top
+map_Kd babylonmod:block/stone_bricks6
+newmtl side
+map_Kd babylonmod:block/stone_bricks6
+newmtl bottom
+map_Kd babylonmod:block/stone_bricks6

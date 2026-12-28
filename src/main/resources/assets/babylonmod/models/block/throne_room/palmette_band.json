@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "babylonmod:block/lime_gypsum_plaster",
+    "side": "babylonmod:block/throne_room/palmette_band"
+  }
+}

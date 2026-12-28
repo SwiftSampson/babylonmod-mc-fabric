@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright3"
+      }
+    ]
+  }
+}

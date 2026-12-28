@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/lapis_brick_match_sandstone",
+  "model": "babylonmod:models/block/flower_arch/part_9.obj",
+  "textures": {
+    "particle": "babylonmod:block/lapis_brick_match_sandstone"
+  }
+}

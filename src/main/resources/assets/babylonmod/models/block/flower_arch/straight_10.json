@@ -1,0 +1,4 @@
+{
+  "parent": "babylonmod:block/flower_arch/panel",
+  "textures": { "face": "babylonmod:block/flower_arch/straight_10" }
+}

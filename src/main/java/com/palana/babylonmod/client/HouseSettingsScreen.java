@@ -12,8 +12,11 @@ import com.palana.babylonmod.BabylonMod;
 import com.palana.babylonmod.build.HouseNetworking;
 import com.palana.babylonmod.build.HouseSettings;
 import com.palana.babylonmod.item.DecorWandItem;
+import com.palana.babylonmod.item.DockWandItem;
+import com.palana.babylonmod.item.FoliageBrushItem;
 import com.palana.babylonmod.item.FarmWandItem;
 import com.palana.babylonmod.item.HouseWandItem;
+import com.palana.babylonmod.item.PlotBrushItem;
 import com.palana.babylonmod.item.TerrainBrushItem;
 
 import org.lwjgl.glfw.GLFW;
@@ -61,6 +64,22 @@ public class HouseSettingsScreen extends Screen {
         brushSize = current.brushSize();
     }
 
+    /** The ` key + mouse wheel with the plot brush in hand: its reach. True if the wheel was used up here. */
+    public static boolean scrollSize(double amount) {
+        MinecraftClient client = MinecraftClient.getInstance();
+        if (client.currentScreen != null || client.player == null || !client.player.isCreative()
+                || !(client.player.getMainHandStack().getItem() instanceof PlotBrushItem) || !TerrainBrushScreen.sizeKeyHeld()) {
+            return false;
+        }
+        HouseSettings c = current;
+        current = new HouseSettings(c.baseHeight(), c.windows(), c.doors(), c.mergeArea(), c.sectionSize(), c.courtyardChance(),
+                c.roofedChance(), c.brushSize() + (amount > 0 ? 1 : -1));
+        save();
+        send();
+        client.player.sendMessage(TerrainBrushScreen.sizeBar("Plot brush reach", current.brushSize(), " blocks around", 0, HouseSettings.MAX_BRUSH), true);
+        return true;
+    }
+
     /** How far the plot brush reaches, for drawing it. */
     static int brushSize() {
         return current.brushSize();
@@ -77,6 +96,8 @@ public class HouseSettingsScreen extends Screen {
                     && HouseWandItem.aim(player) == null && useHeldTicks == 0) {
                 MinecraftClient.getInstance().setScreen(stack.getItem() instanceof TerrainBrushItem ? new TerrainBrushScreen()
                         : stack.getItem() instanceof FarmWandItem ? new FarmSettingsScreen()
+                        : stack.getItem() instanceof FoliageBrushItem ? new FoliageBrushScreen()
+                        : stack.getItem() instanceof DockWandItem ? new DockSettingsScreen()
                         : stack.getItem() instanceof DecorWandItem ? new DecorSettingsScreen() : new HouseSettingsScreen());
             }
             return TypedActionResult.pass(stack);

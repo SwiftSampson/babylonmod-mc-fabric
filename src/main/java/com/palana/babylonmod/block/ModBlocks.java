@@ -5,7 +5,25 @@ import com.palana.babylonmod.block.custom.DeckBeamBlock;
 import com.palana.babylonmod.block.custom.DeckPlanksBlock;
 import com.palana.babylonmod.block.custom.DeckSlabBlock;
 import com.palana.babylonmod.block.custom.DirectionalPalmLeaves;
+import com.palana.babylonmod.block.custom.CeilingBlock;
+import com.palana.babylonmod.block.custom.FacadeBlock;
+import com.palana.babylonmod.block.custom.BrazierBlock;
+import com.palana.babylonmod.block.custom.LinedArchBlock;
+import com.palana.babylonmod.block.custom.BrickArchFacadeBlock;
+import com.palana.babylonmod.block.custom.BrazierFlameBlock;
+import com.palana.babylonmod.block.custom.FriezeArchFacadeBlock;
+import com.palana.babylonmod.block.custom.FurnitureBlock;
+import com.palana.babylonmod.block.custom.FriezeCornerBlock;
+import com.palana.babylonmod.block.custom.FriezeCornerFacadeBlock;
+import com.palana.babylonmod.block.custom.PalmetteBlock;
+import com.palana.babylonmod.block.custom.PlasterArchBlock;
+import com.palana.babylonmod.block.custom.FlowerArchBlock;
+import com.palana.babylonmod.block.custom.FlowerArchFacadeBlock;
+import com.palana.babylonmod.block.custom.GateBorderAnimalBlock;
+import com.palana.babylonmod.block.custom.GateBorderLionBlock;
 import com.palana.babylonmod.block.custom.GangplankBlock;
+import com.palana.babylonmod.block.custom.SlopeBlock;
+import com.palana.babylonmod.block.custom.TrunkPoleBlock;
 import com.palana.babylonmod.block.custom.JettyPoleBlock;
 import com.palana.babylonmod.block.custom.MarketAwningBlock;
 import com.palana.babylonmod.block.custom.MarketCanopyBlock;
@@ -136,6 +154,13 @@ public class ModBlocks {
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque()));
 
+        public static Block PLASTER_INSET_WINDOW = registerBlock("plaster_inset_window",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
+        // Plaster on the side that faces whoever places it, baked brick on the other.
+        public static Block DIRECTIONAL_PLASTER_INSET_WINDOW = registerBlock("directional_plaster_inset_window",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
         public static Block SANDSTONE_INSET_WINDOW = registerBlock("sandstone_inset_window",
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE).noCollision().solid().nonOpaque()));
@@ -205,6 +230,62 @@ public class ModBlocks {
                         "sandstone_five_arch_bottom",
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque()));
+
+        // Bronze torches and braziers and a throne, made by tools/statues/gen_furnishings.py. A right
+        // click lights a fire or puts it out.
+        public static Block BRONZE_STANDING_TORCH = registerBlock("bronze_standing_torch",
+                        new BrazierBlock(FabricBlockSettings.copyOf(Blocks.COPPER_BLOCK).nonOpaque(),
+                                        Block.createCuboidShape(4, 0, 4, 12, 32, 12), 0, 1.86, 0.34));
+        public static Block BRONZE_TRIPOD_BRAZIER = registerBlock("bronze_tripod_brazier",
+                        new BrazierBlock(FabricBlockSettings.copyOf(Blocks.COPPER_BLOCK).nonOpaque(),
+                                        Block.createCuboidShape(3, 0, 3, 13, 32, 13), 1, 1.86, 0.46));
+        public static Block BRONZE_CAULDRON_BRAZIER = registerBlock("bronze_cauldron_brazier",
+                        new BrazierBlock(FabricBlockSettings.copyOf(Blocks.COPPER_BLOCK).nonOpaque(),
+                                        Block.createCuboidShape(1, 0, 1, 15, 14, 15), 2, 0.76, 0.70));
+        public static Block BRAZIER_FLAME = registerBlockWithoutItem("brazier_flame",
+                        new BrazierFlameBlock(FabricBlockSettings.create().noCollision().nonOpaque().replaceable()
+                                        .breakInstantly().dropsNothing()));
+        public static Block THRONE = registerBlock("throne",
+                        new FurnitureBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque(), new double[][] {
+                                        { 1, 0, 2, 15, 10, 14.5 }, { 1, 10, 2, 15, 31, 4 },
+                                        { 1, 10, 4, 2.5, 14, 14.5 }, { 13.5, 10, 4, 15, 14, 14.5 } }));
+        public static Block THRONE_FOOTSTOOL = registerBlock("throne_footstool",
+                        new FurnitureBlock(FabricBlockSettings.copyOf(Blocks.OAK_PLANKS).nonOpaque(), new double[][] { { 3, 0, 4.5, 13, 4.5, 11.5 } }));
+
+        // Baked brick outside, plaster on the side that faces whoever places them. Assets come from
+        // tools/arch/gen_plaster_lined.py, and the arch from tools/arch/gen_plaster_arches.py.
+        public static Block PLASTER_LINED_BAKED_BRICK = registerBlock("plaster_lined_baked_brick",
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block PLASTER_LINED_BAKED_BRICKS_BOTTOM_DARK = registerBlock("plaster_lined_baked_bricks_bottom_dark",
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block PLASTER_LINED_BAKED_BRICKS_BOTTOM_FADE = registerBlock("plaster_lined_baked_bricks_bottom_fade",
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block PLASTER_LINED_BAKED_BRICKS_TOP_FADE_MUD_TOP = registerBlock("plaster_lined_baked_bricks_top_fade_mud_top",
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block PLASTER_LINED_BAKED_BRICK_ARCH = registerBlock("plaster_lined_baked_brick_arch",
+                        new LinedArchBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque()));
+
+        // The plaster arch as one block that draws itself, with the underside of the arch in
+        // plaster, sandstone or lapis brick. Models come from tools/arch/gen_plaster_arches.py.
+        public static Block LIME_GYPSUM_PLASTER_ARCH = registerBlock("lime_gypsum_plaster_arch",
+                        new PlasterArchBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque()));
+        public static Block LIME_GYPSUM_PLASTER_ARCH_SANDSTONE = registerBlock("lime_gypsum_plaster_arch_sandstone",
+                        new PlasterArchBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque()));
+        public static Block LIME_GYPSUM_PLASTER_ARCH_LAPIS = registerBlock("lime_gypsum_plaster_arch_lapis",
+                        new PlasterArchBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque()));
+
+        public static Block LAPIS_GATE_BORDER_ANIMAL = registerBlock("lapis_gate_border_animal",
+                        new GateBorderAnimalBlock(FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS)));
+        public static Block LAPIS_GATE_BORDER_LION = registerBlock("lapis_gate_border_lion",
+                        new GateBorderLionBlock(FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS)));
+        public static Block LAPIS_FLOWER_ARCH = registerBlock("lapis_flower_arch",
+                        new FlowerArchBlock(FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque()));
+        public static Block LAPIS_FLOWER_ARCH_FACADE = registerBlock("lapis_flower_arch_facade",
+                        new FlowerArchFacadeBlock(
+                                        FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque().noCollision()));
+        public static Block LAPIS_FLOWER_ARCH_STRAIGHT_FACADE = registerBlock("lapis_flower_arch_straight_facade",
+                        new FlowerArchFacadeBlock(
+                                        FabricBlockSettings.copyOf(Blocks.RED_NETHER_BRICKS).nonOpaque().noCollision()));
 
         public static Block LAPIS_FIVE_ARCH_CENTER = registerBlock(
                         "lapis_five_arch_center",
@@ -444,6 +525,67 @@ public class ModBlocks {
         public static Block LIME_GYPSUM_PLASTER_ROOF = registerBlock("lime_gypsum_plaster_roof",
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+
+        // Plaster facades: thin sheets that put a plaster face on a wall that is already built.
+        // The arch one is laid out and forms like the lapis flower arch facade, and is plaster
+        // everywhere but the opening. Assets come from tools/arch/gen_plaster_facades.py.
+        public static Block LIME_GYPSUM_PLASTER_FACADE = registerBlock("lime_gypsum_plaster_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block BAKED_BRICK_FACADE = registerBlock("baked_brick_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block BAKED_BRICKS_BOTTOM_DARK_FACADE = registerBlock("baked_bricks_bottom_dark_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block BAKED_BRICKS_BOTTOM_FADE_FACADE = registerBlock("baked_bricks_bottom_fade_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block BAKED_BRICKS_TOP_FADE_MUD_TOP_FACADE = registerBlock("baked_bricks_top_fade_mud_top_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block BAKED_BRICK_ARCH_FACADE = registerBlock("baked_brick_arch_facade",
+                        new BrickArchFacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_DARK_FACADE = registerBlock("lime_gypsum_plaster_dark_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_BOTTOM_FADE_FACADE = registerBlock("lime_gypsum_plaster_bottom_fade_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_ROOF_FACADE = registerBlock("lime_gypsum_plaster_roof_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_ARCH_FACADE = registerBlock("lime_gypsum_plaster_arch_facade",
+                        new FlowerArchFacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+
+        // Throne room pieces: painted friezes on the plaster, reed matting, cedar rafters and
+        // beams. Assets come from tools/ceiling/gen_throne_room.py.
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE = registerBlock("lime_gypsum_plaster_frieze",
+                        new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_UPRIGHT = registerBlock("lime_gypsum_plaster_frieze_upright",
+                        new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_CORNER = registerBlock("lime_gypsum_plaster_frieze_corner",
+                        new FriezeCornerBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_FACADE = registerBlock("lime_gypsum_plaster_frieze_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_UPRIGHT_FACADE = registerBlock("lime_gypsum_plaster_frieze_upright_facade",
+                        new FacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_CORNER_FACADE = registerBlock("lime_gypsum_plaster_frieze_corner_facade",
+                        new FriezeCornerFacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_FRIEZE_ARCH_FACADE = registerBlock("lime_gypsum_plaster_frieze_arch_facade",
+                        new FriezeArchFacadeBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision()));
+        public static Block LIME_GYPSUM_PLASTER_PALMETTE = registerBlock("lime_gypsum_plaster_palmette",
+                        new PalmetteBlock(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block LIME_GYPSUM_PLASTER_PALMETTE_BAND = registerBlock("lime_gypsum_plaster_palmette_band",
+                        new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block REED_MATTING = registerBlock("reed_matting",
+                        new Block(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK)));
+        public static Block REED_MATTING_SLAB = registerBlock("reed_matting_slab",
+                        new SlabBlock(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK)));
+        public static Block REED_MATTING_CEILING = registerBlock("reed_matting_ceiling",
+                        new CeilingBlock(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK).nonOpaque().noCollision(), 1));
+        public static Block CEDAR_RAFTER = registerBlock("cedar_rafter",
+                        new CeilingBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS).nonOpaque().noCollision(), 5));
+        public static Block CEDAR_RAFTER_MATTING = registerBlock("cedar_rafter_matting",
+                        new CeilingBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS).nonOpaque().noCollision(), 5));
+        public static Block CEDAR_BEAM = registerBlock("cedar_beam",
+                        new PillarBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS)));
+        public static Block CEDAR_BEAM_BANDED = registerBlock("cedar_beam_banded",
+                        new PillarBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS)));
+        public static Block CEDAR_BEAM_END = registerBlock("cedar_beam_end",
+                        new ModDirectionalBlock(FabricBlockSettings.copyOf(Blocks.SPRUCE_PLANKS).nonOpaque()));
 
         public static Block LIME_GYPSUM_PLASTER_RECESS = registerBlock(
                         "lime_gypsum_plaster_recess",
@@ -774,6 +916,20 @@ public class ModBlocks {
                         "lamassu_relief_painted",
                         new ModDirectionalBlock(
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE).nonOpaque().noCollision().solid()));
+
+        // Bronze statues: the model is the animal on its bronze plate, two blocks long,
+        // to stand on a pedestal built from ordinary blocks.
+        public static Block BRONZE_AUROCHS_SMALL = registerBlock(
+                        "bronze_aurochs_small",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.COPPER_BLOCK).nonOpaque().noCollision().solid()));
+
+        // Four blocks long and two wide: it stands on the placed block and the one to its
+        // right as the player sees it, running three blocks back.
+        public static Block BRONZE_AUROCHS_LARGE = registerBlock(
+                        "bronze_aurochs_large",
+                        new ModDirectionalBlock(
+                                        FabricBlockSettings.copyOf(Blocks.COPPER_BLOCK).nonOpaque().noCollision().solid()));
 
 
         public static Block SMALL_BARREL = registerBlock(
@@ -1140,6 +1296,8 @@ public class ModBlocks {
                         new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
         public static Block GLAZED_BRICKS_FLOWER = registerBlock("glazed_bricks_flower",
                         new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        public static Block GLAZED_BRICKS_FLOWER_VERTICAL = registerBlock("glazed_bricks_flower_vertical",
+                        new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
         public static Block GLAZED_BRICKS_BANDED_VERTICAL = registerBlock("glazed_bricks_banded_vertical",
                         new Block(FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
         public static Block CHISELED_STONE = registerBlock("chiseled_stone",
@@ -1227,6 +1385,27 @@ public class ModBlocks {
                                         FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
         public static Block BRECCIA_DULL_STAIRS = registerBlock("breccia_dull_stairs", new StairsBlock(
                         Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE)));
+        // Smooth ramps: the first climbs from the ground to slab height, the upper from slab height to a full block
+        public static Block BRECCIA_DULL_SLOPE = registerBlock("breccia_dull_slope", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), false));
+        public static Block BRECCIA_DULL_SLOPE_UPPER = registerBlock("breccia_dull_slope_upper", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), true));
+        public static Block BRECCIA_BRIGHT_SLOPE = registerBlock("breccia_bright_slope", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), false));
+        public static Block BRECCIA_BRIGHT_SLOPE_UPPER = registerBlock("breccia_bright_slope_upper", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), true));
+        public static Block LIMESTONE_BRICKS_SLOPE = registerBlock("limestone_bricks_slope", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), false));
+        public static Block LIMESTONE_BRICKS_SLOPE_UPPER = registerBlock("limestone_bricks_slope_upper", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), true));
+        public static Block BAKED_BRICK_FLOOR_EASTWEST_SLOPE = registerBlock("baked_brick_floor_eastwest_slope", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), false));
+        public static Block BAKED_BRICK_FLOOR_EASTWEST_SLOPE_UPPER = registerBlock("baked_brick_floor_eastwest_slope_upper", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), true));
+        public static Block BAKED_BRICK_FLOOR_NORTHSOUTH_SLOPE = registerBlock("baked_brick_floor_northsouth_slope", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), false));
+        public static Block BAKED_BRICK_FLOOR_NORTHSOUTH_SLOPE_UPPER = registerBlock("baked_brick_floor_northsouth_slope_upper", new SlopeBlock(
+                        Blocks.SANDSTONE_STAIRS.getDefaultState(), FabricBlockSettings.copyOf(Blocks.SANDSTONE), true));
 
         public static Block GRASS_BLOCK = registerBlock(
                         "grass_block",
@@ -1498,7 +1677,7 @@ public class ModBlocks {
                         new PillarBlock(FabricBlockSettings.copyOf(Blocks.HAY_BLOCK)));
 
         public static Block BABYLON_BIRCH_FENCE = registerBlock("babylon_birch_fence",
-                        new FenceBlock(FabricBlockSettings.copyOf(Blocks.BIRCH_FENCE)));
+                        new TrunkPoleBlock(FabricBlockSettings.copyOf(Blocks.BIRCH_FENCE)));
 
         private static Block registerBlock(String name, Block block) {
                 registerBlockItem(name, block);

@@ -10,12 +10,12 @@ import net.minecraft.state.property.Properties;
 import net.minecraft.util.math.Direction;
 
 /** What the deck planks, their slab and the thin decks share: which way the boards run. */
-final class DeckParts {
+public final class DeckParts {
     /** The direction the boards run in. */
-    static final EnumProperty<Direction.Axis> AXIS = Properties.HORIZONTAL_AXIS;
+    public static final EnumProperty<Direction.Axis> AXIS = Properties.HORIZONTAL_AXIS;
     /** Where in its block a jetty pole stands, west to east and north to south. */
-    static final EnumProperty<ThirdType> POLE_X = EnumProperty.of("pole_x", ThirdType.class);
-    static final EnumProperty<ThirdType> POLE_Z = EnumProperty.of("pole_z", ThirdType.class);
+    public static final EnumProperty<ThirdType> POLE_X = EnumProperty.of("pole_x", ThirdType.class);
+    public static final EnumProperty<ThirdType> POLE_Z = EnumProperty.of("pole_z", ThirdType.class);
 
     private DeckParts() {
     }

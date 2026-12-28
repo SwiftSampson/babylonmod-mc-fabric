@@ -10,12 +10,14 @@ import com.palana.babylonmod.build.HouseNetworking;
 import com.palana.babylonmod.build.HousePaint;
 import com.palana.babylonmod.item.HouseWandItem;
 import com.palana.babylonmod.item.PlotBrushItem;
+import com.palana.babylonmod.item.TerrainBrushItem;
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderContext;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.event.player.AttackBlockCallback;
 import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.BufferBuilder;
@@ -25,12 +27,13 @@ import net.minecraft.client.render.VertexFormat;
 import net.minecraft.client.render.VertexFormats;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.network.PacketByteBuf;
+import net.minecraft.util.ActionResult;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
 
 /**
- * Client side of the plot brush. While the use button is held it tells the server where the
- * brush is every tick, and it draws the painted ground as a solid tint with a bright line round
+ * Client side of the plot brush. While the use button is held to paint, or the attack button to
+ * rub out, it tells the server where the brush is every tick, and it draws the painted ground as a solid tint with a bright line round
  * the edge, so holes and the outline of the area are easy to see. It also draws the brush itself
  * under the crosshair before anything is painted.
  */
@@ -78,6 +81,10 @@ public final class HousePaintOverlay {
             kept.clear();
         }));
 
+        // Up close a left click would break the block it lands on. With the brush it rubs paint out instead.
+        AttackBlockCallback.EVENT.register((player, world, hand, pos, direction) -> world.isClient && player.isCreative()
+                && player.getMainHandStack().getItem() instanceof PlotBrushItem ? ActionResult.FAIL : ActionResult.PASS);
+
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             aim = null;
             if (client.player == null || client.currentScreen != null || !client.player.isCreative()
@@ -85,10 +92,12 @@ public final class HousePaintOverlay {
                 return;
             }
             aim = HouseWandItem.aim(client.player);
-            if (aim != null && client.options.useKey.isPressed() && ClientPlayNetworking.canSend(HouseNetworking.PAINT)) {
+            // The use button paints and the attack button rubs out.
+            boolean erase = client.options.attackKey.isPressed();
+            if (aim != null && (erase || client.options.useKey.isPressed()) && ClientPlayNetworking.canSend(HouseNetworking.PAINT)) {
                 PacketByteBuf buf = PacketByteBufs.create();
                 buf.writeBlockPos(aim);
-                buf.writeBoolean(client.player.isSneaking());
+                buf.writeBoolean(erase);
                 ClientPlayNetworking.send(HouseNetworking.PAINT, buf);
             }
         });
@@ -98,7 +107,9 @@ public final class HousePaintOverlay {
 
     private static void render(WorldRenderContext context) {
         MinecraftClient client = MinecraftClient.getInstance();
+        // Not with the road and river brush: roads are laid right up to the doors, and the plots would be in the way.
         if (client.player == null || !(client.player.getMainHandStack().getItem() instanceof HouseWandItem)
+                || client.player.getMainHandStack().getItem() instanceof TerrainBrushItem
                 || (paint.isEmpty() && kept.isEmpty() && aim == null)) {
             return;
         }
@@ -122,7 +133,7 @@ public final class HousePaintOverlay {
         if (aim != null) {
             // The brush: the blocks one dab would cover, red while rubbing out.
             int radius = HouseSettingsScreen.brushSize();
-            boolean erase = client.player.isSneaking();
+            boolean erase = client.options.attackKey.isPressed();
             for (int dx = -radius; dx <= radius; dx++) {
                 for (int dz = -radius; dz <= radius; dz++) {
                     if (dx * dx + dz * dz <= radius * radius + radius) {

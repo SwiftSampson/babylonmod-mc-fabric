@@ -31,8 +31,10 @@ public class PlotBrushItem extends HouseWandItem {
     @Override
     public void appendTooltip(ItemStack stack, World world, List<Text> tooltip, TooltipContext context) {
         tooltip.add(Text.literal("Hold use and sweep over the ground to paint where a house or field goes").formatted(Formatting.GRAY));
-        tooltip.add(Text.literal("Sneak to rub paint out").formatted(Formatting.GRAY));
+        tooltip.add(Text.literal("Hold left click to rub paint out").formatted(Formatting.GRAY));
+        tooltip.add(Text.literal("Ctrl+Z clears all the paint").formatted(Formatting.GRAY));
         tooltip.add(Text.literal("Then click the paint with the House Wand or Farm Wand").formatted(Formatting.GRAY));
+        tooltip.add(Text.literal("` + mouse wheel: the size of the brush").formatted(Formatting.GRAY));
         tooltip.add(Text.literal("Works at any distance. Click the sky to open the settings").formatted(Formatting.GRAY));
     }
 }

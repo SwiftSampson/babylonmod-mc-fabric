@@ -2,7 +2,9 @@ package com.palana.babylonmod.build;
 
 import com.palana.babylonmod.BabylonMod;
 import com.palana.babylonmod.item.DecorWandItem;
+import com.palana.babylonmod.item.DockWandItem;
 import com.palana.babylonmod.item.FarmWandItem;
+import com.palana.babylonmod.item.FoliageBrushItem;
 import com.palana.babylonmod.item.HouseWandItem;
 import com.palana.babylonmod.item.PlotBrushItem;
 import com.palana.babylonmod.item.TerrainBrushItem;
@@ -38,6 +40,18 @@ public final class HouseNetworking {
     /** Client to server: the terrain brush is held down over this block. */
     public static final Identifier TERRAIN_PAINT = new Identifier(BabylonMod.MOD_ID, "terrain_paint");
 
+    /** Client to server: what the player picked on the dock wand's settings screen. */
+    public static final Identifier DOCK_SETTINGS = new Identifier(BabylonMod.MOD_ID, "dock_settings");
+
+    /** Client to server: the terrain brush was clicked on this block with Ctrl held, for a door. */
+    public static final Identifier TERRAIN_DOOR = new Identifier(BabylonMod.MOD_ID, "terrain_door");
+
+    /** Client to server: what the player picked on the foliage tool's settings screen. */
+    public static final Identifier FOLIAGE_SETTINGS = new Identifier(BabylonMod.MOD_ID, "foliage_settings");
+
+    /** Client to server: the foliage tool is held down over this block. */
+    public static final Identifier FOLIAGE_PAINT = new Identifier(BabylonMod.MOD_ID, "foliage_paint");
+
     private HouseNetworking() {
     }
 
@@ -62,6 +76,29 @@ public final class HouseNetworking {
             server.execute(() -> GradientSettings.set(player.getUuid(), settings));
         });
 
+        ServerPlayNetworking.registerGlobalReceiver(DOCK_SETTINGS, (server, player, handler, buf, responseSender) -> {
+            DockSettings settings = DockSettings.read(buf);
+            server.execute(() -> DockSettings.set(player.getUuid(), settings));
+        });
+
+        ServerPlayNetworking.registerGlobalReceiver(FOLIAGE_SETTINGS, (server, player, handler, buf, responseSender) -> {
+            FoliageSettings settings = FoliageSettings.read(buf);
+            server.execute(() -> FoliageSettings.set(player.getUuid(), settings));
+        });
+
+        // The foliage tool, once a tick while the player holds the use button.
+        ServerPlayNetworking.registerGlobalReceiver(FOLIAGE_PAINT, (server, player, handler, buf, responseSender) -> {
+            BlockPos pos = buf.readBlockPos();
+            boolean first = buf.readBoolean();
+            server.execute(() -> {
+                double reach = HouseWandItem.RANGE + 8;
+                if (player.isCreative() && player.getMainHandStack().getItem() instanceof FoliageBrushItem
+                        && pos.getSquaredDistance(player.getPos()) <= reach * reach) {
+                    FoliagePainter.paint(player, player.getServerWorld(), pos, first);
+                }
+            });
+        });
+
         // The terrain brush, once a tick while the player holds the use button.
         ServerPlayNetworking.registerGlobalReceiver(TERRAIN_PAINT, (server, player, handler, buf, responseSender) -> {
             BlockPos pos = buf.readBlockPos();
@@ -75,11 +112,35 @@ public final class HouseNetworking {
             });
         });
 
+        ServerPlayNetworking.registerGlobalReceiver(TERRAIN_DOOR, (server, player, handler, buf, responseSender) -> {
+            BlockPos pos = buf.readBlockPos();
+            int type = Math.floorMod(buf.readVarInt(), BrushDoor.TYPES);
+            server.execute(() -> {
+                double reach = HouseWandItem.RANGE + 8;
+                if (player.isCreative() && player.getMainHandStack().getItem() instanceof TerrainBrushItem
+                        && pos.getSquaredDistance(player.getPos()) <= reach * reach) {
+                    GradientPainter.door(player, player.getServerWorld(), pos, type);
+                }
+            });
+        });
+
         ServerPlayNetworking.registerGlobalReceiver(UNDO, (server, player, handler, buf, responseSender) -> server.execute(() -> {
             // Holding the farm wand it is the last field that goes, holding the decor wand the last
             // decorations, otherwise the last house.
             if (player.isCreative() && player.getMainHandStack().getItem() instanceof TerrainBrushItem) {
                 GradientPainter.undoLast(player);
+                return;
+            }
+            if (player.isCreative() && player.getMainHandStack().getItem() instanceof PlotBrushItem) {
+                HousePaint.clear(player); // the brush builds nothing, so there is no house of its own to take back
+                return;
+            }
+            if (player.isCreative() && player.getMainHandStack().getItem() instanceof FoliageBrushItem) {
+                FoliagePainter.undoLast(player);
+                return;
+            }
+            if (player.isCreative() && player.getMainHandStack().getItem() instanceof DockWandItem) {
+                DockBuilder.undoLast(player);
                 return;
             }
             if (player.isCreative() && player.getMainHandStack().getItem() instanceof DecorWandItem) {
@@ -112,7 +173,9 @@ public final class HouseNetworking {
             HouseBuilder.forgetAll();
             FarmBuilder.forgetAll();
             DecorBuilder.forgetAll();
+            DockBuilder.forgetAll();
             GradientPainter.forgetAll();
+            FoliagePainter.forgetAll();
             HousePaint.forgetAll();
         });
     }

@@ -14,6 +14,7 @@
   "environment": "*",
   "entrypoints": {
     "main": ["com.palana.babylonmod.BabylonMod"],
+    "preLaunch": ["com.palana.babylonmod.DistantHorizonsSetup"],
     "client": ["com.palana.babylonmod.BabylonModClient"],
     "fabric-datagen": ["com.palana.babylonmod.BabylonModDataGenerator"]
   },

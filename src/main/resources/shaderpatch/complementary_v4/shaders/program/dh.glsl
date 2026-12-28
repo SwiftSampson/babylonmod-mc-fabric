@@ -11,6 +11,12 @@ vanilla chunks and the pack's deferred pass treats LOD pixels as sky. That means
 //Common//
 #include "/lib/common.glsl"
 
+//How much of the render distance, measured from the player, has its LODs removed. Inside the
+//render distance normal chunks are drawn over the LODs, but a LOD is always a full cube, so it
+//shows through the open parts of a merlon or an arch. Removing LODs there hides that, at the
+//price of showing normal chunks loading in when the player moves fast. 0 keeps every LOD.
+#define DH_NEAR_CUT 0.5 //[0.0 0.25 0.5 0.75 1.0]
+
 //Varyings//
 varying float dhMat;
 
@@ -243,6 +249,13 @@ void main() {
 	float lViewPos = length(viewPos);
 	vec3 nViewPos = viewPos / lViewPos;
 	vec3 worldPos = ViewToWorld(viewPos);
+
+	#ifndef DH_GENERIC
+		//Normal chunks are only certain to be there up to two chunks short of the render distance,
+		//so the cut never goes further out than that. The vanilla far plane is 4 times the render distance.
+		float vanillaDistance = gbufferProjection[3][2] / (gbufferProjection[2][2] + 1.0) * 0.25;
+		if (length(worldPos.xz) < min(vanillaDistance * DH_NEAR_CUT, vanillaDistance - 32.0)) discard;
+	#endif
 	float NdotU = dot(nViewPos, upVec);
 
 	bool water = false;

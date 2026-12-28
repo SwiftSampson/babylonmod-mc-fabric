@@ -52,6 +52,21 @@ public final class HousePaint {
         BY_PLAYER.clear();
     }
 
+    /** Ctrl+Z with the plot brush: takes away all the player's paint, and what the last house left showing. */
+    public static void clear(ServerPlayerEntity player) {
+        State state = BY_PLAYER.get(player.getUuid());
+        boolean any = state != null && (!state.columns.isEmpty() || !state.kept.isEmpty());
+        if (any) {
+            state.columns.clear();
+            state.kept = Map.of();
+            state.lastDab = null;
+        }
+        // Sent even when the server has none, in case the client is still showing some.
+        send(player, REPLACE, Map.of());
+        send(player, REPLACE_KEPT, Map.of());
+        player.sendMessage(Text.literal(any ? "Plot paint cleared." : "No plot paint to clear.").formatted(Formatting.GOLD), true);
+    }
+
     static long key(int x, int z) {
         return BlockPos.asLong(x, 0, z);
     }

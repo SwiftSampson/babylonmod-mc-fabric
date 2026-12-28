@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/stone_bricks2",
+  "model": "babylonmod:models/block/slope/limestone_bricks_slope_straight02.obj",
+  "textures": {
+    "particle": "babylonmod:block/stone_bricks2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/throne_room/palmette_band"
+      },
+      {
+        "model": "babylonmod:block/throne_room/palmette_band1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/palmette_band2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/palmette_band3"
+      }
+    ]
+  }
+}

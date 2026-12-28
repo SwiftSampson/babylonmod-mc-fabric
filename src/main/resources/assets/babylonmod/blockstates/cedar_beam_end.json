@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "babylonmod:block/throne_room/cedar_beam_end"
+    },
+    "facing=west": {
+      "model": "babylonmod:block/throne_room/cedar_beam_end",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "babylonmod:block/throne_room/cedar_beam_end",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "babylonmod:block/throne_room/cedar_beam_end",
+      "y": 270
+    }
+  }
+}

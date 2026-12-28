@@ -2,7 +2,7 @@
   "__comment": "JimStoneCraft - 2020",
   "parent": "minecraft:block/inner_stairs",
   "textures": {
-    "bottom": "babylonmod:block/mud_roof3",
+    "bottom": "babylonmod:block/throne_room/reed_matting3",
     "top": "babylonmod:block/mud_roof3",
     "side": "babylonmod:block/mud_roof3"
   }

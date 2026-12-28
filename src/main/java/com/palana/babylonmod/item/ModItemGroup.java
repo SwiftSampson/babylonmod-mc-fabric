@@ -101,6 +101,8 @@ public class ModItemGroup {
                         entries.add(ModBlocks.PLASTER_EXTENDED_BLOCK_CORNER);
 
                         entries.add(ModBlocks.SANDSTONE_INSET_WINDOW);
+                        entries.add(ModBlocks.PLASTER_INSET_WINDOW);
+                        entries.add(ModBlocks.DIRECTIONAL_PLASTER_INSET_WINDOW);
                         entries.add(ModBlocks.SANDSTONE_SINGLE_ARCH);
                         entries.add(ModBlocks.LIME_GYPSUM_PLASTER_SINGLE_ARCH);
                         entries.add(ModBlocks.SANDSTONE_SINGLE_ARCH_STEPPED);
@@ -114,6 +116,14 @@ public class ModItemGroup {
                         entries.add(ModBlocks.SANDSTONE_FIVE_ARCH_TOP);
                         entries.add(ModBlocks.SANDSTONE_FIVE_ARCH_MID);
                         entries.add(ModBlocks.SANDSTONE_FIVE_ARCH_BOTTOM);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ARCH);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ARCH_SANDSTONE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ARCH_LAPIS);
+                        entries.add(ModBlocks.PLASTER_LINED_BAKED_BRICK);
+                        entries.add(ModBlocks.PLASTER_LINED_BAKED_BRICKS_BOTTOM_DARK);
+                        entries.add(ModBlocks.PLASTER_LINED_BAKED_BRICKS_BOTTOM_FADE);
+                        entries.add(ModBlocks.PLASTER_LINED_BAKED_BRICKS_TOP_FADE_MUD_TOP);
+                        entries.add(ModBlocks.PLASTER_LINED_BAKED_BRICK_ARCH);
 
                         entries.add(ModBlocks.NARROW_SANDSTONE_SINGLE_ARCH);
                         entries.add(ModBlocks.NARROW_SANDSTONE_SINGLE_ARCH_TALL);
@@ -130,6 +140,9 @@ public class ModItemGroup {
                         entries.add(ModBlocks.LAPIS_FIVE_ARCH_TOP);
                         entries.add(ModBlocks.LAPIS_FIVE_ARCH_MID);
                         entries.add(ModBlocks.LAPIS_FIVE_ARCH_BOTTOM);
+                        entries.add(ModBlocks.LAPIS_FLOWER_ARCH);
+                        entries.add(ModBlocks.LAPIS_FLOWER_ARCH_FACADE);
+                        entries.add(ModBlocks.LAPIS_FLOWER_ARCH_STRAIGHT_FACADE);
 
                         entries.add(ModBlocks.SANDY_STONES);
                         entries.add(ModBlocks.LIME_GYPSUM_PLASTER);
@@ -137,8 +150,37 @@ public class ModItemGroup {
                         entries.add(ModBlocks.LIME_GYPSUM_PLASTER_BOTTOM_FADE);
                         entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ROOF);
                         entries.add(ModBlocks.LIME_GYPSUM_PLASTER_RECESS);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FACADE);
+                        entries.add(ModBlocks.BAKED_BRICK_FACADE);
+                        entries.add(ModBlocks.BAKED_BRICKS_BOTTOM_DARK_FACADE);
+                        entries.add(ModBlocks.BAKED_BRICKS_BOTTOM_FADE_FACADE);
+                        entries.add(ModBlocks.BAKED_BRICKS_TOP_FADE_MUD_TOP_FACADE);
+                        entries.add(ModBlocks.BAKED_BRICK_ARCH_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_DARK_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_BOTTOM_FADE_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ROOF_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_ARCH_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_UPRIGHT);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_CORNER);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_UPRIGHT_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_CORNER_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_ARCH_FACADE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_PALMETTE);
+                        entries.add(ModBlocks.LIME_GYPSUM_PLASTER_PALMETTE_BAND);
+                        entries.add(ModBlocks.REED_MATTING);
+                        entries.add(ModBlocks.REED_MATTING_SLAB);
+                        entries.add(ModBlocks.REED_MATTING_CEILING);
+                        entries.add(ModBlocks.CEDAR_RAFTER);
+                        entries.add(ModBlocks.CEDAR_RAFTER_MATTING);
+                        entries.add(ModBlocks.CEDAR_BEAM);
+                        entries.add(ModBlocks.CEDAR_BEAM_BANDED);
+                        entries.add(ModBlocks.CEDAR_BEAM_END);
                         entries.add(ModBlocks.LAPIS_GATE_BORDER_LEFT);
                         entries.add(ModBlocks.LAPIS_GATE_BORDER_RIGHT);
+                        entries.add(ModBlocks.LAPIS_GATE_BORDER_ANIMAL);
+                        entries.add(ModBlocks.LAPIS_GATE_BORDER_LION);
 
                         entries.add(ModBlocks.ISHTAR_GATE_AUROCH_GOLD_LEFT);
                         entries.add(ModBlocks.ISHTAR_GATE_AUROCH_WHITE_LEFT);
@@ -329,6 +371,8 @@ public class ModItemGroup {
                         entries.add(ModItems.FARM_WAND);
                         entries.add(ModItems.DECOR_WAND);
                         entries.add(ModItems.TERRAIN_BRUSH);
+                        entries.add(ModItems.FOLIAGE_BRUSH);
+                        entries.add(ModItems.DOCK_WAND);
                         entries.add(ModItems.COURTYARD_ROOF_WAND);
                         entries.add(ModBlocks.CRATE_1);
                         entries.add(ModBlocks.CRATE_1_ANGLED);
@@ -350,6 +394,13 @@ public class ModItemGroup {
                         entries.add(ModBlocks.LAMASSU_PAINTED);
                         entries.add(ModBlocks.LAMASSU_RELIEF);
                         entries.add(ModBlocks.LAMASSU_RELIEF_PAINTED);
+                        entries.add(ModBlocks.BRONZE_AUROCHS_SMALL);
+                        entries.add(ModBlocks.BRONZE_AUROCHS_LARGE);
+                        entries.add(ModBlocks.BRONZE_STANDING_TORCH);
+                        entries.add(ModBlocks.BRONZE_TRIPOD_BRAZIER);
+                        entries.add(ModBlocks.BRONZE_CAULDRON_BRAZIER);
+                        entries.add(ModBlocks.THRONE);
+                        entries.add(ModBlocks.THRONE_FOOTSTOOL);
 
                     }).build());
 
@@ -396,9 +447,13 @@ public class ModItemGroup {
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST_SLAB);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST_STAIRS);
+                        entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST_SLOPE);
+                        entries.add(ModBlocks.BAKED_BRICK_FLOOR_EASTWEST_SLOPE_UPPER);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_NORTHSOUTH);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_NORTHSOUTH_SLAB);
                         entries.add(ModBlocks.BAKED_BRICK_FLOOR_NORTHSOUTH_STAIRS);
+                        entries.add(ModBlocks.BAKED_BRICK_FLOOR_NORTHSOUTH_SLOPE);
+                        entries.add(ModBlocks.BAKED_BRICK_FLOOR_NORTHSOUTH_SLOPE_UPPER);
                         entries.add(ModBlocks.BAKED_BRICK_PILLAR_TOP);
                         entries.add(ModBlocks.BAKED_BRICKS_BOTTOM_DARK);
                         entries.add(ModBlocks.BAKED_BRICKS_BOTTOM_FADE);
@@ -412,9 +467,13 @@ public class ModItemGroup {
                         entries.add(ModBlocks.BRECCIA_BRIGHT_WALL);
                         entries.add(ModBlocks.BRECCIA_BRIGHT_SLAB);
                         entries.add(ModBlocks.BRECCIA_BRIGHT_STAIRS);
+                        entries.add(ModBlocks.BRECCIA_BRIGHT_SLOPE);
+                        entries.add(ModBlocks.BRECCIA_BRIGHT_SLOPE_UPPER);
                         entries.add(ModBlocks.BRECCIA_DULL);
                         entries.add(ModBlocks.BRECCIA_DULL_SLAB);
                         entries.add(ModBlocks.BRECCIA_DULL_STAIRS);
+                        entries.add(ModBlocks.BRECCIA_DULL_SLOPE);
+                        entries.add(ModBlocks.BRECCIA_DULL_SLOPE_UPPER);
                         entries.add(ModBlocks.CHISELED_STONE);
                         entries.add(ModBlocks.GLAZED_BRICK_WALL);
                         entries.add(ModBlocks.GLAZED_BRICK_SLAB);
@@ -427,6 +486,7 @@ public class ModItemGroup {
                         entries.add(ModBlocks.GLAZED_BRICKS_BANDED_VERTICAL);
                         // entries.add(ModBlocks.GLAZED_BRICKS_CONNECTED);
                         entries.add(ModBlocks.GLAZED_BRICKS_FLOWER);
+                        entries.add(ModBlocks.GLAZED_BRICKS_FLOWER_VERTICAL);
                         entries.add(ModBlocks.GLAZED_BRICKS_FLOWER_FENCE);
                         entries.add(ModBlocks.GLAZED_BRICKS_MERLON);
                         entries.add(ModBlocks.GLAZED_BRICKS_MERLON_CORNER);
@@ -434,6 +494,8 @@ public class ModItemGroup {
                         entries.add(ModBlocks.LIMESTONE_BRICK_SLAB);
                         entries.add(ModBlocks.LIMESTONE_BRICK_STAIRS);
                         entries.add(ModBlocks.LIMESTONE_BRICKS);
+                        entries.add(ModBlocks.LIMESTONE_BRICKS_SLOPE);
+                        entries.add(ModBlocks.LIMESTONE_BRICKS_SLOPE_UPPER);
                         entries.add(ModBlocks.LIMESTONE_BRICK_WALL);
                         entries.add(ModBlocks.MUD_STAIRS);
                         entries.add(ModBlocks.POLISHED_STONE);

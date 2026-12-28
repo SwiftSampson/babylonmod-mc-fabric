@@ -1,0 +1,4 @@
+{
+  "parent": "babylonmod:block/flower_arch/cube",
+  "textures": { "face": "babylonmod:block/flower_arch/part_20" }
+}

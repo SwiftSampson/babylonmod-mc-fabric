@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "axis=z": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling3"
+      }
+    ],
+    "axis=x": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting_ceiling3",
+        "y": 90
+      }
+    ]
+  }
+}

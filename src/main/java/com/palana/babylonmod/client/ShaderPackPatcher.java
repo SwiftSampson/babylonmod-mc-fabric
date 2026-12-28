@@ -44,7 +44,7 @@ import net.minecraft.util.Formatting;
  */
 public final class ShaderPackPatcher {
     /** Bump whenever the shipped shader files or the edits to the pack change, to rebuild existing copies. */
-    private static final String PATCH_VERSION = "26";
+    private static final String PATCH_VERSION = "49";
 
     private static final String SUFFIX = "-BabylonDH";
     private static final String MARKER = "babylon_dh_patch.txt";
@@ -223,6 +223,7 @@ public final class ShaderPackPatcher {
         patchFog(target.resolve(FOG_FILE));
         patchReflections(target.resolve(REFLECTION_FILE));
         addHazeOption(target.resolve("shaders"));
+        addNearCutOption(target.resolve("shaders"));
         patchLeafLighting(target.resolve("shaders"));
         disableBlockClouds(target.resolve("shaders/shaders.properties"));
         addModBlocks(mod, target.resolve(BLOCKS_FILE));
@@ -288,6 +289,15 @@ public final class ShaderPackPatcher {
         addOption(shaders, "FOG", "DH_HAZE", "Distant Horizons Haze",
                 "Babylon Mod: strength of the haze that builds up out to the Distant Horizons render distance."
                         + " 0 turns it off.");
+    }
+
+    /** Puts the slider for how far out LODs are removed in the pack's World screen. The setting itself is in program/dh.glsl. */
+    private static void addNearCutOption(Path shaders) throws IOException {
+        addOption(shaders, "WORLD", "DH_NEAR_CUT", "Distant Horizons Near Cut",
+                "Babylon Mod: how much of the render distance has its distant terrain removed. Higher hides the"
+                        + " solid blocks that show behind battlements and arches further out, but shows chunks loading"
+                        + " in when you move fast. 0 removes nothing, 1 removes it up to two chunks short of the"
+                        + " render distance.");
     }
 
     /** Fades the see-through lighting of leaves out with distance, with a slider next to the pack's subsurface options. */

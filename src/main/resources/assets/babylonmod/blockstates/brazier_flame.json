@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "kind=0": {
+      "model": "babylonmod:block/decoration/bronze_standing_torch_flame"
+    },
+    "kind=1": {
+      "model": "babylonmod:block/decoration/bronze_tripod_brazier_flame"
+    },
+    "kind=2": {
+      "model": "babylonmod:block/decoration/bronze_cauldron_brazier_flame"
+    }
+  }
+}

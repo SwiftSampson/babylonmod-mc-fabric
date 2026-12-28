@@ -2,7 +2,7 @@
   "__comment": "JimStoneCraft - 2021",
   "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "bottom": "babylonmod:block/baked_bricks_shadowed_mud_top_top1",
+    "bottom": "babylonmod:block/throne_room/reed_matting1",
     "top": "babylonmod:block/baked_bricks_shadowed_mud_top_top1",
     "side": "babylonmod:block/baked_bricks_shadowed_mud_top1"
   }

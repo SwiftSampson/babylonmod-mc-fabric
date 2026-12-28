@@ -3,7 +3,7 @@
   "package": "com.palana.babylonmod.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["TrunkPlacerTypeInvoker", "FoliagePlacerTypeInvoker", "PlantBlockMixin"],
-  "client": ["client.TitleScreenMixin", "client.SplashTextMixin"],
+  "client": ["client.TitleScreenMixin", "client.SplashTextMixin", "client.MouseScrollMixin"],
   "injectors": {
     "defaultRequire": 1
   }

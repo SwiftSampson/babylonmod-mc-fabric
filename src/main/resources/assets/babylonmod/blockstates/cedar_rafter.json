@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "babylonmod:block/throne_room/cedar_rafter"
+    },
+    "axis=x": {
+      "model": "babylonmod:block/throne_room/cedar_rafter",
+      "y": 90
+    }
+  }
+}

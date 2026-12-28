@@ -1,0 +1,324 @@
+{
+  "variants": {
+    "facing=east,half=bottom,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight0", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight01", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight02", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight03", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight04", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight05", "weight": 10 }
+    ],
+    "facing=east,half=bottom,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner270", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2701", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2702", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2703", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2704", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2705", "weight": 10 }
+    ],
+    "facing=east,half=bottom,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "weight": 10 }
+    ],
+    "facing=east,half=bottom,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer270", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2701", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2702", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2703", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2704", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2705", "weight": 10 }
+    ],
+    "facing=east,half=bottom,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "weight": 10 }
+    ],
+    "facing=east,half=top,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight0", "x": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight01", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight02", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight03", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight04", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight05", "x": 180, "weight": 10 }
+    ],
+    "facing=east,half=top,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "weight": 10 }
+    ],
+    "facing=east,half=top,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 90, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 90, "weight": 10 }
+    ],
+    "facing=east,half=top,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "weight": 10 }
+    ],
+    "facing=east,half=top,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 90, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 90, "weight": 10 }
+    ],
+    "facing=south,half=bottom,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight90", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight901", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight902", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight903", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight904", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight905", "weight": 10 }
+    ],
+    "facing=south,half=bottom,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "weight": 10 }
+    ],
+    "facing=south,half=bottom,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner90", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner901", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner902", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner903", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner904", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner905", "weight": 10 }
+    ],
+    "facing=south,half=bottom,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "weight": 10 }
+    ],
+    "facing=south,half=bottom,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer90", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer901", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer902", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer903", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer904", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer905", "weight": 10 }
+    ],
+    "facing=south,half=top,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight0", "x": 180, "y": 90, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight01", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight02", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight03", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight04", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight05", "x": 180, "y": 90, "weight": 10 }
+    ],
+    "facing=south,half=top,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 90, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 90, "weight": 10 }
+    ],
+    "facing=south,half=top,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 180, "weight": 10 }
+    ],
+    "facing=south,half=top,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 90, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 90, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 90, "weight": 10 }
+    ],
+    "facing=south,half=top,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 180, "weight": 10 }
+    ],
+    "facing=west,half=bottom,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight180", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight1801", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight1802", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight1803", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight1804", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight1805", "weight": 10 }
+    ],
+    "facing=west,half=bottom,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner90", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner901", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner902", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner903", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner904", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner905", "weight": 10 }
+    ],
+    "facing=west,half=bottom,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner180", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1801", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1802", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1803", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1804", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1805", "weight": 10 }
+    ],
+    "facing=west,half=bottom,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer90", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer901", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer902", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer903", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer904", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer905", "weight": 10 }
+    ],
+    "facing=west,half=bottom,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer180", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1801", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1802", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1803", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1804", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1805", "weight": 10 }
+    ],
+    "facing=west,half=top,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight0", "x": 180, "y": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight01", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight02", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight03", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight04", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight05", "x": 180, "y": 180, "weight": 10 }
+    ],
+    "facing=west,half=top,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 180, "weight": 10 }
+    ],
+    "facing=west,half=top,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 270, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 270, "weight": 10 }
+    ],
+    "facing=west,half=top,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 180, "weight": 10 }
+    ],
+    "facing=west,half=top,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 270, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 270, "weight": 10 }
+    ],
+    "facing=north,half=bottom,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight270", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight2701", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight2702", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight2703", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight2704", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight2705", "weight": 10 }
+    ],
+    "facing=north,half=bottom,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner180", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1801", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1802", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1803", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1804", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner1805", "weight": 10 }
+    ],
+    "facing=north,half=bottom,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner270", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2701", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2702", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2703", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2704", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner2705", "weight": 10 }
+    ],
+    "facing=north,half=bottom,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer180", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1801", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1802", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1803", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1804", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer1805", "weight": 10 }
+    ],
+    "facing=north,half=bottom,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer270", "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2701", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2702", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2703", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2704", "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer2705", "weight": 10 }
+    ],
+    "facing=north,half=top,shape=straight": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight0", "x": 180, "y": 270, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight01", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight02", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight03", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight04", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_straight05", "x": 180, "y": 270, "weight": 10 }
+    ],
+    "facing=north,half=top,shape=inner_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "y": 270, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "y": 270, "weight": 10 }
+    ],
+    "facing=north,half=top,shape=inner_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner0", "x": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner01", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner02", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner03", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner04", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_inner05", "x": 180, "weight": 10 }
+    ],
+    "facing=north,half=top,shape=outer_left": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "y": 270, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "y": 270, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "y": 270, "weight": 10 }
+    ],
+    "facing=north,half=top,shape=outer_right": [
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer0", "x": 180, "weight": 30 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer01", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer02", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer03", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer04", "x": 180, "weight": 15 },
+      { "model": "babylonmod:block/slope/breccia_bright_slope_outer05", "x": 180, "weight": 10 }
+    ]
+  }
+}

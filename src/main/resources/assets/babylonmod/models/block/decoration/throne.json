@@ -1,0 +1,11 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/statues/throne",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": false,
+  "model": "babylonmod:models/block/decoration/throne.obj",
+  "textures": {
+    "particle": "babylonmod:block/statues/throne"
+  }
+}

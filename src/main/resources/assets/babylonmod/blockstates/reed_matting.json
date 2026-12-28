@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "babylonmod:block/throne_room/reed_matting"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/reed_matting3"
+      }
+    ]
+  }
+}

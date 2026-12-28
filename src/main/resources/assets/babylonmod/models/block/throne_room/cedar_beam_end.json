@@ -1,0 +1,255 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "babylonmod:block/throne_room/cedar_beam_side",
+    "wood": "babylonmod:block/throne_room/cedar_beam_side",
+    "end": "babylonmod:block/throne_room/cedar_beam_end",
+    "band": "babylonmod:block/throne_room/cedar_beam_banded",
+    "scroll": "babylonmod:block/throne_room/cedar_scroll"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#end",
+          "cullface": "south"
+        },
+        "up": {
+          "texture": "#band",
+          "rotation": 90,
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#band",
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#band",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#band",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        -3,
+        2
+      ],
+      "to": [
+        15,
+        0,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            14,
+            3
+          ],
+          "texture": "#wood",
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            14
+          ],
+          "texture": "#wood"
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            2,
+            3
+          ],
+          "texture": "#scroll"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            16,
+            3
+          ],
+          "texture": "#scroll"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        -6,
+        4
+      ],
+      "to": [
+        15,
+        -3,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            14,
+            3
+          ],
+          "texture": "#wood",
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            12
+          ],
+          "texture": "#wood"
+        },
+        "east": {
+          "uv": [
+            16,
+            3,
+            4,
+            6
+          ],
+          "texture": "#scroll"
+        },
+        "west": {
+          "uv": [
+            4,
+            3,
+            16,
+            6
+          ],
+          "texture": "#scroll"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        -9,
+        7
+      ],
+      "to": [
+        15,
+        -6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            14,
+            3
+          ],
+          "texture": "#wood",
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            9
+          ],
+          "texture": "#wood"
+        },
+        "east": {
+          "uv": [
+            16,
+            6,
+            7,
+            9
+          ],
+          "texture": "#scroll"
+        },
+        "west": {
+          "uv": [
+            7,
+            6,
+            16,
+            9
+          ],
+          "texture": "#scroll"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        -12,
+        11
+      ],
+      "to": [
+        15,
+        -9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            14,
+            3
+          ],
+          "texture": "#wood",
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            1,
+            0,
+            15,
+            5
+          ],
+          "texture": "#wood"
+        },
+        "east": {
+          "uv": [
+            16,
+            9,
+            11,
+            12
+          ],
+          "texture": "#scroll"
+        },
+        "west": {
+          "uv": [
+            11,
+            9,
+            16,
+            12
+          ],
+          "texture": "#scroll"
+        }
+      }
+    }
+  ]
+}

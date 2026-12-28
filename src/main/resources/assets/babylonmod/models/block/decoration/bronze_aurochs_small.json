@@ -1,0 +1,11 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/statues/bronze_aurochs_small",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": true,
+  "model": "babylonmod:models/block/decoration/bronze_aurochs_small.obj",
+  "textures": {
+    "particle": "babylonmod:block/statues/bronze_aurochs_small"
+  }
+}

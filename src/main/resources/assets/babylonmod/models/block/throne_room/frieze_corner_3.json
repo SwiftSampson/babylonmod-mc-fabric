@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "babylonmod:block/lime_gypsum_plaster",
+    "north": "babylonmod:block/throne_room/frieze_corner_3",
+    "south": "babylonmod:block/lime_gypsum_plaster",
+    "east": "babylonmod:block/lime_gypsum_plaster",
+    "west": "babylonmod:block/lime_gypsum_plaster",
+    "up": "babylonmod:block/lime_gypsum_plaster",
+    "down": "babylonmod:block/lime_gypsum_plaster"
+  }
+}

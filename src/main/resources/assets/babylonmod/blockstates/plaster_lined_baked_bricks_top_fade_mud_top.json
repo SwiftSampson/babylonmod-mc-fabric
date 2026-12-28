@@ -1,0 +1,88 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top",
+        "weight": 1
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top1",
+        "weight": 1
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top2",
+        "weight": 1
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top3",
+        "weight": 1
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top1",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top2",
+        "weight": 1,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top3",
+        "weight": 1,
+        "y": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top1",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top2",
+        "weight": 1,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top3",
+        "weight": 1,
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top1",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top2",
+        "weight": 1,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_lined/plaster_lined_baked_bricks_top_fade_mud_top3",
+        "weight": 1,
+        "y": 270
+      }
+    ]
+  }
+}

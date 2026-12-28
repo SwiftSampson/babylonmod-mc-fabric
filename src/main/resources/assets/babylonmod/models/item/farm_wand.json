@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "minecraft:item/golden_hoe"
+    "layer0": "babylonmod:item/tools/farm_wand"
   }
 }

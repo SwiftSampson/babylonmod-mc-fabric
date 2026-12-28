@@ -1,0 +1,11 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "babylonmod:block/statues/bronze_standing_torch",
+  "loader": "forge:obj",
+  "flip_v": true,
+  "ambientocclusion": false,
+  "model": "babylonmod:models/block/decoration/bronze_standing_torch.obj",
+  "textures": {
+    "particle": "babylonmod:block/statues/bronze_standing_torch"
+  }
+}

@@ -1,0 +1,6 @@
+newmtl top
+map_Kd babylonmod:block/breccia_dull_top4
+newmtl side
+map_Kd babylonmod:block/breccia_dull4
+newmtl bottom
+map_Kd babylonmod:block/breccia_dull_bottom4

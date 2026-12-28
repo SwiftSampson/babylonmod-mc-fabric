@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "axis=z": [
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting"
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting3"
+      }
+    ],
+    "axis=x": [
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/cedar_rafter_matting3",
+        "y": 90
+      }
+    ]
+  }
+}

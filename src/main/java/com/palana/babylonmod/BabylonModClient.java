@@ -5,6 +5,8 @@ import com.palana.babylonmod.block.entity.ModBlockEntities;
 import com.palana.babylonmod.client.DryingLineRenderer;
 import com.palana.babylonmod.client.HousePaintOverlay;
 import com.palana.babylonmod.client.DecorSettingsScreen;
+import com.palana.babylonmod.client.DockSettingsScreen;
+import com.palana.babylonmod.client.FoliageBrushScreen;
 import com.palana.babylonmod.client.TerrainBrushScreen;
 import com.palana.babylonmod.client.FarmSettingsScreen;
 import com.palana.babylonmod.client.HouseSettingsScreen;
@@ -28,7 +30,9 @@ public class BabylonModClient implements ClientModInitializer {
         HouseSettingsScreen.register();
         FarmSettingsScreen.register();
         DecorSettingsScreen.register();
+        DockSettingsScreen.register();
         TerrainBrushScreen.register();
+        FoliageBrushScreen.register();
         HousePaintOverlay.register();
 
         BlockEntityRendererFactories.register(ModBlockEntities.DRYING_LINE_HOOK, DryingLineRenderer::new);
@@ -168,5 +172,17 @@ public class BabylonModClient implements ClientModInitializer {
 
         // Foliage Flowers — untinted flowering azalea, texture colour is used as-is
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.FOLIAGE_FLOWERS, RenderLayer.getCutout());
+
+        // Flower arch facade: only the band is drawn, the rest of each sheet is see-through
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.LAPIS_FLOWER_ARCH_FACADE, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.LAPIS_FLOWER_ARCH_STRAIGHT_FACADE, RenderLayer.getCutout());
+        // Plaster arch facade: the opening is cut out of the sheets round it
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.LIME_GYPSUM_PLASTER_ARCH_FACADE, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BAKED_BRICK_ARCH_FACADE, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BRAZIER_FLAME, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BRONZE_STANDING_TORCH, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BRONZE_TRIPOD_BRAZIER, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BRONZE_CAULDRON_BRAZIER, RenderLayer.getCutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.LIME_GYPSUM_PLASTER_FRIEZE_ARCH_FACADE, RenderLayer.getCutout());
     }
 }

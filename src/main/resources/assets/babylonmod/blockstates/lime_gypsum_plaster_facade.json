@@ -1,0 +1,252 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r90"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r180"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r270"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r90"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r180"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r270"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r90"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r180"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r270"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r90"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r180"
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r270"
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r90",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r180",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r270",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r90",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r180",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r270",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r90",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r180",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r270",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r90",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r180",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r270",
+        "y": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r90",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r180",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r270",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r90",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r180",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r270",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r90",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r180",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r270",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r90",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r180",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r270",
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r90",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r180",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster_r270",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r90",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r180",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster1_r270",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r90",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r180",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster2_r270",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r90",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r180",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/lime_gypsum_plaster3_r270",
+        "y": 270
+      }
+    ]
+  }
+}

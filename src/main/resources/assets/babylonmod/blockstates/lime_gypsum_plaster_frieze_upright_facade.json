@@ -1,0 +1,72 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet1"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet2"
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet3"
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet1",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet2",
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet3",
+        "y": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet1",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet2",
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet3",
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet1",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet2",
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/throne_room/frieze_upright_sheet3",
+        "y": 270
+      }
+    ]
+  }
+}

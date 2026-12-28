@@ -1,0 +1,6 @@
+newmtl top
+map_Kd babylonmod:block/baked_brick_floor_eastwest
+newmtl side
+map_Kd babylonmod:block/sandstone
+newmtl bottom
+map_Kd babylonmod:block/baked_brick_floor_eastwest

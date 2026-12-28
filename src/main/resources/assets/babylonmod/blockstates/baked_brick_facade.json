@@ -1,0 +1,126 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone",
+        "weight": 30
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone1",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone2",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone3",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone4",
+        "weight": 15
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone5",
+        "weight": 10
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone",
+        "weight": 30,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone1",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone2",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone3",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone4",
+        "weight": 15,
+        "y": 90
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone5",
+        "weight": 10,
+        "y": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone",
+        "weight": 30,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone1",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone2",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone3",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone4",
+        "weight": 15,
+        "y": 180
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone5",
+        "weight": 10,
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone",
+        "weight": 30,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone1",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone2",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone3",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone4",
+        "weight": 15,
+        "y": 270
+      },
+      {
+        "model": "babylonmod:block/plaster_facade/sandstone5",
+        "weight": 10,
+        "y": 270
+      }
+    ]
+  }
+}
